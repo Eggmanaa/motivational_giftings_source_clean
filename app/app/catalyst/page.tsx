@@ -12,12 +12,14 @@ const giftData = {
   subtitle: 'The Gift of Prophecy',
   nextGift: { name: 'The Servant of All', path: '/servant' },
   prevGift: { name: 'The Lover', path: '/lover' },
+  logoPath: '/The Catalyst The Gift of Prophecy Logo.png',
   colors: {
-    primary: 'bg-red-600',
-    secondary: 'bg-red-50',
-    text: 'text-red-900',
-    accent: 'bg-red-100',
-    gradient: 'from-red-600 to-red-800'
+    primary: 'bg-[#581a11]',
+    secondary: 'bg-[#de370b]',
+    accent: 'bg-[#a0230e]',
+    light: 'bg-red-50',
+    text: 'text-[#581a11]',
+    gradient: 'from-[#581a11] to-[#de370b]'
   },
   metaphor: {
     title: 'The Volcano',
@@ -101,6 +103,18 @@ const giftData = {
     {
       title: 'Catalyst-Enthusiast (The Rallying Reformer)',
       description: 'This individual blends the Catalyst\'s disruptive truth with the Enthusiast\'s infectious optimism. They have a unique ability to call out what\'s wrong while simultaneously painting a compelling, hopeful picture of the future that rallies people to the cause with passion.'
+    },
+    {
+      title: 'Catalyst-Lover (The Compassionate Revolutionary)',
+      description: 'This blend creates someone who can challenge systems with deep empathy for the people within them. They fight for transformation not from anger but from love, ensuring that their revolutionary changes prioritize human dignity and emotional healing.'
+    },
+    {
+      title: 'Catalyst-Strategist (The Systematic Transformer)',
+      description: 'This combination produces visionaries who can both see what needs to change and architect the long-term systems to make it happen. They bring both prophetic insight and strategic planning to create sustainable, revolutionary change.'
+    },
+    {
+      title: 'Catalyst-Host (The Resource-Backed Reformer)',
+      description: 'This blend combines revolutionary vision with strategic resource deployment. They don\'t just identify what needs to change; they have the wisdom and means to fund the transformation, multiplying their impact through generous, strategic investment in breakthrough solutions.'
     }
   ],
   commission: 'Jeremiah 1:10: "See, today I appoint you over nations and kingdoms to uproot and tear down, to destroy and overthrow, to build and to plant."'

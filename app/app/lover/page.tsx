@@ -1,106 +1,123 @@
 
 'use client'
 
+import { motion } from 'framer-motion'
 import { GiftLayout } from '@/components/gift-layout'
-import { Heart } from 'lucide-react'
+import { Heart, Users, Target, ChevronRight } from 'lucide-react'
+import Link from 'next/link'
+import { Button } from '@/components/ui/button'
 
 const giftData = {
   name: 'The Lover',
   subtitle: 'The Gift of Mercy',
   nextGift: { name: 'The Catalyst', path: '/catalyst' },
   prevGift: { name: 'The Strategist', path: '/strategist' },
+  logoPath: '/The Lover The Gift of Mercy Logo.png',
   colors: {
-    primary: 'bg-purple-500',
-    secondary: 'bg-purple-50',
-    text: 'text-purple-900',
-    accent: 'bg-purple-100',
-    gradient: 'from-purple-400 to-purple-600'
+    primary: 'bg-[#d0aee7]',
+    secondary: 'bg-[#5a488f]',
+    accent: 'bg-[#746183]',
+    light: 'bg-purple-50',
+    text: 'text-[#5a488f]',
+    gradient: 'from-[#d0aee7] to-[#5a488f]'
   },
   metaphor: {
     title: 'The Heart',
-    description: 'The heart represents the Lover\'s emotional center and their capacity for deep compassion. The color Soft Lavender symbolizes the gentle, soothing, and healing nature of mercy. Like the physical heart, those with the mercy gift pump emotional life and restoration throughout their communities. It symbolizes both their vulnerability and their strength to love unconditionally.',
+    description: 'The heart represents the center of emotional life and the source of compassion. Like the physical heart that pumps life-giving blood throughout the body, those with the gift of mercy circulate healing, love, and emotional restoration wherever they go, bringing life to wounded souls.',
     icon: Heart
   },
-  profileSummary: 'Those blessed with the Gift of Mercy carry a divine heart that beats with compassion for the suffering and wounded. They are natural healers with a supernatural sensitivity to pain, compelled to bring comfort, restoration, and unconditional acceptance to those who are hurting. Their love is a gentle, healing presence that guides others back to wholeness and hope.',
+  profileSummary: 'The Lover carries a divine heart that beats with compassion for the suffering and wounded, bringing healing presence wherever they go. They are emotional healers who have an extraordinary sensitivity to pain and an intuitive ability to bring comfort, restoration, and hope to hurting hearts.',
   foundationalVerses: [
-    'Romans 12:8: "The one who shows mercy, with cheerfulness."',
-    '2 Corinthians 1:3-4: "Praise be to the God and Father of our Lord Jesus Christ, the Father of compassion and the God of all comfort, who comforts us in all our troubles, so that we can comfort those in any trouble with the comfort we ourselves receive from God."'
+    'Romans 12:8 - "If it is to show mercy, do it cheerfully."',
+    'Matthew 5:7 - "Blessed are the merciful, for they will be shown mercy."'
   ],
   descriptiveWords: ['Empathetic', 'Accepting', 'Nurturing', 'Rescuing', 'Gentle', 'Patient'],
   coreFramework: {
     question: 'Is this a safe place for the heart?',
-    questionDescription: 'The Lover constantly assesses the emotional climate of their surroundings, driven to create environments where hearts can be vulnerable without fear of judgment.',
-    energizer: 'Emotional Safety & Unconditional Acceptance',
-    energizerDescription: 'Lovers are energized by authentic, intimate relationships where they are loved and accepted for who they are, not just what they do. They thrive in environments of emotional honesty and gentle communication where they can offer and receive comfort freely.',
-    drive: 'To Comfort, Rescue, and Shield',
-    driveDescription: 'They are compelled to bring emotional comfort to those who are hurting, rescue those trapped in pain, and shield the vulnerable from further harm.'
+    questionDescription: 'The Lover instinctively evaluates whether environments and relationships provide emotional safety and healing. They are constantly attuned to the emotional atmosphere and work to create spaces where wounded hearts can find refuge.',
+    energizer: 'Emotional Safety',
+    energizerDescription: 'Lovers are energized by opportunities to provide comfort and healing to those who are hurting. They thrive in environments where compassion is valued and where they can minister to emotional and spiritual needs.',
+    drive: 'Compassionate Healing',
+    driveDescription: 'They are compelled to bring comfort, healing, and emotional restoration to those who are suffering, finding deep fulfillment in creating safe spaces where wounded hearts can experience love and begin to heal.'
   },
   strengths: [
     {
-      title: 'Deep Empathy',
-      description: 'They possess a profound ability to intuitively feel and share the emotional state of others, connecting with those in pain on a true heart level.'
+      title: 'Emotional Intelligence',
+      description: 'They have an intuitive ability to read emotional needs and respond with exactly the kind of compassion and support that brings healing and comfort.'
+    },
+    {
+      title: 'Non-judgmental Acceptance',
+      description: 'They create safe spaces where people can be vulnerable without fear of condemnation, offering unconditional love and acceptance regardless of circumstances.'
     },
     {
       title: 'Healing Presence',
-      description: 'Their gentle and patient nature creates an atmosphere of peace and safety, allowing wounded hearts the time and space needed to heal.'
+      description: 'Their very presence brings comfort and peace to those who are suffering, often ministering healing simply through their compassionate attention and genuine care.'
     },
     {
-      title: 'Unconditional Acceptance',
-      description: 'They have a rare gift for embracing others without judgment, seeing past flaws and failures to the inherent value of the person.'
-    },
-    {
-      title: 'Protective Instinct',
-      description: 'They are fiercely protective of the vulnerable, naturally moving to shield those who are hurting from further emotional harm.'
+      title: 'Patient Companionship',
+      description: 'They are willing to walk alongside people through long, difficult seasons, providing consistent support and encouragement without trying to rush the healing process.'
     }
   ],
   challenges: [
     {
       title: 'Emotional Overwhelm',
-      description: 'They can become so absorbed in others\' pain that they lose their own emotional stability.'
+      description: 'Their sensitivity to others\' pain can sometimes lead to emotional exhaustion, taking on more hurt than they can healthily process or carry.'
     },
     {
-      title: 'Enabling Behavior',
-      description: 'Their desire to comfort can sometimes prevent others from developing necessary resilience.'
+      title: 'Enabling Unhealthy Patterns',
+      description: 'Their desire to show mercy can sometimes prevent them from setting necessary boundaries or allowing others to experience the consequences that lead to growth.'
     },
     {
-      title: 'Conflict Avoidance',
-      description: 'Their gentle nature can make them struggle with necessary confrontation, even when honesty is the most merciful path.'
+      title: 'Avoiding Conflict',
+      description: 'Their focus on emotional safety can lead them to avoid necessary confrontations or difficult conversations that could ultimately bring healing and restoration.'
     }
   ],
   contentions: [
-    { gift: 'Catalyst', conflict: 'Emotional Safety vs. Brutal Honesty' },
-    { gift: 'Servant of All', conflict: 'Emotional Presence vs. Tangible Help' },
-    { gift: 'Enthusiast', conflict: 'Deep Empathy vs. Uplifting Cheer' },
-    { gift: 'Strategist', conflict: 'People\'s Feelings vs. The Plan\'s Progress' },
-    { gift: 'Erudite', conflict: 'Heart-Level Feeling vs. Head-Level Logic' },
-    { gift: 'Host', conflict: 'Individual Care vs. Collective Stewardship' }
+    { gift: 'Catalyst', conflict: 'Emotional Safety vs. Necessary Disruption' },
+    { gift: 'Servant', conflict: 'Mercy vs. Justice' },
+    { gift: 'Erudite', conflict: 'Emotional Sensitivity vs. Logical Precision' },
+    { gift: 'Enthusiast', conflict: 'Individual Protection vs. Group Harmony' },
+    { gift: 'Host', conflict: 'Compassionate Response vs. Strategic Giving' },
+    { gift: 'Strategist', conflict: 'Individual Care vs. Systematic Progress' }
   ],
   leadershipStyle: {
-    title: 'Compassionate Shepherd',
-    description: 'Mercy leaders lead through care, understanding, and creating safe environments.',
-    characteristics: ['Pastoral Care', 'Safe Environment Creation', 'Patient Development', 'Conflict Resolution', 'Supportive Presence']
+    title: 'Shepherd Leadership',
+    description: 'Mercy-oriented leaders lead through compassion and the creation of emotionally safe environments where people can heal and grow.',
+    characteristics: ['Emotional Safety', 'Compassionate Care', 'Healing Ministry', 'Patient Guidance', 'Restorative Justice']
   },
   interactions: [
-    'Approach them with gentleness and emotional honesty.',
-    'Create a safe space for them to share their own feelings.',
-    'Validate their emotions before offering solutions.',
-    'Never weaponize their sensitivity or take their compassion for granted.'
+    'Create opportunities for them to minister to those who are hurting or in need.',
+    'Respect their need for emotional processing and don\'t rush them through difficult decisions.',
+    'Help them develop healthy boundaries to prevent emotional overwhelm and burnout.',
+    'Value their insights about emotional dynamics and include them in decisions that affect people\'s well-being.'
   ],
   combinations: [
     {
-      title: 'Lover-Catalyst (The Compassionate Challenger)',
-      description: 'This is a beautiful and often internally tense combination. They are driven to speak hard truths but are balanced by a deep, empathetic understanding of the pain that truth can cause, allowing them to challenge with profound love and mercy.'
+      title: 'Lover-Catalyst (The Healing Revolutionary)',
+      description: 'This combination creates individuals who challenge systems from a place of deep compassion for those being hurt by broken structures. They fight for change not from anger but from love, ensuring that transformation prioritizes human dignity and emotional healing.'
     },
     {
-      title: 'Lover-Servant (The Tender Caretaker)',
-      description: 'This person expresses their deep compassion through tangible acts of service. They don\'t just feel for those in pain; they are compelled to do something about it, showing their love by cooking a meal, cleaning a house, or providing practical support to ease a burden.'
+      title: 'Lover-Servant (The Tender Helper)',
+      description: 'This blend produces people who serve with exceptional emotional intelligence and compassion. They don\'t just meet practical needs; they do so with deep sensitivity to emotional needs, ensuring that their service also ministers to the heart and soul.'
     },
     {
-      title: 'Lover-Host (The Tender Benefactor)',
-      description: 'This person\'s generosity is guided by deep compassion. They are not just philanthropic; they are moved by individual stories of pain and find joy in using their resources to bring comfort, healing, and restoration to hurting people.'
+      title: 'Lover-Erudite (The Compassionate Scholar)',
+      description: 'This combination creates individuals who pursue knowledge with deep empathy for how it affects people. They research and teach not just for understanding but to help heal and restore, ensuring that their learning serves emotional and spiritual needs.'
+    },
+    {
+      title: 'Lover-Enthusiast (The Healing Encourager)',
+      description: 'This blend creates individuals who bring both deep emotional healing and inspiring encouragement. They don\'t just cheer people on; they create safe spaces where wounded hearts can heal while being affirmed and supported toward wholeness.'
+    },
+    {
+      title: 'Lover-Host (The Compassionate Steward)',
+      description: 'This combination produces individuals who give resources with exceptional emotional intelligence and empathy. They provide not just financial or material support but emotional healing, ensuring that their generosity ministers to both practical and emotional needs.'
+    },
+    {
+      title: 'Lover-Strategist (The Compassionate Visionary)',
+      description: 'This blend creates leaders who build systems and organizations with deep care for individual needs and emotional well-being. They ensure that strategic planning includes attention to how changes affect people and prioritize creating emotionally safe environments.'
     }
   ],
-  commission: 'Colossians 3:12: "Therefore, as God\'s chosen people, holy and dearly loved, clothe yourselves with compassion, kindness, humility, gentleness and patience."'
+  commission: 'Isaiah 61:1: "The Spirit of the Sovereign Lord is on me, because the Lord has anointed me to proclaim good news to the poor. He has sent me to bind up the brokenhearted."'
 }
 
 export default function LoverPage() {

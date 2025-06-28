@@ -1,106 +1,123 @@
 
 'use client'
 
+import { motion } from 'framer-motion'
 import { GiftLayout } from '@/components/gift-layout'
-import { Building2 } from 'lucide-react'
+import { Building2, Heart, Users, Target, ChevronRight } from 'lucide-react'
+import Link from 'next/link'
+import { Button } from '@/components/ui/button'
 
 const giftData = {
   name: 'The Host',
   subtitle: 'The Gift of Giving',
   nextGift: { name: 'The Strategist', path: '/strategist' },
   prevGift: { name: 'The Enthusiast', path: '/enthusiast' },
+  logoPath: '/The Host The Gift of Giving Logo.png',
   colors: {
-    primary: 'bg-green-600',
-    secondary: 'bg-green-50',
-    text: 'text-green-900',
-    accent: 'bg-green-100',
-    gradient: 'from-green-600 to-green-800'
+    primary: 'bg-[#052e1d]',
+    secondary: 'bg-[#33b575]',
+    accent: 'bg-[#0d804c]',
+    light: 'bg-green-50',
+    text: 'text-[#052e1d]',
+    gradient: 'from-[#052e1d] to-[#33b575]'
   },
   metaphor: {
     title: 'The Silo',
-    description: 'The silo represents the Host\'s ability to store, preserve, and strategically distribute resources for maximum impact. The color Emerald Green symbolizes flourishing abundance and wise stewardship. Like a grain silo that collects the harvest in abundant seasons to provide sustenance in lean times, the Host accumulates resources not for hoarding, but for strategic distribution.',
+    description: 'The silo represents the wise storage and strategic distribution of resources. Like a grain silo that preserves the harvest and releases it at the right time, those with the gift of giving understand how to steward resources wisely and deploy them for maximum kingdom impact.',
     icon: Building2
   },
-  profileSummary: 'Those blessed with the Gift of Giving understand that all resources are entrusted to them for the benefit of others. This is not merely generosity but a sacred calling to steward, multiply, and strategically share resources to empower people. They are natural wealth creators who find deep fulfillment in investing in others\' success, often through creating beautiful and abundant experiences where people feel seen and cherished.',
+  profileSummary: 'The Host understands that all resources are entrusted to them for the benefit of others through strategic stewardship. They are resource multipliers who find deep joy in empowering others through generous, thoughtful investment of time, money, and energy.',
   foundationalVerses: [
-    'Romans 12:8: "The one who gives, with generosity."',
-    'Luke 6:38: "Give, and it will be given to you. A good measure, pressed down, shaken together and running over, will be poured into your lap. For with the measure you use, it will be measured to you."'
+    'Romans 12:8 - "If it is giving, then give generously."',
+    '2 Corinthians 9:7 - "Each of you should give what you have decided in your heart to give, not reluctantly or under compulsion, for God loves a cheerful giver."'
   ],
   descriptiveWords: ['Generous', 'Multiplier', 'Hospitable', 'Prudent', 'Empowering', 'Abundant'],
   coreFramework: {
     question: 'How are we stewarding our resources?',
-    questionDescription: 'The Host constantly evaluates how they and others are managing what they\'ve been entrusted with, assessing whether resources are being used wisely and strategically.',
-    energizer: 'Fruitful Impact & Expressed Gratitude',
-    energizerDescription: 'Hosts are energized when they see their resources making a real, tangible difference in others\' lives and when their thoughtful giving is met with genuine gratitude.',
-    drive: 'To Steward & Multiply',
-    driveDescription: 'They are driven to create, manage, and multiply resources so they can give more generously and effectively, and to help others become good stewards as well.'
+    questionDescription: 'The Host constantly evaluates how time, money, and energy are being used and looks for opportunities to deploy resources more strategically for greater kingdom impact.',
+    energizer: 'Strategic Generosity',
+    energizerDescription: 'Hosts are energized by opportunities to give wisely and see their resources multiply in the lives of others. They thrive when they can invest in people and causes that will create lasting impact.',
+    drive: 'Resource Multiplication',
+    driveDescription: 'They are compelled to steward and multiply resources strategically, finding fulfillment in empowering others and creating opportunities through generous, well-planned investment.'
   },
   strengths: [
     {
-      title: 'Strategic Foresight',
-      description: 'They possess a unique ability to see opportunities and make wise, prudent investments that produce long-term, fruitful results.'
+      title: 'Strategic Thinking',
+      description: 'They have an intuitive ability to see how resources can be deployed for maximum impact, thinking beyond immediate needs to long-term multiplication.'
     },
     {
-      title: 'Resource Multiplication',
-      description: 'They are gifted not just at managing resources, but at multiplying them, turning small investments into abundant returns.'
+      title: 'Generous Heart',
+      description: 'They find genuine joy in giving and empowering others, often giving more than seems reasonable because they trust in God\'s provision and abundance.'
     },
     {
-      title: 'Empowering Generosity',
-      description: 'Their giving is strategic and aimed at empowering others, building capacity and fostering success.'
+      title: 'Wise Stewardship',
+      description: 'They understand the responsibility that comes with resources and are careful to use them wisely, avoiding waste while being generous where it matters most.'
     },
     {
-      title: 'Intentional Hospitality',
-      description: 'They view hospitality as a key strategic investment, excelling at creating welcoming experiences that make others feel deeply valued.'
+      title: 'Empowerment Focus',
+      description: 'Their giving goes beyond meeting needs; they invest in ways that help others become self-sufficient and able to give to others in turn.'
     }
   ],
   challenges: [
     {
-      title: 'Controlling Generosity',
-      description: 'They can attach conditions or expectations to their giving, creating pressure or manipulation. They must learn to give with pure motives, trusting others to use the resources wisely.'
+      title: 'Over-Investment in Unworthy Causes',
+      description: 'Their generous nature can sometimes lead them to invest in people or projects that aren\'t good stewards of their resources, leading to disappointment.'
     },
     {
-      title: 'Micromanaging Investments',
-      description: 'They can become overly involved in directing how their gifts are used rather than trusting others\' judgment. True generosity sometimes means releasing control.'
+      title: 'Attachment to Outcomes',
+      description: 'They may struggle when their generous investments don\'t produce the expected results, forgetting that their role is to give faithfully, not control outcomes.'
     },
     {
-      title: 'Anxiety Over Others\' Stewardship',
-      description: 'They may become worried or frustrated when they see others failing to manage their own resources effectively.'
+      title: 'Judgment of Poor Stewardship',
+      description: 'Their high standards for resource management can lead to criticism of others who don\'t handle money or resources as carefully as they do.'
     }
   ],
   contentions: [
-    { gift: 'Catalyst', conflict: 'Wise Stewardship vs. Bold Risk' },
-    { gift: 'Servant of All', conflict: 'Lavish Provision vs. Equitable Contribution' },
-    { gift: 'Enthusiast', conflict: 'Resource Realities vs. Inspirational Ideas' },
-    { gift: 'Lover', conflict: 'Collective Stewardship vs. Individual Care' },
-    { gift: 'Strategist', conflict: 'Financial Prudence vs. Visionary Spending' },
-    { gift: 'Erudite', conflict: 'Practical Investment vs. Theoretical Exploration' }
+    { gift: 'Catalyst', conflict: 'Wise Stewardship vs. Bold Risk-Taking' },
+    { gift: 'Servant', conflict: 'Strategic Investment vs. Direct Service' },
+    { gift: 'Erudite', conflict: 'Resource Stewardship vs. Academic Investment' },
+    { gift: 'Enthusiast', conflict: 'Resource Stewardship vs. Relational Investment' },
+    { gift: 'Lover', conflict: 'Strategic Giving vs. Compassionate Response' },
+    { gift: 'Strategist', conflict: 'Generous Investment vs. Systematic Planning' }
   ],
   leadershipStyle: {
-    title: 'The Steward Leader',
-    description: 'Host leaders lead through resource provision and strategic investment.',
-    characteristics: ['Resource Provision', 'Strategic Investment', 'Opportunity Creation', 'Welcoming Culture', 'Empowerment Focus', 'Stewardship Modeling']
+    title: 'Empowering Investor',
+    description: 'Giving-oriented leaders lead through strategic investment in people and projects, empowering others to succeed.',
+    characteristics: ['Resource Development', 'Strategic Investment', 'People Empowerment', 'Multiplication Thinking', 'Generous Vision']
   },
   interactions: [
-    'Express genuine gratitude for their generosity, acknowledging the thought behind it.',
-    'Demonstrate that you are a good steward of what you have been given.',
-    'When asking for resources, present a clear, thoughtful plan.',
-    'Build a relationship with them that is not based on what they can provide for you.'
+    'Show them how their investments are making a difference and multiplying.',
+    'Include them in decisions about resource allocation and strategic planning.',
+    'Give them opportunities to mentor others in wise stewardship and generosity.',
+    'Respect their need to evaluate the potential impact before making investments.'
   ],
   combinations: [
     {
-      title: 'Host-Catalyst (The Resourced Revolutionary)',
-      description: 'This person has both the bold, world-changing ideas and the practical wisdom to fund them. They are adept at creating and stewarding resources not for comfort, but to finance the very revolutions and renewal movements they are called to lead.'
+      title: 'Host-Catalyst (The Revolutionary Investor)',
+      description: 'This combination creates individuals who fund transformation and breakthrough solutions. They don\'t just give to maintain the status quo; they strategically invest in innovative approaches that can revolutionize systems and create lasting change.'
     },
     {
-      title: 'Host-Servant (The Faithful Steward)',
-      description: 'A powerful combination of diligence and generosity. They work hard to manage and multiply resources (Host) so that they can more effectively meet the practical, hands-on needs they see all around them (Servant).'
+      title: 'Host-Servant (The Practical Steward)',
+      description: 'This blend produces people who combine wise resource management with hands-on service. They don\'t just give money; they work alongside their investments, ensuring that resources are used effectively through their own diligent involvement.'
     },
     {
-      title: 'Host-Strategist (The Kingdom Builder)',
-      description: 'This powerful pairing combines the Host\'s ability to generate and steward resources with the Strategist\'s ability to create a long-range vision. They don\'t just fund projects; they build enduring institutions, businesses, and ministries.'
+      title: 'Host-Erudite (The Knowledge Investor)',
+      description: 'This combination creates individuals who invest strategically in education and learning. They understand that knowledge is one of the most valuable resources and fund educational opportunities that will multiply wisdom and understanding in others.'
+    },
+    {
+      title: 'Host-Enthusiast (The Relational Investor)',
+      description: 'This blend combines strategic giving with relational building. They don\'t just provide resources; they invest in relationships and create environments where people feel both financially empowered and relationally supported to succeed.'
+    },
+    {
+      title: 'Host-Lover (The Compassionate Giver)',
+      description: 'This combination produces individuals who give with exceptional tenderness and emotional intelligence. They provide not just financial support but emotional healing, ensuring that their generosity ministers to both practical and emotional needs.'
+    },
+    {
+      title: 'Host-Strategist (The Systematic Multiplier)',
+      description: 'This blend creates visionary philanthropists who combine generous giving with long-term strategic planning. They build systems and institutions that will continue providing resources and opportunities long after their initial investment.'
     }
   ],
-  commission: '2 Corinthians 9:7-8: "Each of you should give what you have decided in your heart to give, not reluctantly or under compulsion, for God loves a cheerful giver. And God is able to make all grace abound to you, so that in all things at all times, having all that you need, you will abound in every good work."'
+  commission: 'Luke 6:38: "Give, and it will be given to you. A good measure, pressed down, shaken together and running over, will be poured into your lap."'
 }
 
 export default function HostPage() {

@@ -5,7 +5,7 @@ import { useState } from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { cn } from '@/lib/utils'
-import { Menu, X, Home, BookOpen, Users, Heart } from 'lucide-react'
+import { Menu, X, Home, BookOpen, Users, Heart, Target } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 
 const gifts = [
@@ -20,6 +20,7 @@ const gifts = [
 
 const mainNavItems = [
   { name: 'Home', path: '/', icon: Home },
+  { name: 'Take Assessment', path: '/assessment', icon: Target },
   { name: 'Understanding Your Profile', path: '/understanding', icon: Users },
   { name: 'Biblical Foundation', path: '/foundation', icon: BookOpen },
 ]

@@ -1,106 +1,123 @@
 
 'use client'
 
+import { motion } from 'framer-motion'
 import { GiftLayout } from '@/components/gift-layout'
-import { Magnet } from 'lucide-react'
+import { Magnet, Heart, Users, Target, ChevronRight } from 'lucide-react'
+import Link from 'next/link'
+import { Button } from '@/components/ui/button'
 
 const giftData = {
   name: 'The Enthusiast',
   subtitle: 'The Gift of Encouragement',
   nextGift: { name: 'The Host', path: '/host' },
   prevGift: { name: 'The Erudite', path: '/erudite' },
+  logoPath: '/The Enthusiast The Gift of Encouragement Logo.png',
   colors: {
-    primary: 'bg-rose-500',
-    secondary: 'bg-rose-50',
-    text: 'text-rose-900',
-    accent: 'bg-rose-100',
-    gradient: 'from-rose-400 to-rose-600'
+    primary: 'bg-[#c88b6c]',
+    secondary: 'bg-[#fbe6cf]',
+    accent: 'bg-[#7c3c24]',
+    light: 'bg-rose-50',
+    text: 'text-[#7c3c24]',
+    gradient: 'from-[#c88b6c] to-[#7c3c24]'
   },
   metaphor: {
     title: 'The Magnet',
-    description: 'The magnet represents the Enthusiast\'s natural ability to attract people and draw out their best qualities through positive energy. The color Rose Gold symbolizes their unique blend of warmth and value. Like a magnet that creates an invisible force field, they generate an atmosphere that naturally pulls people toward their highest potential, influencing through inspiration and attraction.',
+    description: 'The magnet represents the natural ability to attract and align people toward positive outcomes. Like a powerful magnet that draws metal objects into proper alignment, those with the gift of encouragement have an irresistible pull that brings out the best in others and unites people around shared purpose.',
     icon: Magnet
   },
-  profileSummary: 'Those with the Gift of Encouragement operate under a divine mandate to champion the potential in others. They are natural bridge-builders who see possibilities where others see problems, using their relational gifts to inspire hope, foster connection, and empower others to grow into their best selves. Their love is an uplifting force that helps people flourish.',
+  profileSummary: 'The Enthusiast operates under a divine mandate to champion the potential in others and foster meaningful connections. They are relational architects who see the best in people and have an extraordinary ability to inspire others to reach their full potential through genuine affirmation and energetic support.',
   foundationalVerses: [
-    'Romans 12:8: "The one who encourages, in his encouragement."',
-    '1 Thessalonians 5:11: "Therefore encourage one another and build each other up, just as in fact you are doing."'
+    'Romans 12:8 - "If it is to encourage, then give encouragement."',
+    '1 Thessalonians 5:11 - "Therefore encourage one another and build each other up."'
   ],
   descriptiveWords: ['Enthusiastic', 'Rallying', 'Expressive', 'Affirming', 'Motivational', 'Interpersonal'],
   coreFramework: {
     question: 'Are we building a bond?',
-    questionDescription: 'The Enthusiast constantly assesses the quality of relational connection, believing that authentic connection is the foundation for all positive growth.',
-    energizer: 'Heartfelt Connection & Shared Joy',
-    energizerDescription: 'They are energized by moments of authentic connection—shared laughter, meaningful conversation, and mutual celebration.',
-    drive: 'To Rally',
-    driveDescription: 'They are driven by an innate ability to rally people together around a shared purpose or possibility, turning individual potential into group momentum.'
+    questionDescription: 'The Enthusiast instinctively evaluates whether interactions are creating connection and bringing out the best in people. They are always looking for ways to strengthen relationships and build bridges between individuals.',
+    energizer: 'Positive Connection',
+    energizerDescription: 'Enthusiasts are energized by meaningful relationships and the opportunity to help others succeed. They thrive in environments where people support each other and celebrate victories together.',
+    drive: 'Relational Unity',
+    driveDescription: 'They are compelled to create harmony and inspire others to reach their potential, working tirelessly to build bridges, resolve conflicts, and foster an atmosphere where everyone can flourish.'
   },
   strengths: [
     {
-      title: 'Infectious Optimism',
-      description: 'They possess a genuine optimism that is a powerful force for inspiring hope in others.'
+      title: 'Natural Relationship Builder',
+      description: 'They have an intuitive ability to connect with people from all backgrounds and help them feel valued, seen, and appreciated for who they are.'
     },
     {
-      title: 'Relational Intuition',
-      description: 'They have an intuitive grasp of interpersonal dynamics, allowing them to build bridges and create an atmosphere of belonging.'
+      title: 'Inspirational Vision',
+      description: 'They can see potential in others that people don\'t see in themselves and have the gift to help others believe in and pursue that potential.'
     },
     {
-      title: 'Gift of Affirmation',
-      description: 'They excel at seeing and calling out the best in others, helping people see their own value and build confidence.'
+      title: 'Positive Energy',
+      description: 'They bring life, hope, and enthusiasm to every situation, naturally lifting the spirits of those around them and creating an atmosphere of possibility.'
     },
     {
-      title: 'Motivational Communication',
-      description: 'They are gifted communicators who can articulate a vision in a compelling and inspiring way, igniting excitement for a shared goal.'
+      title: 'Bridge-Building Skills',
+      description: 'They excel at bringing different people together, mediating conflicts, and helping diverse groups find common ground and shared purpose.'
     }
   ],
   challenges: [
     {
-      title: 'Tendency to Avoid Conflict',
-      description: 'Their desire to maintain a positive atmosphere can lead them to avoid difficult but necessary conversations.'
+      title: 'Avoiding Difficult Conversations',
+      description: 'Their desire for harmony can lead them to avoid necessary confrontations or difficult truths that need to be addressed for genuine growth.'
     },
     {
-      title: 'Vulnerability to a "Superstar" Persona',
-      description: 'They can present an overly polished version of themselves, which prevents others from relating to them authentically.'
+      title: 'Over-Optimism',
+      description: 'Their positive outlook can sometimes lead them to minimize real problems or risks, potentially enabling unhealthy situations to continue.'
     },
     {
-      title: 'Prone to People-Pleasing',
-      description: 'Their focus on keeping relationships positive can cause them to lose authenticity or fail to maintain healthy boundaries.'
+      title: 'People-Pleasing Tendencies',
+      description: 'Their strong need for relational harmony can lead to compromising their own values or overcommitting themselves to keep others happy.'
     }
   ],
   contentions: [
-    { gift: 'Catalyst', conflict: 'Positive Harmony vs. Raw Truth' },
-    { gift: 'Servant of All', conflict: 'Relational Focus vs. Practical Tasks' },
-    { gift: 'Lover', conflict: 'Uplifting Cheer vs. Deep Empathy' },
-    { gift: 'Strategist', conflict: 'Spontaneous Connection vs. The Fixed Agenda' },
-    { gift: 'Erudite', conflict: 'Enthusiastic Expression vs. Quiet Contemplation' },
-    { gift: 'Host', conflict: 'Inspirational Ideas vs. Resource Realities' }
+    { gift: 'Catalyst', conflict: 'Positive Harmony vs. Necessary Disruption' },
+    { gift: 'Servant', conflict: 'Relationship Focus vs. Task Completion' },
+    { gift: 'Erudite', conflict: 'Relational Harmony vs. Objective Truth' },
+    { gift: 'Lover', conflict: 'Group Harmony vs. Individual Protection' },
+    { gift: 'Strategist', conflict: 'Immediate Connection vs. Long-term Planning' },
+    { gift: 'Host', conflict: 'Relational Investment vs. Resource Stewardship' }
   ],
   leadershipStyle: {
     title: 'Inspirational Motivator',
-    description: 'Enthusiast leaders lead through inspiration and empowerment.',
-    characteristics: ['Vision Casting', 'Strength-Based Development', 'Positive Culture Creation', 'Recognition and Celebration', 'Coaching and Mentoring', 'Empowerment']
+    description: 'Encouragement-oriented leaders lead by inspiring others and creating environments where people want to give their best effort.',
+    characteristics: ['Team Building', 'Motivational Communication', 'Conflict Resolution', 'Talent Development', 'Positive Culture Creation']
   },
   interactions: [
-    'Verbally affirm their impact and express genuine appreciation.',
-    'Be open to connection; share your own hopes and ideas with them.',
-    'Celebrate successes with them, both big and small.',
-    'Don\'t be overly cynical or dismissive of their optimism.'
+    'Include them in decisions that affect team dynamics and relationships.',
+    'Give them opportunities to celebrate others and build team morale.',
+    'Be patient with their need to process decisions relationally.',
+    'Help them develop skills for having difficult but necessary conversations.'
   ],
   combinations: [
     {
-      title: 'Enthusiast-Catalyst (The Rallying Reformer)',
-      description: 'This individual blends the Catalyst\'s disruptive truth with the Enthusiast\'s infectious optimism. They have a unique ability to call out what\'s wrong while simultaneously painting a compelling, hopeful picture of the future that rallies people to the cause with passion.'
+      title: 'Enthusiast-Catalyst (The Inspiring Revolutionary)',
+      description: 'This combination creates leaders who can challenge systems while maintaining relational connection. They bring people along with change rather than forcing it, inspiring others to embrace transformation through relationship and shared vision.'
     },
     {
-      title: 'Enthusiast-Servant (The Joyful Worker)',
-      description: 'This individual brings a contagious, positive energy to the work of service. They understand that how the work gets done (with joy, connection, and encouragement) is just as important as the work itself, and they excel at building team morale.'
+      title: 'Enthusiast-Servant (The Encouraging Helper)',
+      description: 'This blend produces people who serve others with exceptional relational warmth. They don\'t just meet practical needs; they do so in ways that build people up and make them feel valued, combining tangible help with emotional encouragement.'
     },
     {
-      title: 'Enthusiast-Host (The Generous Celebrant)',
-      description: 'This person loves to use their resources to create joyful and connecting experiences. Their gift of giving is expressed through hosting incredible parties, planning memorable group trips, and celebrating others in lavish, hospitable ways that build community.'
+      title: 'Enthusiast-Erudite (The Relational Teacher)',
+      description: 'This combination creates educators who make learning relational and inspiring. They combine deep knowledge with the ability to connect with people, making education both intellectually rigorous and emotionally engaging.'
+    },
+    {
+      title: 'Enthusiast-Lover (The Healing Connector)',
+      description: 'This blend creates individuals who bring both encouragement and deep emotional healing. They don\'t just inspire people; they create safe spaces where wounded hearts can heal while being affirmed and supported toward wholeness.'
+    },
+    {
+      title: 'Enthusiast-Strategist (The Vision-Casting Leader)',
+      description: 'This combination produces leaders who can both see the future and inspire others to work toward it. They combine strategic planning with the ability to rally teams around a compelling vision, making long-term goals feel exciting and achievable.'
+    },
+    {
+      title: 'Enthusiast-Host (The Generous Encourager)',
+      description: 'This blend combines relational building with strategic generosity. They don\'t just encourage with words; they invest resources wisely to empower others, creating environments where people feel both inspired and practically supported to succeed.'
     }
   ],
-  commission: 'Hebrews 10:24-25 - "And let us consider how we may spur one another on toward love and good deeds, not giving up meeting together, as some are in the habit of doing, but encouraging one another—and all the more as you see the Day approaching."'
+  commission: 'Acts 4:36: "Joseph, a Levite from Cyprus, whom the apostles called Barnabas (which means Son of Encouragement)."'
 }
 
 export default function EnthusiastPage() {

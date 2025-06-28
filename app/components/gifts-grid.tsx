@@ -15,6 +15,8 @@ const gifts = [
     textColor: 'text-red-900',
     metaphor: 'The Volcano',
     coreQuestion: 'What is the truth that will unlock transformation here?',
+    coreEnergizer: 'Willingness to Confront Reality',
+    coreDrive: 'Transformation',
     description: 'A visionary and pioneering force, driven by a need for truth and a passion for revolutionary transformation.',
     words: ['Innovative', 'Challenger', 'Assured', 'Discerning', 'Go-getting', 'Adventurous']
   },
@@ -27,6 +29,8 @@ const gifts = [
     textColor: 'text-yellow-900',
     metaphor: 'The Harvester',
     coreQuestion: 'What needs to be done, and who is doing it?',
+    coreEnergizer: 'Diligent Work Ethic',
+    coreDrive: 'Practical Service',
     description: 'Possess a divine compulsion to meet practical needs through tangible action and faithful work.',
     words: ['Industrious', 'Hands-on', 'Consistent', 'Meticulous', 'Supportive', 'Conscientious']
   },
@@ -39,6 +43,8 @@ const gifts = [
     textColor: 'text-amber-900',
     metaphor: 'The Wisdom Tree',
     coreQuestion: 'Is this subject worthy of my intellectual energy?',
+    coreEnergizer: 'Pursuit of Deep Understanding',
+    coreDrive: 'Knowledge and Truth',
     description: 'Carry a divine hunger for truth and understanding, called to learn with rigor and share knowledge with clarity.',
     words: ['Analytical', 'Thorough', 'Patient', 'Precise', 'Knowledgeable', 'Insightful']
   },
@@ -51,6 +57,8 @@ const gifts = [
     textColor: 'text-rose-900',
     metaphor: 'The Magnet',
     coreQuestion: 'Are we building a bond?',
+    coreEnergizer: 'Positive Connection',
+    coreDrive: 'Relational Unity',
     description: 'Operate under a divine mandate to champion the potential in others and foster meaningful connections.',
     words: ['Enthusiastic', 'Rallying', 'Expressive', 'Affirming', 'Motivational', 'Interpersonal']
   },
@@ -63,6 +71,8 @@ const gifts = [
     textColor: 'text-green-900',
     metaphor: 'The Silo',
     coreQuestion: 'How are we stewarding our resources?',
+    coreEnergizer: 'Strategic Generosity',
+    coreDrive: 'Resource Multiplication',
     description: 'Understand that all resources are entrusted to them for the benefit of others through strategic stewardship.',
     words: ['Generous', 'Multiplier', 'Hospitable', 'Prudent', 'Empowering', 'Abundant']
   },
@@ -75,6 +85,8 @@ const gifts = [
     textColor: 'text-gray-900',
     metaphor: 'The Ship\'s Helm',
     coreQuestion: 'Where are we going, and what is the best way to get there?',
+    coreEnergizer: 'Vision Clarity',
+    coreDrive: 'Strategic Direction',
     description: 'Carry a divine capacity to see future possibilities and architect the systems required to make them reality.',
     words: ['Decisive', 'Goal-oriented', 'Authoritative', 'Systematic', 'Developmental', 'Architectural']
   },
@@ -87,6 +99,8 @@ const gifts = [
     textColor: 'text-purple-900',
     metaphor: 'The Heart',
     coreQuestion: 'Is this a safe place for the heart?',
+    coreEnergizer: 'Emotional Safety',
+    coreDrive: 'Compassionate Healing',
     description: 'Carry a divine heart that beats with compassion for the suffering and wounded, bringing healing presence.',
     words: ['Empathetic', 'Accepting', 'Nurturing', 'Rescuing', 'Gentle', 'Patient']
   }
@@ -139,9 +153,19 @@ export function GiftsGrid() {
                     {gift.description}
                   </p>
 
-                  <div className="mb-6">
+                  <div className="mb-4">
                     <p className={`text-sm font-medium ${gift.textColor} mb-2`}>Core Question:</p>
                     <p className="text-sm italic text-gray-600">"{gift.coreQuestion}"</p>
+                  </div>
+
+                  <div className="mb-4">
+                    <p className={`text-sm font-medium ${gift.textColor} mb-2`}>Core Energizer:</p>
+                    <p className="text-sm text-gray-600">{gift.coreEnergizer}</p>
+                  </div>
+
+                  <div className="mb-6">
+                    <p className={`text-sm font-medium ${gift.textColor} mb-2`}>Core Drive:</p>
+                    <p className="text-sm text-gray-600">{gift.coreDrive}</p>
                   </div>
 
                   <div className="mb-6">

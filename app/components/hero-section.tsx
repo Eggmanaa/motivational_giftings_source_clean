@@ -5,6 +5,7 @@ import { motion } from 'framer-motion'
 import { Heart, Book, Users } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import Link from 'next/link'
+import Image from 'next/image'
 
 export function HeroSection() {
   return (
@@ -18,11 +19,14 @@ export function HeroSection() {
           transition={{ duration: 0.8 }}
         >
           <div className="flex justify-center mb-8">
-            <div className="relative">
-              <Heart className="h-20 w-20 text-amber-600" />
-              <div className="absolute -top-2 -right-2 bg-white rounded-full p-2 shadow-lg">
-                <span className="text-2xl font-bold text-amber-600">7</span>
-              </div>
+            <div className="relative w-32 h-32 md:w-40 md:h-40">
+              <Image
+                src="/The 7 Gifts of the Father Transparent Background.png"
+                alt="The 7 Gifts of the Father"
+                fill
+                className="object-contain"
+                priority
+              />
             </div>
           </div>
           
@@ -37,8 +41,14 @@ export function HeroSection() {
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
-            <Link href="/understanding">
+            <Link href="/assessment">
               <Button size="lg" className="bg-amber-600 hover:bg-amber-700 text-white px-8 py-3 text-lg">
+                <Users className="mr-2 h-5 w-5" />
+                Take the Assessment
+              </Button>
+            </Link>
+            <Link href="/understanding">
+              <Button variant="outline" size="lg" className="border-amber-600 text-amber-600 hover:bg-amber-50 px-8 py-3 text-lg">
                 <Users className="mr-2 h-5 w-5" />
                 Discover Your Profile
               </Button>

@@ -2,7 +2,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Book, Heart, Users, Crown, Flame } from 'lucide-react'
+import { Book, Crown, Users, Cross, Flame } from 'lucide-react'
 import Link from 'next/link'
 import { Button } from '@/components/ui/button'
 
@@ -118,14 +118,14 @@ export default function FoundationPage() {
           </div>
 
           <div className="bg-blue-50 rounded-xl p-6 text-center">
-            <Crown className="h-12 w-12 text-blue-600 mx-auto mb-4" />
+            <Cross className="h-12 w-12 text-blue-600 mx-auto mb-4" />
             <h3 className="text-xl font-bold text-blue-900 mb-2">Jesus's Gifts</h3>
             <p className="text-blue-800 text-sm mb-2">Ephesians 4:11-16</p>
             <p className="text-blue-700">Ministry roles to equip the church for service and maturity</p>
           </div>
 
           <div className="bg-amber-50 rounded-xl p-6 text-center">
-            <Heart className="h-12 w-12 text-amber-600 mx-auto mb-4" />
+            <Crown className="h-12 w-12 text-amber-600 mx-auto mb-4" />
             <h3 className="text-xl font-bold text-amber-900 mb-2">Father's Gifts</h3>
             <p className="text-amber-800 text-sm mb-2">Romans 12:6-8</p>
             <p className="text-amber-700">Personality-based motivational drives wired at birth</p>

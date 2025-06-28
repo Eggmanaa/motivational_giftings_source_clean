@@ -5,17 +5,20 @@ import { motion } from 'framer-motion'
 import { ArrowLeft, ArrowRight, BookOpen, Users, Target, Lightbulb, AlertTriangle, Crown, MessageSquare, Puzzle } from 'lucide-react'
 import Link from 'next/link'
 import { Button } from '@/components/ui/button'
+import Image from 'next/image'
 
 interface GiftData {
   name: string
   subtitle: string
   nextGift: { name: string; path: string }
   prevGift: { name: string; path: string }
+  logoPath?: string
   colors: {
     primary: string
     secondary: string
-    text: string
     accent: string
+    light: string
+    text: string
     gradient: string
   }
   metaphor: {
@@ -55,7 +58,7 @@ export function GiftLayout({ gift }: GiftLayoutProps) {
   const MetaphorIcon = gift.metaphor.icon
 
   return (
-    <div className={`min-h-screen ${gift.colors.secondary}`}>
+    <div className={`min-h-screen ${gift.colors.light}`}>
       {/* Hero Section */}
       <section className={`bg-gradient-to-br ${gift.colors.gradient} text-white py-20`}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -65,7 +68,21 @@ export function GiftLayout({ gift }: GiftLayoutProps) {
             transition={{ duration: 0.8 }}
             className="text-center"
           >
-            <MetaphorIcon className="h-20 w-20 mx-auto mb-8 text-white/90" />
+            {gift.logoPath ? (
+              <div className="flex justify-center mb-8">
+                <div className="relative w-32 h-32 md:w-40 md:h-40">
+                  <Image
+                    src={gift.logoPath}
+                    alt={`${gift.name} logo`}
+                    fill
+                    className="object-contain"
+                    priority
+                  />
+                </div>
+              </div>
+            ) : (
+              <MetaphorIcon className="h-20 w-20 mx-auto mb-8 text-white/90" />
+            )}
             <h1 className="text-4xl md:text-6xl font-bold mb-4">{gift.name}</h1>
             <p className="text-2xl md:text-3xl mb-8 text-white/90">{gift.subtitle}</p>
             <div className="bg-white/10 backdrop-blur-sm rounded-lg p-6 max-w-3xl mx-auto">

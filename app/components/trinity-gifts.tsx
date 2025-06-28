@@ -2,7 +2,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Flame, Crown, Heart } from 'lucide-react'
+import { Flame, Cross, Crown } from 'lucide-react'
 
 const trinityGifts = [
   {
@@ -15,14 +15,14 @@ const trinityGifts = [
   {
     title: "The Gifts of Jesus",
     reference: "Ephesians 4:11-16", 
-    icon: Crown,
+    icon: Cross,
     color: "bg-blue-500",
     description: "Ministry orientations and callings that equip the church for service and maturity. These include apostles, prophets, evangelists, pastors, and teachers—specific roles designed to build up the body of Christ and prepare believers for works of service."
   },
   {
     title: "The Gifts of the Father",
     reference: "Romans 12:6-8",
-    icon: Heart,
+    icon: Crown,
     color: "bg-amber-500",
     description: "Personality-based motivational drives that come wired into us at birth, forming the core of who we are and how we naturally operate in the world and the Church. These seven gifts shape our personalities, drive our decisions, and determine how we naturally approach life and relationships."
   }

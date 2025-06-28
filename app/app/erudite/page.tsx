@@ -1,106 +1,123 @@
 
 'use client'
 
+import { motion } from 'framer-motion'
 import { GiftLayout } from '@/components/gift-layout'
-import { TreePine } from 'lucide-react'
+import { TreePine, BookOpen, Users, Target, ChevronRight } from 'lucide-react'
+import Link from 'next/link'
+import { Button } from '@/components/ui/button'
 
 const giftData = {
   name: 'The Erudite',
   subtitle: 'The Gift of Teaching',
   nextGift: { name: 'The Enthusiast', path: '/enthusiast' },
   prevGift: { name: 'The Servant of All', path: '/servant' },
+  logoPath: '/The Erudite The Gift of Teaching.png',
   colors: {
-    primary: 'bg-amber-800',
-    secondary: 'bg-amber-50',
-    text: 'text-amber-900',
-    accent: 'bg-amber-100',
-    gradient: 'from-amber-700 to-amber-900'
+    primary: 'bg-[#4b3428]',
+    secondary: 'bg-[#d8c4b2]',
+    accent: 'bg-[#a49c8e]',
+    light: 'bg-amber-50',
+    text: 'text-[#4b3428]',
+    gradient: 'from-[#4b3428] to-[#a49c8e]'
   },
   metaphor: {
     title: 'The Wisdom Tree',
-    description: 'The tree represents the Erudite\'s deep, rooted, and life-giving approach to knowledge. The color Brown symbolizes the earthy, grounding nature of true wisdom—like rich soil that provides a foundation for growth. The deep roots of the tree symbolize their thorough research, the sturdy trunk represents their stable knowledge base, and the spreading branches offer the fruit of their wisdom to those who wish to learn from them.',
+    description: 'The wisdom tree represents deep-rooted knowledge that grows slowly but surely, branching out into many areas of understanding. Like a majestic tree that provides shelter and sustenance, those with the gift of teaching offer wisdom, insight, and intellectual nourishment to all who seek truth.',
     icon: TreePine
   },
-  profileSummary: 'Those blessed with the Gift of Teaching carry a divine hunger for truth and understanding. This is not merely intelligence but a sacred calling to learn with rigor, and then to share that knowledge with clarity and patience. They are natural scholars and mentors who find deep fulfillment in helping others grow in wisdom and see the world with greater clarity.',
+  profileSummary: 'The Erudite carries a divine hunger for truth and understanding, called to learn with rigor and share knowledge with clarity. They are intellectual architects who build bridges between complex concepts and practical understanding, driven by an insatiable curiosity and a commitment to accuracy.',
   foundationalVerses: [
-    'Romans 12:7: "The one who teaches, in his teaching."',
-    '2 Timothy 2:15: "Do your best to present yourself to God as one approved, a worker who does not need to be ashamed and who correctly handles the word of truth."'
+    'Romans 12:7 - "If it is teaching, then teach."',
+    '2 Timothy 2:15 - "Study to show yourself approved, a worker who does not need to be ashamed, rightly dividing the word of truth."'
   ],
   descriptiveWords: ['Analytical', 'Thorough', 'Patient', 'Precise', 'Knowledgeable', 'Insightful'],
   coreFramework: {
     question: 'Is this subject worthy of my intellectual energy?',
-    questionDescription: 'The Erudite filters the world through a lens of intellectual substance. Before investing their energy, they instinctively assess if a topic has sufficient depth and truth to justify the rigorous process of mastery.',
-    energizer: 'Deep Study & Genuine Curiosity from Others',
-    energizerDescription: 'They are energized by uninterrupted time for deep research and reflection. This energy is compounded when others show genuine curiosity and a sincere desire to learn what they have discovered.',
-    drive: 'To Acquire & Disseminate Knowledge',
-    driveDescription: 'They are driven by an insatiable desire to acquire a mastery-level understanding of complex subjects and feel a compulsion to disseminate that knowledge with clarity and precision.'
+    questionDescription: 'The Erudite carefully evaluates whether a topic merits deep investigation. They don\'t pursue knowledge for its own sake but seek understanding that has lasting value and practical application.',
+    energizer: 'Pursuit of Deep Understanding',
+    energizerDescription: 'Erudites are energized by intellectual discovery and the process of learning. They thrive when given time and space to research, analyze, and understand complex subjects thoroughly.',
+    drive: 'Knowledge and Truth',
+    driveDescription: 'They are compelled to seek truth through rigorous study and to share that knowledge with clarity and precision, ensuring that understanding is built on solid foundations.'
   },
   strengths: [
     {
       title: 'Intellectual Rigor',
-      description: 'They possess a deep commitment to accuracy, researching subjects thoroughly to ensure their understanding is complete, precise, and built on a foundation of fact.'
+      description: 'They approach learning with systematic thoroughness, ensuring that their understanding is based on solid research and careful analysis.'
     },
     {
-      title: 'Clarity of Thought',
-      description: 'They excel at breaking down complex and intimidating subjects into logical, understandable components, making knowledge accessible and clear for others.'
+      title: 'Clear Communication',
+      description: 'They have a gift for making complex concepts understandable, breaking down difficult ideas into digestible, logical progressions.'
     },
     {
-      title: 'Patient Mentorship',
-      description: 'They are patient teachers who give others the time and space needed to learn, understanding that true growth in wisdom is a process, not an event.'
+      title: 'Patient Scholarship',
+      description: 'They are willing to invest the time necessary for deep understanding, not rushing to conclusions but building knowledge carefully and methodically.'
     },
     {
-      title: 'Pattern Recognition',
-      description: 'Their analytical nature allows them to see connections and underlying principles that others often miss, bringing insightful clarity to complex problems.'
+      title: 'Wisdom Application',
+      description: 'Beyond just accumulating facts, they understand how to apply knowledge practically and help others benefit from their insights.'
     }
   ],
   challenges: [
     {
       title: 'Analysis Paralysis',
-      description: 'They can become so focused on gathering information and thinking through every nuance that they struggle to take timely action.'
+      description: 'Their desire for thoroughness can sometimes prevent timely decision-making or action, as they feel the need to research everything completely.'
     },
     {
       title: 'Intellectual Pride',
-      description: 'Their deep knowledge can sometimes lead to impatience or condescension toward those who don\'t share their commitment to accuracy.'
+      description: 'Their deep knowledge can sometimes lead to condescension toward those who haven\'t studied as thoroughly or don\'t share their intellectual curiosity.'
     },
     {
-      title: 'Tendency Toward Isolation',
-      description: 'They can become so absorbed in their studies and research that they neglect relationships.'
+      title: 'Isolation in Study',
+      description: 'Their love of learning can lead to social withdrawal, preferring books and research to relational interaction, potentially missing important interpersonal connections.'
     }
   ],
   contentions: [
-    { gift: 'Catalyst', conflict: 'Thorough Analysis vs. Swift Intuition' },
-    { gift: 'Servant of All', conflict: 'Prolonged Analysis vs. Decisive Action' },
-    { gift: 'Enthusiast', conflict: 'Quiet Contemplation vs. Enthusiastic Expression' },
-    { gift: 'Lover', conflict: 'Head-Level Logic vs. Heart-Level Feeling' },
-    { gift: 'Strategist', conflict: 'Comprehensive Analysis vs. Decisive Action' },
-    { gift: 'Host', conflict: 'Theoretical Exploration vs. Practical Investment' }
+    { gift: 'Catalyst', conflict: 'Thorough Analysis vs. Swift Action' },
+    { gift: 'Servant', conflict: 'Theoretical Knowledge vs. Practical Application' },
+    { gift: 'Enthusiast', conflict: 'Objective Truth vs. Relational Harmony' },
+    { gift: 'Lover', conflict: 'Logical Precision vs. Emotional Sensitivity' },
+    { gift: 'Strategist', conflict: 'Deep Research vs. Strategic Timing' },
+    { gift: 'Host', conflict: 'Academic Pursuit vs. Resource Stewardship' }
   ],
   leadershipStyle: {
-    title: 'The Wise Teacher',
-    description: 'Erudite leaders lead through wisdom, clarity, and the intellectual development of their team. They don\'t just give answers; they teach people how to think.',
-    characteristics: ['Mentoring Focus', 'Clarity of Communication', 'Evidence-Based Decisions', 'Fostering Learning Culture', 'Principled Guidance']
+    title: 'Wisdom-Based Authority',
+    description: 'Teaching-oriented leaders lead through knowledge, insight, and the ability to help others understand complex situations.',
+    characteristics: ['Knowledge-Based Decisions', 'Thoughtful Analysis', 'Clear Communication', 'Patient Mentoring', 'Research-Driven Planning']
   },
   interactions: [
-    'Ask them thoughtful questions and show a genuine interest in what they are studying.',
-    'Give them time and space to think before expecting an answer.',
-    'Appreciate their desire for accuracy and don\'t dismiss their attention to detail.',
-    'Bring them interesting problems to analyze and puzzles to solve.'
+    'Give them time to research and think before expecting decisions or opinions.',
+    'Respect their need for accuracy and don\'t pressure them to speak before they\'re ready.',
+    'Engage them in meaningful, substantive conversations about topics they care about.',
+    'Value their insights and create opportunities for them to share their knowledge.'
   ],
   combinations: [
     {
-      title: 'Erudite-Catalyst (The Principled Reformer)',
-      description: 'A powerful combination of intuitive truth-telling and rigorous intellectual honesty. This person doesn\'t just challenge the status quo; they do it with well-researched facts and a clear, logical case that is difficult to refute.'
+      title: 'Erudite-Catalyst (The Revolutionary Scholar)',
+      description: 'This combination produces individuals who challenge systems with well-researched facts and intellectual honesty. They don\'t just intuitively know something is wrong; they can prove it with data and propose evidence-based solutions.'
     },
     {
-      title: 'Erudite-Servant (The Meticulous Craftsman)',
-      description: 'This person combines practical, hands-on skill with a deep commitment to precision and accuracy. They are the master craftspeople who not only do the work but do it with an expert\'s knowledge and a dedication to getting every detail right.'
+      title: 'Erudite-Servant (The Practical Academic)',
+      description: 'This blend creates people who not only learn deeply but apply their knowledge practically. They bridge the gap between theory and application, ensuring that their research benefits others through tangible, hands-on implementation.'
     },
     {
-      title: 'Erudite-Host (The Wise Investor)',
-      description: 'This individual combines a deep understanding of data and principles with a talent for resource management. They make prudent, well-researched decisions about how to invest time, money, and energy for the most fruitful and sustainable outcomes.'
+      title: 'Erudite-Enthusiast (The Inspiring Teacher)',
+      description: 'This combination produces educators who make learning exciting and relational. They combine deep knowledge with the ability to connect with people, making complex subjects accessible and inspiring others to pursue their own learning journey.'
+    },
+    {
+      title: 'Erudite-Lover (The Compassionate Scholar)',
+      description: 'This blend creates individuals who pursue knowledge with deep empathy for how it affects people. They research not just for understanding but to help heal and restore, ensuring that their learning serves the emotional and spiritual needs of others.'
+    },
+    {
+      title: 'Erudite-Strategist (The Visionary Researcher)',
+      description: 'This combination produces long-term thinkers who use research to inform strategic planning. They don\'t just study the present but investigate trends and possibilities to help organizations make wise, future-oriented decisions.'
+    },
+    {
+      title: 'Erudite-Host (The Resource-Wise Scholar)',
+      description: 'This blend combines intellectual pursuit with strategic resource management. They understand how to invest in learning and knowledge-building in ways that multiply wisdom and benefit the broader community through well-stewardarded intellectual resources.'
     }
   ],
-  commission: 'Proverbs 4:7: "The beginning of wisdom is this: Get wisdom. Though it cost all you have, get understanding."'
+  commission: 'Ezra 7:10: "For Ezra had devoted himself to the study and observance of the Law of the Lord, and to teaching its decrees and laws in Israel."'
 }
 
 export default function EruditePage() {
