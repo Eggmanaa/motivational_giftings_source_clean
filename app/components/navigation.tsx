@@ -3,9 +3,10 @@
 
 import { useState } from 'react'
 import Link from 'next/link'
+import Image from 'next/image'
 import { usePathname } from 'next/navigation'
 import { cn } from '@/lib/utils'
-import { Menu, X, Home, BookOpen, Users, Heart, Target } from 'lucide-react'
+import { Menu, X, Home, BookOpen, Users, Target } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 
 const gifts = [
@@ -34,9 +35,17 @@ export function Navigation() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
-          <Link href="/" className="flex items-center space-x-2">
-            <Heart className="h-8 w-8 text-amber-600" />
-            <span className="font-bold text-lg text-gray-900">7 Motivational Giftings</span>
+          <Link href="/" className="flex items-center space-x-3">
+            <div className="relative w-10 h-10 page-logo-enhancement">
+              <Image
+                src="/The 7 Gifts of the Father Transparent Background.png"
+                alt="The 7 Gifts of the Father"
+                fill
+                className="object-contain"
+                sizes="40px"
+              />
+            </div>
+            <span className="font-bold text-lg text-gray-900">The 7 Gifts of the Father</span>
           </Link>
 
           {/* Desktop Navigation */}

@@ -3,6 +3,21 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Gift logo visibility enhancements */
+.gift-logo-shadow {
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.15)) drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+  transition: filter 0.3s ease;
+}
+
+.gift-logo-shadow:hover {
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.2)) drop-shadow(0 3px 6px rgba(0, 0, 0, 0.15));
+}
+
+/* Page logo styling for enhanced visibility */
+.page-logo-enhancement {
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
 @layer base {
   :root {
     --background: 0 0% 100%;

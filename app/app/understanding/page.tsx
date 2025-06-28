@@ -2,7 +2,8 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Users, Volume2, MessageCircle, ArrowRight } from 'lucide-react'
+import Image from 'next/image'
+import { Volume2, MessageCircle, ArrowRight } from 'lucide-react'
 import Link from 'next/link'
 import { Button } from '@/components/ui/button'
 
@@ -16,7 +17,17 @@ export default function UnderstandingPage() {
           transition={{ duration: 0.8 }}
           className="text-center mb-16"
         >
-          <Users className="h-16 w-16 text-indigo-600 mx-auto mb-8" />
+          <div className="flex justify-center mb-8">
+            <div className="relative w-16 h-16 page-logo-enhancement">
+              <Image
+                src="/The 7 Gifts of the Father Transparent Background.png"
+                alt="The 7 Gifts of the Father"
+                fill
+                className="object-contain"
+                sizes="64px"
+              />
+            </div>
+          </div>
           <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
             Understanding Your Motivational Profile
           </h1>

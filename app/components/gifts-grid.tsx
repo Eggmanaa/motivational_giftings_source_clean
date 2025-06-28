@@ -3,6 +3,7 @@
 
 import { motion } from 'framer-motion'
 import Link from 'next/link'
+import Image from 'next/image'
 import { ArrowRight } from 'lucide-react'
 
 const gifts = [
@@ -14,6 +15,7 @@ const gifts = [
     bgColor: 'bg-red-50',
     textColor: 'text-red-900',
     metaphor: 'The Volcano',
+    logoPath: '/The Catalyst The Gift of Prophecy Logo.png',
     coreQuestion: 'What is the truth that will unlock transformation here?',
     coreEnergizer: 'Willingness to Confront Reality',
     coreDrive: 'Transformation',
@@ -28,6 +30,7 @@ const gifts = [
     bgColor: 'bg-yellow-50',
     textColor: 'text-yellow-900',
     metaphor: 'The Harvester',
+    logoPath: '/The Servant of All The Gift of Service Logo.png',
     coreQuestion: 'What needs to be done, and who is doing it?',
     coreEnergizer: 'Diligent Work Ethic',
     coreDrive: 'Practical Service',
@@ -42,6 +45,7 @@ const gifts = [
     bgColor: 'bg-amber-50',
     textColor: 'text-amber-900',
     metaphor: 'The Wisdom Tree',
+    logoPath: '/The Erudite The Gift of the Teacher Logo.png',
     coreQuestion: 'Is this subject worthy of my intellectual energy?',
     coreEnergizer: 'Pursuit of Deep Understanding',
     coreDrive: 'Knowledge and Truth',
@@ -56,6 +60,7 @@ const gifts = [
     bgColor: 'bg-rose-50',
     textColor: 'text-rose-900',
     metaphor: 'The Magnet',
+    logoPath: '/The Enthusiast The Gift of Encouragement Logo.png',
     coreQuestion: 'Are we building a bond?',
     coreEnergizer: 'Positive Connection',
     coreDrive: 'Relational Unity',
@@ -70,6 +75,7 @@ const gifts = [
     bgColor: 'bg-green-50',
     textColor: 'text-green-900',
     metaphor: 'The Silo',
+    logoPath: '/The Host The Gift of Giving Logo.png',
     coreQuestion: 'How are we stewarding our resources?',
     coreEnergizer: 'Strategic Generosity',
     coreDrive: 'Resource Multiplication',
@@ -84,6 +90,7 @@ const gifts = [
     bgColor: 'bg-gray-50',
     textColor: 'text-gray-900',
     metaphor: 'The Ship\'s Helm',
+    logoPath: '/The Strategist The Gift of Leadership Logo.png',
     coreQuestion: 'Where are we going, and what is the best way to get there?',
     coreEnergizer: 'Vision Clarity',
     coreDrive: 'Strategic Direction',
@@ -98,6 +105,7 @@ const gifts = [
     bgColor: 'bg-purple-50',
     textColor: 'text-purple-900',
     metaphor: 'The Heart',
+    logoPath: '/The Lover The Gift of Mercy Logo.png',
     coreQuestion: 'Is this a safe place for the heart?',
     coreEnergizer: 'Emotional Safety',
     coreDrive: 'Compassionate Healing',
@@ -137,6 +145,19 @@ export function GiftsGrid() {
             >
               <Link href={gift.path} className="group block h-full">
                 <div className={`${gift.bgColor} rounded-lg p-8 h-full hover:shadow-xl transition-all duration-300 group-hover:scale-105`}>
+                  {/* Gift Logo */}
+                  <div className="flex justify-center mb-6">
+                    <div className="relative w-24 h-24 gift-logo-shadow">
+                      <Image
+                        src={gift.logoPath}
+                        alt={`${gift.name} logo`}
+                        fill
+                        className="object-contain"
+                        sizes="96px"
+                      />
+                    </div>
+                  </div>
+                  
                   <div className={`bg-gradient-to-r ${gift.color} text-white px-4 py-2 rounded-full text-sm font-medium inline-block mb-4`}>
                     {gift.metaphor}
                   </div>

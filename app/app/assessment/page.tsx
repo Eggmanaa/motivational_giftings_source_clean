@@ -2,7 +2,8 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Users, ArrowRight, CheckCircle } from 'lucide-react'
+import Image from 'next/image'
+import { ArrowRight, CheckCircle } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import Link from 'next/link'
 
@@ -16,7 +17,17 @@ export default function AssessmentPage() {
           transition={{ duration: 0.8 }}
           className="text-center"
         >
-          <Users className="h-20 w-20 text-amber-600 mx-auto mb-8" />
+          <div className="flex justify-center mb-8">
+            <div className="relative w-20 h-20 page-logo-enhancement">
+              <Image
+                src="/The 7 Gifts of the Father Transparent Background.png"
+                alt="The 7 Gifts of the Father"
+                fill
+                className="object-contain"
+                sizes="80px"
+              />
+            </div>
+          </div>
           <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
             The 7 Motivational Giftings
             <span className="block text-amber-600">Assessment Tool</span>

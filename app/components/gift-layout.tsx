@@ -147,7 +147,7 @@ export function GiftLayout({ gift }: GiftLayoutProps) {
             <div className="grid grid-cols-2 gap-3">
               {gift.descriptiveWords.map((word, index) => (
                 <div key={index} className={`${gift.colors.accent} rounded-lg p-3 text-center`}>
-                  <span className={`font-medium ${gift.colors.text}`}>{word}</span>
+                  <span className="font-medium text-white">{word}</span>
                 </div>
               ))}
             </div>
@@ -167,21 +167,21 @@ export function GiftLayout({ gift }: GiftLayoutProps) {
             
             <div className="grid md:grid-cols-3 gap-8">
               <div className={`${gift.colors.accent} rounded-lg p-6`}>
-                <h3 className={`text-xl font-bold ${gift.colors.text} mb-3`}>Core Question</h3>
-                <p className="font-medium text-gray-900 mb-3">"{gift.coreFramework.question}"</p>
-                <p className="text-gray-700 text-sm">{gift.coreFramework.questionDescription}</p>
+                <h3 className="text-xl font-bold text-white mb-3">Core Question</h3>
+                <p className="font-medium text-white mb-3">"{gift.coreFramework.question}"</p>
+                <p className="text-white/90 text-sm">{gift.coreFramework.questionDescription}</p>
               </div>
               
               <div className={`${gift.colors.accent} rounded-lg p-6`}>
-                <h3 className={`text-xl font-bold ${gift.colors.text} mb-3`}>Core Energizer</h3>
-                <p className="font-medium text-gray-900 mb-3">{gift.coreFramework.energizer}</p>
-                <p className="text-gray-700 text-sm">{gift.coreFramework.energizerDescription}</p>
+                <h3 className="text-xl font-bold text-white mb-3">Core Energizer</h3>
+                <p className="font-medium text-white mb-3">{gift.coreFramework.energizer}</p>
+                <p className="text-white/90 text-sm">{gift.coreFramework.energizerDescription}</p>
               </div>
               
               <div className={`${gift.colors.accent} rounded-lg p-6`}>
-                <h3 className={`text-xl font-bold ${gift.colors.text} mb-3`}>Core Drive</h3>
-                <p className="font-medium text-gray-900 mb-3">{gift.coreFramework.drive}</p>
-                <p className="text-gray-700 text-sm">{gift.coreFramework.driveDescription}</p>
+                <h3 className="text-xl font-bold text-white mb-3">Core Drive</h3>
+                <p className="font-medium text-white mb-3">{gift.coreFramework.drive}</p>
+                <p className="text-white/90 text-sm">{gift.coreFramework.driveDescription}</p>
               </div>
             </div>
           </div>
@@ -248,8 +248,8 @@ export function GiftLayout({ gift }: GiftLayoutProps) {
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
               {gift.contentions.map((contention, index) => (
                 <div key={index} className={`${gift.colors.accent} rounded-lg p-4`}>
-                  <h4 className={`font-bold ${gift.colors.text} mb-2`}>{contention.gift}</h4>
-                  <p className="text-gray-700 text-sm">{contention.conflict}</p>
+                  <h4 className="font-bold text-white mb-2">{contention.gift}</h4>
+                  <p className="text-white/90 text-sm">{contention.conflict}</p>
                 </div>
               ))}
             </div>
@@ -316,8 +316,8 @@ export function GiftLayout({ gift }: GiftLayoutProps) {
             <div className="space-y-6">
               {gift.combinations.map((combo, index) => (
                 <div key={index} className={`${gift.colors.accent} rounded-lg p-6`}>
-                  <h4 className={`text-lg font-bold ${gift.colors.text} mb-3`}>{combo.title}</h4>
-                  <p className="text-gray-700">{combo.description}</p>
+                  <h4 className="text-lg font-bold text-white mb-3">{combo.title}</h4>
+                  <p className="text-white/90">{combo.description}</p>
                 </div>
               ))}
             </div>
