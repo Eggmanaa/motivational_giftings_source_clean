@@ -12,18 +12,18 @@ const giftData = {
   subtitle: 'The Gift of Teaching',
   nextGift: { name: 'The Enthusiast', path: '/enthusiast' },
   prevGift: { name: 'The Servant of All', path: '/servant' },
-  logoPath: '/The Erudite The Gift of Teaching.png',
+  logoPath: '/The Erudite The Gift of the Teacher Logo.png',
   colors: {
-    primary: 'bg-[#4b3428]',
-    secondary: 'bg-[#d8c4b2]',
-    accent: 'bg-[#a49c8e]',
+    primary: 'bg-[#8B4513]',
+    secondary: 'bg-[#DAA520]',
+    accent: 'bg-[#B8860B]',
     light: 'bg-amber-50',
-    text: 'text-[#4b3428]',
-    gradient: 'from-[#4b3428] to-[#a49c8e]'
+    text: 'text-[#8B4513]',
+    gradient: 'from-[#8B4513] to-[#B8860B]'
   },
   metaphor: {
-    title: 'The Wisdom Tree',
-    description: 'The wisdom tree represents deep-rooted knowledge that grows slowly but surely, branching out into many areas of understanding. Like a majestic tree that provides shelter and sustenance, those with the gift of teaching offer wisdom, insight, and intellectual nourishment to all who seek truth.',
+    title: 'The Ancient Oak',
+    description: 'The Ancient Oak represents deep-rooted knowledge that grows slowly but surely, branching out into many areas of understanding. Like a majestic oak that provides shelter and sustenance, those with the gift of teaching offer wisdom, insight, and intellectual nourishment to all who seek truth.',
     icon: TreePine
   },
   profileSummary: 'The Erudite carries a divine hunger for truth and understanding, called to learn with rigor and share knowledge with clarity. They are intellectual architects who build bridges between complex concepts and practical understanding, driven by an insatiable curiosity and a commitment to accuracy.',
