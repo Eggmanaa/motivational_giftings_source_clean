@@ -70,18 +70,22 @@ export function GiftLayout({ gift }: GiftLayoutProps) {
           >
             {gift.logoPath ? (
               <div className="flex justify-center mb-8">
-                <div className="relative w-32 h-32 md:w-40 md:h-40">
-                  <Image
-                    src={gift.logoPath}
-                    alt={`${gift.name} logo`}
-                    fill
-                    className="object-contain"
-                    priority
-                  />
+                <div className="bg-white/95 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-white/20">
+                  <div className="relative w-32 h-32 md:w-40 md:h-40">
+                    <Image
+                      src={gift.logoPath}
+                      alt={`${gift.name} logo`}
+                      fill
+                      className="object-contain drop-shadow-sm"
+                      priority
+                    />
+                  </div>
                 </div>
               </div>
             ) : (
-              <MetaphorIcon className="h-20 w-20 mx-auto mb-8 text-white/90" />
+              <div className="bg-white/95 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-white/20 w-fit mx-auto mb-8">
+                <MetaphorIcon className="h-20 w-20 text-gray-700" />
+              </div>
             )}
             <h1 className="text-4xl md:text-6xl font-bold mb-4">{gift.name}</h1>
             <p className="text-2xl md:text-3xl mb-8 text-white/90">{gift.subtitle}</p>
