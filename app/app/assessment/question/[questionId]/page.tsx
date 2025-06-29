@@ -34,10 +34,10 @@ const questions: QuestionData[] = [
     options: [
       { id: "A", text: "Help them create a step-by-step plan to overcome this setback and get back on track." },
       { id: "B", text: "Offer practical help, like running errands or cooking a meal, to lighten their load." },
-      { id: "C", text: "Listen with deep compassion, offering comfort and empathy while protecting them from any further pain." },
+      { id: "C", text: "Sit with them in their pain, listening without judgment and making them feel safe, letting them know their feelings are valid and you won't leave their side." },
       { id: "D", text: "Logically analyze the situation with them to understand what went wrong and what can be learned." },
       { id: "E", text: "Frankly and honestly point out the root cause of the failure so they can learn and grow from it." },
-      { id: "F", text: "Lift their spirits through positive affirmations, point out their innate strengths, and inspire them to overcome." },
+      { id: "F", text: "Immediately start pointing out their strengths, re-framing the failure as a setup for a comeback, and inspiring them with a vision of future success." },
       { id: "G", text: "Offer to strategically invest in a solution for them—perhaps by connecting them to a key resource, paying for a course to help them, or funding a step that empowers them to succeed." }
     ]
   },
@@ -50,8 +50,8 @@ const questions: QuestionData[] = [
       { id: "C", text: "Successfully leading a team or organization toward a shared, meaningful goal." },
       { id: "D", text: "Seeing my generous contributions of time or money make a real difference in someone's life." },
       { id: "E", text: "Speaking truth that inspires or challenges others to improve themselves or a situation." },
-      { id: "F", text: "Relating with people on a heart level and making them feel valued and inspired." },
-      { id: "G", text: "Sensing someone's pain and being able to bring them comfort, peace, and hope." }
+      { id: "F", text: "Creating a fun, high-energy atmosphere where a group of people connect, celebrate, and are inspired toward a common goal." },
+      { id: "G", text: "Sitting one-on-one with someone who is hurting, absorbing their pain, and providing a quiet, safe presence that brings them comfort and healing, and a deep connection between us." }
     ]
   },
   {
@@ -64,7 +64,7 @@ const questions: QuestionData[] = [
       { id: "D", text: "How the decision will impact the peace and emotional security of my loved ones." },
       { id: "E", text: "How this decision can be a catalyst for transformation, either by funding a revolutionary idea, confronting a broken system, or taking a bold risk for a cause I believe in." },
       { id: "F", text: "The practical, immediate needs that this decision can solve or address." },
-      { id: "G", text: "How this decision can create positive, exciting life experiences and build deeper relationships with those I love." }
+      { id: "G", text: "How this decision can create fun, memorable, and celebratory experiences that energize my relationships." }
     ]
   },
   {
@@ -85,7 +85,7 @@ const questions: QuestionData[] = [
     question: "My ideal way to spend a Saturday is:",
     options: [
       { id: "A", text: "Tackling and completing a project on my to-do list." },
-      { id: "B", text: "Volunteering for a cause or helping someone in need." },
+      { id: "B", text: "Creating a peaceful, unhurried space to connect deeply with my loved ones, making sure they feel emotionally seen, safe, and unconditionally accepted." },
       { id: "C", text: "Quietly reading, studying, or exploring a topic that fascinates me." },
       { id: "D", text: "Spending quality time with friends, laughing, and strengthening our relationships." },
       { id: "E", text: "Hosting a get-together, providing incredible food and a welcoming atmosphere." },
@@ -112,7 +112,7 @@ const questions: QuestionData[] = [
     options: [
       { id: "A", text: "Break it down into smaller, manageable tasks and start working on the first step." },
       { id: "B", text: "Step back to see the big picture and develop a systematic strategy to overcome it." },
-      { id: "C", text: "Connect with people who might have insights and talk through potential solutions." },
+      { id: "C", text: "Rally a team together, generating positive energy and brainstorming creative solutions in a collaborative, upbeat atmosphere." },
       { id: "D", text: "Identify the core principle or truth at the heart of the problem and get started on solving the issue right away." },
       { id: "E", text: "Withdraw to think deeply and analyze the problem from all angles before acting." },
       { id: "F", text: "Consider the emotional impact on everyone involved and seek a harmonious solution." },
@@ -127,9 +127,9 @@ const questions: QuestionData[] = [
       { id: "B", text: "Helping them find clarity by patiently analyzing their situation, researching solutions, and offering a well-thought-out, logical perspective." },
       { id: "C", text: "Helping them develop a plan for their future and reach their full potential." },
       { id: "D", text: "Giving others honest feedback, even if the truth is hard, because I want them to grow." },
-      { id: "E", text: "Providing for them generously and thoughtfully, often through well-chosen gifts or acts of service." },
-      { id: "F", text: "Affirming their value, helping them live to their full potential, and celebrating their successes." },
-      { id: "G", text: "Showing them deep empathy, protecting their hearts, and making them feel safe and seen." }
+      { id: "E", text: "Thoughtfully and generously providing for their needs with the resources I have, often through strategic gifts or financial support that empowers them." },
+      { id: "F", text: "Verbally affirming their value, celebrating their successes with genuine excitement, and inspiring them with a vision of who they can become." },
+      { id: "G", text: "Creating a safe harbor for their feelings, absorbing their anxieties without judgment, and fiercely protecting their emotional well-being." }
     ]
   },
   {
@@ -137,12 +137,12 @@ const questions: QuestionData[] = [
     question: "In a discussion, I am most likely to be the one who:",
     options: [
       { id: "A", text: "Keeps the conversation focused on the main goal or vision." },
-      { id: "B", text: "Brings energy, connection, and enthusiasm, rallying others around my desired outcome." },
+      { id: "B", text: "Lights up the room with positive energy, builds bridges between people, and motivates the group with an inspiring and optimistic perspective." },
       { id: "C", text: "Listens quietly and speaks only when I have a well-thought-out point to make." },
       { id: "D", text: "Activates others to action on a new idea or plan I came up with and becomes impatient with those impeding forward movement on the idea." },
-      { id: "E", text: "Manages the conversation gracefully, ensuring it is productive and respectful." },
+      { id: "E", text: "Asks practical questions about the resources required, ensuring the ideas being discussed are financially sound and sustainable." },
       { id: "F", text: "Focuses on finding a practical, actionable solution to the issue at hand." },
-      { id: "G", text: "Enjoys being with everyone, mediating disagreements, and ensuring that everyone's feelings are considered." }
+      { id: "G", text: "Scans the room to sense unspoken hurts or tensions, gently mediates to protect individuals from feeling attacked, and ensures the emotional climate feels safe for everyone." }
     ]
   },
   {
@@ -164,9 +164,9 @@ const questions: QuestionData[] = [
     options: [
       { id: "A", text: "How I can deploy it as part of a long-range plan to accelerate progress toward a key objective or vision." },
       { id: "B", text: "To use it to help someone I know who is in immediate, practical need." },
-      { id: "C", text: "To use it to bring specific comfort or healing to someone who is hurting." },
+      { id: "C", text: "To use it to bring specific comfort, joy, hope or healing to someone who is hurting or close to me." },
       { id: "D", text: "To use it to fund an entrepreneurial venture or to go on a far-flung, wild adventure." },
-      { id: "E", text: "To spend it on a passion or an experience that leads to connection with those I love." },
+      { id: "E", text: "To spend it on a fun, celebratory experience that brings people together and creates lasting, joyful memories." },
       { id: "F", text: "How I can steward and multiply this windfall to strategically empower others and fund generous, future opportunities." },
       { id: "G", text: "To take time to research the wisest, most logical way to use the money before doing anything." }
     ]
