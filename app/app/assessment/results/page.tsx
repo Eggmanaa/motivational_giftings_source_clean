@@ -7,6 +7,7 @@ import { BarChart, Bar, XAxis, YAxis, ResponsiveContainer, Cell } from 'recharts
 import { Trophy, ArrowRight, RotateCcw, Download } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import Link from 'next/link'
+import Image from 'next/image'
 
 // Answer key mapping from requirements
 const answerKeyMapping = {
@@ -31,49 +32,56 @@ const giftDetails = {
     name: 'The Catalyst',
     subtitle: 'The Gift of Prophecy',
     path: '/catalyst',
-    color: '#de370b',
+    color: '#dc2626',
+    logoPath: '/The Catalyst The Gift of Prophecy Logo.png',
     description: 'A visionary and pioneering force, driven by a need for truth and a passion for revolutionary transformation.'
   },
   Servant: {
     name: 'The Servant of All',
     subtitle: 'The Gift of Service',
     path: '/servant',
-    color: '#eaa80e',
+    color: '#eab308',
+    logoPath: '/The Servant of All The Gift of Service Logo.png',
     description: 'Possess a divine compulsion to meet practical needs through tangible action and faithful work.'
   },
   Erudite: {
     name: 'The Erudite',
     subtitle: 'The Gift of Teaching',
     path: '/erudite',
-    color: '#4b3428',
+    color: '#ea580c',
+    logoPath: '/The Erudite The Gift of the Teacher Logo.png',
     description: 'Carry a divine hunger for truth and understanding, called to learn with rigor and share knowledge with clarity.'
   },
   Enthusiast: {
     name: 'The Enthusiast',
     subtitle: 'The Gift of Encouragement',
     path: '/enthusiast',
-    color: '#c88b6c',
+    color: '#f43f5e',
+    logoPath: '/The Enthusiast The Gift of Encouragement Logo.png',
     description: 'Operate under a divine mandate to champion the potential in others and foster meaningful connections.'
   },
   Host: {
     name: 'The Host',
     subtitle: 'The Gift of Giving',
     path: '/host',
-    color: '#33b575',
+    color: '#16a34a',
+    logoPath: '/The Host The Gift of Giving Logo.png',
     description: 'Understand that all resources are entrusted to them for the benefit of others through strategic stewardship.'
   },
   Strategist: {
     name: 'The Strategist',
     subtitle: 'The Gift of Leadership',
     path: '/strategist',
-    color: '#4c4a4a',
+    color: '#6b7280',
+    logoPath: '/The Strategist The Gift of Leadership Logo.png',
     description: 'Carry a divine capacity to see future possibilities and architect the systems required to make them reality.'
   },
   Lover: {
     name: 'The Lover',
     subtitle: 'The Gift of Mercy',
     path: '/lover',
-    color: '#5a488f',
+    color: '#a855f7',
+    logoPath: '/The Lover The Gift of Mercy Logo.png',
     description: 'Carry a divine heart that beats with compassion for the suffering and wounded, bringing healing presence.'
   }
 }
@@ -237,6 +245,20 @@ export default function ResultsPage() {
           >
             <div className="text-center">
               <h2 className="text-2xl font-bold text-gray-900 mb-2">Your Primary Gift</h2>
+              
+              {/* Gift Logo */}
+              <div className="flex justify-center mb-6">
+                <div className="relative w-24 h-24 bg-white/95 backdrop-blur-sm rounded-2xl shadow-lg p-3">
+                  <Image
+                    src={topGift[1].gift.logoPath}
+                    alt={`${topGift[1].gift.name} Logo`}
+                    fill
+                    className="object-contain drop-shadow-sm"
+                    sizes="96px"
+                  />
+                </div>
+              </div>
+              
               <h3 className="text-3xl md:text-4xl font-bold mb-2" style={{ color: topGift[1].gift.color }}>
                 {topGift[1].gift.name}
               </h3>
@@ -315,6 +337,19 @@ export default function ResultsPage() {
                 className="bg-white rounded-lg p-6 shadow-lg border-l-4"
                 style={{ borderLeftColor: data.gift.color }}
               >
+                {/* Gift Logo */}
+                <div className="flex justify-center mb-4">
+                  <div className="relative w-16 h-16 bg-white/95 backdrop-blur-sm rounded-xl shadow-md p-2">
+                    <Image
+                      src={data.gift.logoPath}
+                      alt={`${data.gift.name} Logo`}
+                      fill
+                      className="object-contain drop-shadow-sm"
+                      sizes="64px"
+                    />
+                  </div>
+                </div>
+                
                 <div className="flex items-center justify-between mb-3">
                   <h3 className="font-bold text-gray-900">{data.gift.name}</h3>
                   <div 

@@ -1,4 +1,5 @@
 
+
 'use client'
 
 import { motion } from 'framer-motion'
@@ -14,12 +15,12 @@ const giftData = {
   prevGift: { name: 'The Catalyst', path: '/catalyst' },
   logoPath: '/The Servant of All The Gift of Service Logo.png',
   colors: {
-    primary: 'bg-[#eaa80e]',
-    secondary: 'bg-[#482604]',
-    accent: 'bg-[#1b0b04]',
+    primary: 'bg-yellow-500',
+    secondary: 'bg-yellow-600',
+    accent: 'bg-yellow-700',
     light: 'bg-yellow-50',
-    text: 'text-[#482604]',
-    gradient: 'from-[#eaa80e] to-[#482604]'
+    text: 'text-yellow-900',
+    gradient: 'from-yellow-500 to-yellow-700'
   },
   metaphor: {
     title: 'The Harvester',
@@ -34,92 +35,93 @@ const giftData = {
   descriptiveWords: ['Industrious', 'Hands-on', 'Consistent', 'Meticulous', 'Supportive', 'Conscientious'],
   coreFramework: {
     question: 'What needs to be done, and who is doing it?',
-    questionDescription: 'The Servant naturally identifies practical gaps and immediately moves to fill them. They instinctively see what others miss and take ownership of ensuring nothing falls through the cracks.',
+    questionDescription: 'The Servant of All instinctively scans for unmet practical needs and takes responsibility for ensuring they are addressed. They naturally think in terms of tasks, processes, and the step-by-step work required to serve others effectively.',
     energizer: 'Diligent Work Ethic',
-    energizerDescription: 'Servants are energized by productivity and the tangible results of hard work. They thrive in environments where effort is valued and practical needs are prioritized.',
+    energizerDescription: 'Servants are energized by being around others who share their commitment to hard work and excellence. They thrive in environments where quality work is valued and appreciated.',
     drive: 'Practical Service',
-    driveDescription: 'They are compelled to meet immediate, practical needs through hands-on action, finding deep fulfillment in work that directly benefits others and makes a tangible difference.'
+    driveDescription: 'They are compelled to meet tangible, practical needs through faithful work and reliable action. Their greatest joy comes from knowing their labor has genuinely helped someone in a meaningful way.'
   },
   strengths: [
     {
       title: 'Unwavering Dependability',
-      description: 'They consistently follow through on commitments and can be trusted to complete tasks with excellence, even when no one is watching.'
+      description: 'They possess a rare level of reliability that others can count on. When they commit to something, it gets done with excellence and on time.'
+    },
+    {
+      title: 'Excellence in Execution',
+      description: 'They have a natural drive for quality and attention to detail that ensures work is not just completed but completed well.'
     },
     {
       title: 'Practical Problem-Solving',
-      description: 'They have an innate ability to see practical solutions and implement them efficiently, often fixing problems others don\'t even notice.'
+      description: 'They excel at finding practical, effective solutions to real-world problems and implementing them efficiently.'
     },
     {
-      title: 'Selfless Work Ethic',
-      description: 'They find genuine satisfaction in hard work done for others\' benefit, often going above and beyond what is required or expected.'
-    },
-    {
-      title: 'Detail-Oriented Excellence',
-      description: 'They naturally pay attention to details that others overlook, ensuring that work is done right the first time with thoroughness and care.'
+      title: 'Faithful Endurance',
+      description: 'They possess the perseverance to stick with tasks through completion, even when the work is difficult or unrecognized.'
     }
   ],
   challenges: [
     {
-      title: 'Resentment Toward the Uncommitted',
-      description: 'Their strong work ethic can lead to frustration with those who don\'t share their level of commitment or follow-through.'
+      title: 'Tendency to Over-Commit',
+      description: 'Their desire to help can lead them to take on more than they can handle, resulting in burnout and resentment.'
     },
     {
       title: 'Difficulty Saying No',
-      description: 'Their servant heart can lead to overcommitment, taking on more than they can handle while struggling to set healthy boundaries.'
+      description: 'They may struggle to set healthy boundaries and prioritize their own needs when others are asking for help.'
     },
     {
-      title: 'Feeling Undervalued',
-      description: 'Because their work is often behind-the-scenes, they may struggle with feeling unnoticed or unappreciated for their contributions.'
+      title: 'Criticism of Others\' Work Standards',
+      description: 'Their high standards for quality work can lead to frustration and criticism when others don\'t meet their expectations.'
     }
   ],
   contentions: [
-    { gift: 'Catalyst', conflict: 'Steady Process vs. Disruptive Change' },
+    { gift: 'Catalyst', conflict: 'Process vs. Disruption' },
     { gift: 'Enthusiast', conflict: 'Task Focus vs. Relationship Focus' },
-    { gift: 'Lover', conflict: 'Justice vs. Mercy' },
-    { gift: 'Strategist', conflict: 'Immediate Action vs. Long-term Planning' },
-    { gift: 'Erudite', conflict: 'Practical Application vs. Theoretical Knowledge' },
-    { gift: 'Host', conflict: 'Work Ethic vs. Strategic Investment' }
+    { gift: 'Lover', conflict: 'Practical Help vs. Emotional Support' },
+    { gift: 'Strategist', conflict: 'Present Tasks vs. Future Vision' },
+    { gift: 'Erudite', conflict: 'Action vs. Analysis' },
+    { gift: 'Host', conflict: 'Direct Service vs. Resource Management' }
   ],
   leadershipStyle: {
-    title: 'Servant Leadership',
-    description: 'Service-oriented leaders lead by example, earning respect through consistent action and practical wisdom.',
-    characteristics: ['Leading by Example', 'Practical Solutions', 'Team Support', 'Consistent Reliability', 'Humble Authority']
+    title: 'Lead by Example',
+    description: 'Service-oriented leaders inspire through their work ethic and commitment to excellence.',
+    characteristics: ['Model Excellence', 'Practical Leadership', 'Servant Leadership', 'Task Management', 'Reliability']
   },
   interactions: [
-    'Give them clear, practical tasks with defined outcomes.',
-    'Recognize and appreciate their behind-the-scenes contributions.',
-    'Don\'t micromanage; they work best when trusted to complete tasks their way.',
-    'Help them set boundaries to prevent overcommitment and burnout.'
+    'Appreciate their behind-the-scenes work and acknowledge their contributions.',
+    'Give them clear expectations and the resources they need to do excellent work.',
+    'Don\'t take advantage of their willingness to help; respect their time and energy.',
+    'Include them in planning so they understand how their work fits into the bigger picture.'
   ],
   combinations: [
     {
-      title: 'Servant-Catalyst (The Revolutionary Worker)',
-      description: 'This combination produces someone who doesn\'t just talk about change but works tirelessly to implement it. They challenge systems through their actions, demonstrating better ways through practical excellence and persistent effort.'
+      title: 'Servant-Catalyst (The Practical Pioneer)',
+      description: 'This combination creates someone who not only sees what needs to change but is willing to roll up their sleeves and do the practical work required to make it happen. They lead transformation through consistent, excellent action.'
     },
     {
-      title: 'Servant-Erudite (The Practical Scholar)',
-      description: 'This blend creates individuals who not only learn deeply but apply their knowledge practically. They bridge the gap between theory and application, making complex ideas accessible through hands-on demonstration and practical implementation.'
+      title: 'Servant-Erudite (The Teaching Practitioner)',
+      description: 'This blend produces individuals who not only research and understand concepts deeply but also know how to apply them practically. They make excellent trainers who can both teach and demonstrate skills effectively.'
     },
     {
-      title: 'Servant-Enthusiast (The Supportive Encourager)',
-      description: 'This combination produces people who build others up through both words and actions. They don\'t just cheer people on; they roll up their sleeves and help practically, offering encouragement through tangible support and unwavering reliability.'
+      title: 'Servant-Enthusiast (The Inspiring Helper)',
+      description: 'This person combines the Servant\'s practical helpfulness with the Enthusiast\'s relational warmth. They serve others with genuine joy and create positive, encouraging environments through their actions and attitude.'
     },
     {
-      title: 'Servant-Lover (The Compassionate Helper)',
-      description: 'This blend creates individuals who serve with exceptional tenderness and emotional intelligence. They not only meet practical needs but do so with deep empathy, ensuring that their service also ministers to the heart and dignity of those they help.'
+      title: 'Servant-Lover (The Healing Helper)',
+      description: 'This blend creates someone who provides both practical and emotional support. They meet tangible needs while also being sensitive to people\'s emotional states, offering comprehensive care that addresses both body and heart.'
     },
     {
-      title: 'Servant-Strategist (The Systematic Builder)',
-      description: 'This combination produces leaders who build lasting systems through patient, methodical work. They combine visionary thinking with practical implementation, creating sustainable structures that serve others long-term.'
+      title: 'Servant-Strategist (The Systems Builder)',
+      description: 'This combination produces leaders who can both envision efficient systems and implement them. They excel at creating sustainable processes that serve others effectively over the long term.'
     },
     {
-      title: 'Servant-Host (The Practical Steward)',
-      description: 'This blend combines hands-on service with wise resource management. They not only work hard but work smart, multiplying their impact through strategic use of time, energy, and resources while maintaining their commitment to practical excellence.'
+      title: 'Servant-Host (The Generous Worker)',
+      description: 'This blend combines faithful work with strategic generosity. They not only serve with their hands but also use resources wisely to multiply their impact, creating systems of service that empower others to give as well.'
     }
   ],
-  commission: 'Mark 10:43-44: "Not so with you. Instead, whoever wants to become great among you must be your servant, and whoever wants to be first must be slave of all."'
+  commission: 'Matthew 23:11: "The greatest among you will be your servant."'
 }
 
 export default function ServantPage() {
   return <GiftLayout gift={giftData} />
 }
+

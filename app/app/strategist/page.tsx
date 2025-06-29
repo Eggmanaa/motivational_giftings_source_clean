@@ -1,9 +1,10 @@
 
+
 'use client'
 
 import { motion } from 'framer-motion'
 import { GiftLayout } from '@/components/gift-layout'
-import { Compass, Target, Users, ChevronRight } from 'lucide-react'
+import { Compass, Eye, Users, Target, ChevronRight } from 'lucide-react'
 import Link from 'next/link'
 import { Button } from '@/components/ui/button'
 
@@ -14,112 +15,113 @@ const giftData = {
   prevGift: { name: 'The Host', path: '/host' },
   logoPath: '/The Strategist The Gift of Leadership Logo.png',
   colors: {
-    primary: 'bg-[#c2c1be]',
-    secondary: 'bg-[#121212]',
-    accent: 'bg-[#4c4a4a]',
+    primary: 'bg-gray-500',
+    secondary: 'bg-gray-600',
+    accent: 'bg-gray-700',
     light: 'bg-gray-50',
-    text: 'text-[#121212]',
-    gradient: 'from-[#c2c1be] to-[#4c4a4a]'
+    text: 'text-gray-900',
+    gradient: 'from-gray-500 to-gray-700'
   },
   metaphor: {
     title: 'The Ship\'s Helm',
-    description: 'The ship\'s helm represents the power to set direction and navigate toward a destination. Like a skilled captain who can read the winds, currents, and stars to guide a vessel safely to port, those with the gift of leadership have the ability to see the path forward and guide others toward meaningful destinations.',
+    description: 'The ship\'s helm represents the steady, purposeful guidance that keeps an organization moving toward its destination despite changing winds and currents. Like a skilled helmsman who reads both the immediate conditions and the distant horizon, those with the gift of leadership navigate toward long-term vision while managing present realities.',
     icon: Compass
   },
-  profileSummary: 'The Strategist carries a divine capacity to see future possibilities and architect the systems required to make them reality. They are organizational builders who think in terms of long-term impact, sustainable growth, and systematic development of people and processes.',
+  profileSummary: 'The Strategist carries a divine capacity to see future possibilities and architect the systems required to make them reality. They are natural visionaries and systematic builders, driven by the ability to envision what could be and the determination to create the pathways to achieve it.',
   foundationalVerses: [
     'Romans 12:8 - "If it is to lead, do it diligently."',
-    'Proverbs 29:18 - "Where there is no vision, the people perish."'
+    'Proverbs 27:14 - "Where there is no vision, the people perish."'
   ],
   descriptiveWords: ['Decisive', 'Goal-oriented', 'Authoritative', 'Systematic', 'Developmental', 'Architectural'],
   coreFramework: {
     question: 'Where are we going, and what is the best way to get there?',
-    questionDescription: 'The Strategist instinctively evaluates current direction and develops comprehensive plans to reach meaningful destinations. They see both the big picture and the step-by-step process needed to achieve long-term goals.',
+    questionDescription: 'The Strategist instinctively thinks in terms of vision and systems. They naturally evaluate situations based on their alignment with long-term objectives and the systematic steps required to achieve them.',
     energizer: 'Vision Clarity',
-    energizerDescription: 'Strategists are energized by clear vision and the opportunity to build systems that will create lasting impact. They thrive when they can see progress toward meaningful, long-term objectives.',
+    energizerDescription: 'Strategists are energized by clear, compelling visions of the future and the opportunity to build systems that make those visions reality. They thrive when working toward meaningful, long-term goals.',
     drive: 'Strategic Direction',
-    driveDescription: 'They are compelled to provide direction and create sustainable systems that will enable others to succeed long-term, building organizational capacity and developing people to reach their full potential.'
+    driveDescription: 'They are compelled to create clear direction and systematic pathways toward meaningful goals. Their greatest satisfaction comes from seeing well-designed systems successfully achieve their intended outcomes.'
   },
   strengths: [
     {
       title: 'Visionary Thinking',
-      description: 'They have the ability to see future possibilities and opportunities that others miss, thinking beyond immediate circumstances to long-term potential.'
+      description: 'They possess an exceptional ability to envision future possibilities and see the big picture in ways that others cannot.'
     },
     {
-      title: 'Systems Building',
-      description: 'They excel at creating organizational structures, processes, and systems that enable sustained growth and effectiveness over time.'
-    },
-    {
-      title: 'People Development',
-      description: 'They have a natural ability to see potential in others and create pathways for growth and development, building leadership capacity in those they lead.'
+      title: 'Systems Architecture',
+      description: 'They excel at designing and implementing systematic approaches that turn visions into achievable, step-by-step realities.'
     },
     {
       title: 'Strategic Decision-Making',
-      description: 'They can make difficult decisions based on long-term vision rather than short-term pressure, maintaining focus on ultimate objectives even under stress.'
+      description: 'They have a natural ability to make decisions that align with long-term objectives rather than just addressing immediate concerns.'
+    },
+    {
+      title: 'Development of Others',
+      description: 'They are gifted at recognizing potential in others and creating opportunities for people to grow and contribute to larger objectives.'
     }
   ],
   challenges: [
     {
-      title: 'Impatience with Process',
-      description: 'Their focus on long-term vision can sometimes lead to impatience with necessary processes or people who don\'t share their sense of urgency.'
+      title: 'Impatience with Details',
+      description: 'Their focus on big-picture vision can sometimes lead them to overlook important details or become impatient with necessary but mundane tasks.'
     },
     {
-      title: 'Tendency to Control',
-      description: 'Their natural leadership abilities can sometimes become controlling, micromanaging others rather than empowering them to lead in their own areas.'
+      title: 'Tendency to Overwhelm Others',
+      description: 'Their ambitious visions and systematic approaches can sometimes feel overwhelming or unrealistic to others who don\'t share their strategic perspective.'
     },
     {
-      title: 'Neglect of Present Needs',
-      description: 'Their focus on future vision can sometimes cause them to overlook immediate needs or concerns that require attention in the present moment.'
+      title: 'Difficulty with Immediate Needs',
+      description: 'Their long-term focus can make it challenging for them to respond effectively to immediate, urgent needs that don\'t fit into their strategic plans.'
     }
   ],
   contentions: [
-    { gift: 'Catalyst', conflict: 'Systematic Planning vs. Impulsive Revolution' },
-    { gift: 'Servant', conflict: 'Long-term Planning vs. Immediate Action' },
-    { gift: 'Erudite', conflict: 'Strategic Timing vs. Thorough Research' },
-    { gift: 'Enthusiast', conflict: 'Long-term Planning vs. Immediate Connection' },
-    { gift: 'Host', conflict: 'Systematic Planning vs. Generous Investment' },
-    { gift: 'Lover', conflict: 'Strategic Direction vs. Individual Care' }
+    { gift: 'Catalyst', conflict: 'Impulsive Revolution vs. The Master Plan' },
+    { gift: 'Servant', conflict: 'Present Tasks vs. Future Vision' },
+    { gift: 'Erudite', conflict: 'Present Understanding vs. Future Vision' },
+    { gift: 'Enthusiast', conflict: 'Present Relationships vs. Future Goals' },
+    { gift: 'Lover', conflict: 'Strategic Efficiency vs. Individual Care' },
+    { gift: 'Host', conflict: 'Resource Investment vs. Vision Investment' }
   ],
   leadershipStyle: {
     title: 'Visionary Architect',
-    description: 'Leadership-oriented leaders lead through vision-casting and systematic development of people and organizations.',
-    characteristics: ['Vision Casting', 'Strategic Planning', 'Organization Building', 'People Development', 'Long-term Thinking']
+    description: 'Leadership-oriented leaders guide through strategic vision and systematic development.',
+    characteristics: ['Vision Casting', 'Strategic Planning', 'Systems Development', 'People Development', 'Long-term Focus']
   },
   interactions: [
-    'Give them opportunities to cast vision and plan for the future.',
-    'Include them in strategic decisions and long-term planning processes.',
-    'Allow them to develop systems and processes that improve organizational effectiveness.',
-    'Help them balance long-term vision with attention to immediate needs and people.'
+    'Respect their need to understand how immediate tasks fit into the bigger picture.',
+    'Support their long-term thinking and don\'t pressure them for quick fixes to complex problems.',
+    'Help them communicate their vision in ways that others can understand and embrace.',
+    'Appreciate their commitment to systematic development and sustainable growth.'
   ],
   combinations: [
     {
-      title: 'Strategist-Catalyst (The Revolutionary Architect)',
-      description: 'This combination produces leaders who can both envision transformation and build the systems to sustain it. They don\'t just disrupt; they architect better alternatives and create lasting change through strategic planning and systematic implementation.'
+      title: 'Strategist-Catalyst (The Systematic Transformer)',
+      description: 'This combination produces visionaries who can both see what needs to change and architect the long-term systems to make it happen. They bring both prophetic insight and strategic planning to create sustainable, revolutionary change.'
     },
     {
-      title: 'Strategist-Servant (The Builder-Leader)',
-      description: 'This blend creates leaders who build through hands-on involvement and example. They don\'t just plan from a distance; they work alongside their team, demonstrating the vision through their own diligent effort and practical engagement.'
+      title: 'Strategist-Servant (The Systems Builder)',
+      description: 'This blend creates leaders who can both envision efficient systems and implement them through diligent work. They excel at creating sustainable processes that serve others effectively over the long term.'
     },
     {
-      title: 'Strategist-Erudite (The Research-Based Visionary)',
-      description: 'This combination produces leaders who base their strategic planning on solid research and deep understanding. They don\'t just have intuitive vision; they can support their direction with well-researched facts and comprehensive analysis.'
+      title: 'Strategist-Erudite (The Visionary Scholar)',
+      description: 'This person combines long-term strategic thinking with rigorous research and analysis. They create visions that are both ambitious and intellectually sound, backed by thorough understanding and careful planning.'
     },
     {
-      title: 'Strategist-Enthusiast (The Inspiring Visionary)',
-      description: 'This blend creates leaders who can both see the future and inspire others to work toward it. They combine strategic planning with relational skills, making long-term goals feel exciting and achievable for their teams.'
+      title: 'Strategist-Enthusiast (The Visionary Motivator)',
+      description: 'This combination produces leaders who can both create compelling long-term visions and rally people to pursue them. They excel at strategic planning that inspires and motivates teams toward ambitious goals.'
     },
     {
-      title: 'Strategist-Host (The Resource-Backed Visionary)',
-      description: 'This combination produces leaders who can both envision the future and fund its realization. They understand how to deploy resources strategically to build sustainable systems and create lasting organizational capacity.'
+      title: 'Strategist-Lover (The Caring Leader)',
+      description: 'This blend creates leaders who combine strategic vision with deep care for people. They design systems and pursue goals that prioritize human dignity and emotional well-being alongside organizational success.'
     },
     {
-      title: 'Strategist-Lover (The Compassionate Leader)',
-      description: 'This blend creates leaders who build systems with deep care for individual needs and emotional well-being. They ensure that their strategic planning includes attention to how changes will affect people and prioritize creating emotionally safe environments.'
+      title: 'Strategist-Host (The Visionary Investor)',
+      description: 'This combination produces leaders who can both envision long-term impact and deploy resources strategically to achieve it. They excel at creating sustainable systems that multiply both vision and resources over time.'
     }
   ],
-  commission: 'Nehemiah 2:12: "I had not told anyone what my God had put in my heart to do for Jerusalem."'
+  commission: 'Nehemiah 2:17-18: "Then I said to them, \'You see the trouble we are in: Jerusalem lies in ruins, and its gates have been burned with fire. Come, let us rebuild the wall of Jerusalem, and we will no longer be in disgrace.\' I also told them about the gracious hand of my God on me and what the king had said to me. They replied, \'Let us start rebuilding.\' So they began this good work."'
 }
 
 export default function StrategistPage() {
   return <GiftLayout gift={giftData} />
 }
+

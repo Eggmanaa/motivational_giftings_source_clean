@@ -1,4 +1,5 @@
 
+
 'use client'
 
 import { motion } from 'framer-motion'
@@ -14,12 +15,12 @@ const giftData = {
   prevGift: { name: 'The Lover', path: '/lover' },
   logoPath: '/The Catalyst The Gift of Prophecy Logo.png',
   colors: {
-    primary: 'bg-[#581a11]',
-    secondary: 'bg-[#de370b]',
-    accent: 'bg-[#a0230e]',
+    primary: 'bg-red-600',
+    secondary: 'bg-red-700',
+    accent: 'bg-red-800',
     light: 'bg-red-50',
-    text: 'text-[#581a11]',
-    gradient: 'from-[#581a11] to-[#de370b]'
+    text: 'text-red-900',
+    gradient: 'from-red-600 to-red-800'
   },
   metaphor: {
     title: 'The Volcano',
@@ -123,3 +124,4 @@ const giftData = {
 export default function CatalystPage() {
   return <GiftLayout gift={giftData} />
 }
+
