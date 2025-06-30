@@ -76,7 +76,7 @@ export default function AssessmentPage() {
 
             <div className="text-center">
               <p className="text-sm text-gray-600 mb-6">
-                Estimated time: 10-15 minutes
+                Estimated time: 30 minutes
               </p>
               
               <Link href="/assessment/question/1">
