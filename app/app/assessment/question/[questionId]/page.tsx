@@ -1,7 +1,7 @@
 
 'use client'
 
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useCallback, useRef } from 'react'
 import { motion } from 'framer-motion'
 import { ArrowLeft, ArrowRight, RotateCcw } from 'lucide-react'
 import { Button } from '@/components/ui/button'
@@ -205,74 +205,198 @@ export default function QuestionPage({ params }: { params: { questionId: string 
   const currentQuestion = questions.find(q => q.id === questionId)
   
   const [rankings, setRankings] = useState<Record<string, number>>({})
-  const [responses, setResponses] = useState<Record<number, Record<string, number>>>({})
+  const [allResponses, setAllResponses] = useState<Record<number, Record<string, number>>>({})
+  const [isLoading, setIsLoading] = useState(true)
+  const [isSaving, setIsSaving] = useState(false)
+  
+  // Refs to prevent race conditions
+  const savingRef = useRef(false)
+  const currentRankingsRef = useRef<Record<string, number>>({})
 
+  // Robust localStorage operations with error handling
+  const saveToLocalStorage = useCallback((data: Record<number, Record<string, number>>) => {
+    try {
+      localStorage.setItem('assessmentResponses', JSON.stringify(data))
+      return true
+    } catch (error) {
+      console.error('Failed to save to localStorage:', error)
+      return false
+    }
+  }, [])
+
+  const loadFromLocalStorage = useCallback(() => {
+    try {
+      const saved = localStorage.getItem('assessmentResponses')
+      return saved ? JSON.parse(saved) : {}
+    } catch (error) {
+      console.error('Failed to load from localStorage:', error)
+      return {}
+    }
+  }, [])
+
+  // Initialize and load data on mount and question change
   useEffect(() => {
-    // Load saved responses from localStorage
-    const saved = localStorage.getItem('assessmentResponses')
-    if (saved) {
-      const parsedResponses = JSON.parse(saved)
-      setResponses(parsedResponses)
+    const initializeData = () => {
+      setIsLoading(true)
+      
+      // Load all responses from localStorage
+      const savedResponses = loadFromLocalStorage()
+      setAllResponses(savedResponses)
       
       // Load current question rankings if they exist
-      if (parsedResponses[questionId]) {
-        setRankings(parsedResponses[questionId])
-      }
+      const currentQuestionData = savedResponses[questionId] || {}
+      setRankings(currentQuestionData)
+      currentRankingsRef.current = currentQuestionData
+      
+      setIsLoading(false)
     }
-  }, [questionId])
 
-  const handleRankingChange = (optionId: string, rank: number) => {
-    const newRankings = { ...rankings }
-    
-    // Remove the rank from any other option that might have it
-    Object.keys(newRankings).forEach(key => {
-      if (newRankings[key] === rank) {
-        delete newRankings[key]
+    initializeData()
+  }, [questionId, loadFromLocalStorage])
+
+  // Update ref whenever rankings change
+  useEffect(() => {
+    currentRankingsRef.current = rankings
+  }, [rankings])
+
+  const handleRankingChange = useCallback((optionId: string, rank: number) => {
+    if (isSaving || savingRef.current) return // Prevent changes during save
+
+    setRankings(prevRankings => {
+      const newRankings = { ...prevRankings }
+      
+      // Remove the rank from any other option that might have it
+      Object.keys(newRankings).forEach(key => {
+        if (newRankings[key] === rank) {
+          delete newRankings[key]
+        }
+      })
+      
+      // Set the new ranking
+      newRankings[optionId] = rank
+      
+      // Auto-save current rankings to prevent data loss
+      const updatedAllResponses = {
+        ...allResponses,
+        [questionId]: newRankings
       }
+      
+      // Save immediately to localStorage and state
+      saveToLocalStorage(updatedAllResponses)
+      setAllResponses(updatedAllResponses)
+      
+      return newRankings
     })
-    
-    // Set the new ranking
-    newRankings[optionId] = rank
-    
-    setRankings(newRankings)
-  }
+  }, [questionId, allResponses, saveToLocalStorage, isSaving])
 
-  const saveAndContinue = () => {
-    // Save current rankings
+  const saveAndContinue = useCallback(async () => {
+    if (savingRef.current || isSaving) return // Prevent double-save
+    
+    savingRef.current = true
+    setIsSaving(true)
+
+    try {
+      // Get the most current rankings
+      const currentRankings = currentRankingsRef.current
+      
+      // Create updated responses with current question's rankings
+      const updatedResponses = {
+        ...allResponses,
+        [questionId]: currentRankings
+      }
+
+      // Save to localStorage with error handling
+      const saveSuccess = saveToLocalStorage(updatedResponses)
+      
+      if (saveSuccess) {
+        // Update state
+        setAllResponses(updatedResponses)
+        
+        // Small delay to ensure save completion
+        await new Promise(resolve => setTimeout(resolve, 100))
+        
+        // Navigate to next question or results
+        if (questionId < 14) {
+          router.push(`/assessment/question/${questionId + 1}`)
+        } else {
+          router.push('/assessment/results')
+        }
+      } else {
+        // Handle save failure
+        alert('Failed to save your responses. Please try again.')
+      }
+    } catch (error) {
+      console.error('Error in saveAndContinue:', error)
+      alert('An error occurred while saving. Please try again.')
+    } finally {
+      savingRef.current = false
+      setIsSaving(false)
+    }
+  }, [questionId, allResponses, saveToLocalStorage, router, isSaving])
+
+  const goBack = useCallback(() => {
+    if (isSaving || savingRef.current) return // Prevent navigation during save
+    
+    // Save current progress before going back
+    const currentRankings = currentRankingsRef.current
     const updatedResponses = {
-      ...responses,
-      [questionId]: rankings
+      ...allResponses,
+      [questionId]: currentRankings
     }
-    setResponses(updatedResponses)
-    localStorage.setItem('assessmentResponses', JSON.stringify(updatedResponses))
-    
-    // Navigate to next question or results
-    if (questionId < 14) {
-      router.push(`/assessment/question/${questionId + 1}`)
-    } else {
-      router.push('/assessment/results')
-    }
-  }
+    saveToLocalStorage(updatedResponses)
+    setAllResponses(updatedResponses)
 
-  const goBack = () => {
     if (questionId > 1) {
       router.push(`/assessment/question/${questionId - 1}`)
     } else {
       router.push('/assessment')
     }
-  }
+  }, [questionId, allResponses, saveToLocalStorage, router, isSaving])
 
-  const resetRankings = () => {
+  const resetRankings = useCallback(() => {
+    if (isSaving || savingRef.current) return // Prevent reset during save
+    
     setRankings({})
-  }
+    currentRankingsRef.current = {}
+    
+    // Also remove from localStorage
+    const updatedResponses = { ...allResponses }
+    delete updatedResponses[questionId]
+    saveToLocalStorage(updatedResponses)
+    setAllResponses(updatedResponses)
+  }, [questionId, allResponses, saveToLocalStorage, isSaving])
 
   const isComplete = Object.keys(rankings).length === 7 && 
     new Set(Object.values(rankings)).size === 7 &&
     Math.min(...Object.values(rankings)) === 1 &&
     Math.max(...Object.values(rankings)) === 7
 
+  // Loading state
+  if (isLoading) {
+    return (
+      <div className="min-h-screen bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 flex items-center justify-center">
+        <div className="text-center">
+          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-600 mx-auto mb-4"></div>
+          <p className="text-lg text-gray-600">Loading question...</p>
+        </div>
+      </div>
+    )
+  }
+
   if (!currentQuestion) {
-    return <div>Question not found</div>
+    return (
+      <div className="min-h-screen bg-gradient-to-br from-red-50 via-orange-50 to-yellow-50 flex items-center justify-center">
+        <div className="text-center">
+          <h1 className="text-2xl font-bold text-gray-900 mb-4">Question Not Found</h1>
+          <p className="text-gray-600 mb-6">The requested question could not be found.</p>
+          <Link href="/assessment">
+            <Button className="bg-blue-500 hover:bg-blue-600 text-white">
+              Return to Assessment
+            </Button>
+          </Link>
+        </div>
+      </div>
+    )
   }
 
   return (
@@ -344,14 +468,20 @@ export default function QuestionPage({ params }: { params: { questionId: string 
                 <strong>Instructions:</strong> Rank each option from 1 (most like you) to 7 (least like you). 
                 Use each number only once.
               </p>
-              <p>
-                Selected rankings: {Object.keys(rankings).length}/7 
-                {Object.keys(rankings).length > 0 && (
-                  <span className="ml-2">
-                    ({Object.values(rankings).sort((a, b) => a - b).join(', ')})
-                  </span>
-                )}
-              </p>
+              <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2">
+                <p>
+                  Selected rankings: {Object.keys(rankings).length}/7 
+                  {Object.keys(rankings).length > 0 && (
+                    <span className="ml-2">
+                      ({Object.values(rankings).sort((a, b) => a - b).join(', ')})
+                    </span>
+                  )}
+                </p>
+                <p className="text-xs text-green-600">
+                  Questions completed: {Object.keys(allResponses).length}/14
+                  {Object.keys(allResponses).length > 0 && " ✓ Auto-saved"}
+                </p>
+              </div>
             </div>
           </div>
 
@@ -360,6 +490,7 @@ export default function QuestionPage({ params }: { params: { questionId: string 
             <Button
               variant="outline"
               onClick={goBack}
+              disabled={isSaving}
               className="flex items-center"
             >
               <ArrowLeft className="mr-2 h-4 w-4" />
@@ -370,6 +501,7 @@ export default function QuestionPage({ params }: { params: { questionId: string 
               <Button
                 variant="outline"
                 onClick={resetRankings}
+                disabled={isSaving}
                 className="flex items-center"
               >
                 <RotateCcw className="mr-2 h-4 w-4" />
@@ -378,15 +510,24 @@ export default function QuestionPage({ params }: { params: { questionId: string 
 
               <Button
                 onClick={saveAndContinue}
-                disabled={!isComplete}
+                disabled={!isComplete || isSaving}
                 className={`flex items-center ${
-                  isComplete 
+                  isComplete && !isSaving
                     ? 'bg-blue-600 hover:bg-blue-700 text-white' 
                     : 'bg-gray-300 text-gray-500 cursor-not-allowed'
                 }`}
               >
-                {questionId === 14 ? 'View Results' : 'Next Question'}
-                <ArrowRight className="ml-2 h-4 w-4" />
+                {isSaving ? (
+                  <>
+                    <div className="animate-spin rounded-full h-4 w-4 border-b-2 border-white mr-2"></div>
+                    Saving...
+                  </>
+                ) : (
+                  <>
+                    {questionId === 14 ? 'View Results' : 'Next Question'}
+                    <ArrowRight className="ml-2 h-4 w-4" />
+                  </>
+                )}
               </Button>
             </div>
           </div>
