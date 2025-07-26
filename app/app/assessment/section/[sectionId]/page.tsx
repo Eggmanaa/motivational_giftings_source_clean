@@ -5,7 +5,7 @@ import { useState, useEffect } from 'react'
 import { motion } from 'framer-motion'
 import { ArrowLeft, ArrowRight, CheckCircle } from 'lucide-react'
 import { Button } from '@/components/ui/button'
-import { useRouter, useSearchParams } from 'next/navigation'
+import { useRouter } from 'next/navigation'
 import Link from 'next/link'
 
 interface SectionProps {
@@ -284,39 +284,32 @@ const section3Questions: ScenarioQuestion[] = [
 
 export default function AssessmentSection({ params }: SectionProps) {
   const router = useRouter()
-  const searchParams = useSearchParams()
   const sectionId = parseInt(params.sectionId)
-  const assessmentFor = searchParams?.get('for') || 'self'
   
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0)
   const [responses, setResponses] = useState<any>({})
   const [isComplete, setIsComplete] = useState(false)
-
-  const isForSelf = assessmentFor === 'self'
-  const pronoun = isForSelf ? 'you' : 'they'
-  const possessive = isForSelf ? 'your' : 'their'
-  const subjective = isForSelf ? 'you' : 'the person'
 
   const getSectionData = () => {
     switch (sectionId) {
       case 1:
         return {
           title: 'Section 1 of 3: Core Profile',
-          subtitle: `Rate how well each statement describes ${subjective}`,
+          subtitle: 'Rate how well each statement describes you',
           questions: section1Questions,
           type: 'likert'
         }
       case 2:
         return {
           title: 'Section 2 of 3: Priorities',
-          subtitle: `Choose the statement that is MORE like ${subjective}, even if both apply to some degree`,
+          subtitle: 'Choose the statement that is MORE like you, even if both apply to some degree',
           questions: section2Questions,
           type: 'choice'
         }
       case 3:
         return {
           title: 'Section 3 of 3: Gifts in Action',
-          subtitle: `For each scenario, choose the action ${subjective} would be MOST likely and LEAST likely to take`,
+          subtitle: 'For each scenario, choose the action you would be MOST likely and LEAST likely to take',
           questions: section3Questions,
           type: 'scenario'
         }
@@ -373,12 +366,11 @@ export default function AssessmentSection({ params }: SectionProps) {
     if (isLastQuestion) {
       // Save section responses and move to next section or results
       localStorage.setItem(`section${sectionId}Responses`, JSON.stringify(responses))
-      localStorage.setItem('assessmentFor', assessmentFor)
       
       if (sectionId < 3) {
-        router.push(`/assessment/section/${sectionId + 1}?for=${assessmentFor}`)
+        router.push(`/assessment/section/${sectionId + 1}`)
       } else {
-        router.push(`/assessment/results?for=${assessmentFor}`)
+        router.push(`/assessment/results`)
       }
     } else {
       setCurrentQuestionIndex(currentQuestionIndex + 1)
@@ -389,7 +381,7 @@ export default function AssessmentSection({ params }: SectionProps) {
     if (currentQuestionIndex > 0) {
       setCurrentQuestionIndex(currentQuestionIndex - 1)
     } else if (sectionId > 1) {
-      router.push(`/assessment/section/${sectionId - 1}?for=${assessmentFor}`)
+      router.push(`/assessment/section/${sectionId - 1}`)
     } else {
       router.push('/assessment')
     }
@@ -397,15 +389,14 @@ export default function AssessmentSection({ params }: SectionProps) {
 
   const renderLikertQuestion = (question: LikertQuestion) => {
     const currentResponse = responses[question.id]
-    const adjustedText = isForSelf ? question.text : question.text.replace(/I am /g, 'They are ').replace(/I /g, 'They ').replace(/my /g, 'their ').replace(/me /g, 'them ')
 
     return (
       <div className="space-y-6">
-        <p className="text-lg text-gray-800 leading-relaxed">{adjustedText}</p>
+        <p className="text-lg text-gray-800 leading-relaxed">{question.text}</p>
         <div className="space-y-2">
           <div className="flex justify-between text-sm text-gray-600 mb-4">
-            <span>Not at all like {pronoun}</span>
-            <span>Very much like {pronoun}</span>
+            <span>Not at all like you</span>
+            <span>Very much like you</span>
           </div>
           <div className="flex justify-center space-x-4">
             {[1, 2, 3, 4, 5].map((value) => (
@@ -436,15 +427,12 @@ export default function AssessmentSection({ params }: SectionProps) {
 
   const renderChoiceQuestion = (question: ChoiceQuestion) => {
     const currentResponse = responses[question.id]
-    const adjustedText = isForSelf ? question.text : question.text.replace(/I am /g, 'They are ').replace(/I /g, 'They ').replace(/my /g, 'their ').replace(/me /g, 'them ')
     
     return (
       <div className="space-y-6">
-        <p className="text-lg text-gray-800 leading-relaxed font-medium">{adjustedText}</p>
+        <p className="text-lg text-gray-800 leading-relaxed font-medium">{question.text}</p>
         <div className="space-y-4">
           {Object.entries(question.options).map(([key, option]) => {
-            const adjustedOptionText = isForSelf ? option.text : option.text.replace(/I am /g, 'They are ').replace(/I /g, 'They ').replace(/my /g, 'their ').replace(/me /g, 'them ')
-            
             return (
               <button
                 key={key}
@@ -456,7 +444,7 @@ export default function AssessmentSection({ params }: SectionProps) {
                 }`}
               >
                 <span className="font-medium">({key}) </span>
-                {adjustedOptionText}
+                {option.text}
               </button>
             )
           })}

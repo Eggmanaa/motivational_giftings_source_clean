@@ -65,31 +65,6 @@ export default function AssessmentPage() {
               </div>
             </div>
 
-            <div className="bg-blue-50 border-l-4 border-blue-400 p-6 mb-8">
-              <h3 className="text-lg font-bold text-blue-900 mb-3">Assessment Options:</h3>
-              <p className="text-blue-800 text-left mb-4">
-                Choose who you're taking this assessment for:
-              </p>
-              <div className="grid md:grid-cols-2 gap-4 mb-6">
-                <Link href="/assessment/section/1?for=self" className="block">
-                  <div className="bg-white border-2 border-blue-200 rounded-lg p-6 hover:border-blue-400 hover:bg-blue-50 transition-colors cursor-pointer">
-                    <h4 className="font-bold text-blue-900 mb-2">For Yourself</h4>
-                    <p className="text-blue-700 text-sm">
-                      Take the assessment to discover your own motivational gifts and personality design.
-                    </p>
-                  </div>
-                </Link>
-                <Link href="/assessment/section/1?for=other" className="block">
-                  <div className="bg-white border-2 border-blue-200 rounded-lg p-6 hover:border-blue-400 hover:bg-blue-50 transition-colors cursor-pointer">
-                    <h4 className="font-bold text-blue-900 mb-2">For Another Person</h4>
-                    <p className="text-blue-700 text-sm">
-                      Take the assessment on behalf of someone else to understand their motivational gifts.
-                    </p>
-                  </div>
-                </Link>
-              </div>
-            </div>
-
             <div className="text-center">
               <p className="text-sm text-gray-600 mb-2">
                 Estimated time: 30-45 minutes
@@ -97,6 +72,12 @@ export default function AssessmentPage() {
               <p className="text-xs text-gray-500 mb-6">
                 Please answer all questions thoughtfully and honestly to receive the most accurate reflection of your unique design.
               </p>
+              
+              <Link href="/assessment/section/1">
+                <Button className="bg-amber-600 hover:bg-amber-700 text-white px-8 py-3 text-lg font-medium">
+                  Begin Assessment <ArrowRight className="ml-2 h-5 w-5" />
+                </Button>
+              </Link>
             </div>
           </div>
 

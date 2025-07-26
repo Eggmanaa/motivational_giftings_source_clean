@@ -9,7 +9,6 @@ import { Button } from '@/components/ui/button'
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible'
 import Link from 'next/link'
 import Image from 'next/image'
-import { useSearchParams } from 'next/navigation'
 
 // Question-to-Gift Mappings from requirements
 const section1Mapping: Record<number, string> = {
@@ -171,12 +170,6 @@ function ResultsContent() {
   const [results, setResults] = useState<Record<string, AssessmentResult> | null>(null)
   const [loading, setLoading] = useState(true)
   const [topArchetype, setTopArchetype] = useState<{ name: string; description: string } | null>(null)
-  const searchParams = useSearchParams()
-  const assessmentFor = searchParams?.get('for') || 'self'
-
-  const isForSelf = assessmentFor === 'self'
-  const pronoun = isForSelf ? 'your' : 'their'
-  const subject = isForSelf ? 'you' : 'they'
 
   useEffect(() => {
     calculateResults()
@@ -314,7 +307,7 @@ function ResultsContent() {
       <div className="min-h-screen bg-gradient-to-br from-amber-50 via-orange-50 to-rose-50 flex items-center justify-center">
         <div className="text-center">
           <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-amber-600 mx-auto mb-4"></div>
-          <p className="text-lg text-gray-700">Calculating {pronoun} results...</p>
+          <p className="text-lg text-gray-700">Calculating your results...</p>
         </div>
       </div>
     )
@@ -355,10 +348,10 @@ function ResultsContent() {
           <div className="text-center mb-12">
             <Trophy className="h-16 w-16 text-amber-600 mx-auto mb-4" />
             <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
-              {isForSelf ? 'Your' : 'Their'} Motivational Profile
+              Your Motivational Profile
             </h1>
             <p className="text-xl text-gray-700">
-              {isForSelf ? 'Your' : 'Their'} unique God-given design revealed
+              Your unique God-given design revealed
             </p>
           </div>
 
@@ -393,7 +386,7 @@ function ResultsContent() {
           {topArchetype && (
             <div className="bg-white rounded-xl p-8 shadow-lg mb-8">
               <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">
-                {isForSelf ? 'Your' : 'Their'} Personality Archetype
+                Your Personality Archetype
               </h3>
               <ArchetypeItem 
                 archetype={topArchetype}
