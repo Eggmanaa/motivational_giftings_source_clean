@@ -73,7 +73,7 @@ const section1Questions: LikertQuestion[] = [
   { id: 33, text: "I can become emotionally overwhelmed because I sometimes absorb the pain of others.", gift: "lover" },
   { id: 34, text: "I prefer to be alone studying the things I am passionate about or explaining them to interested individuals.", gift: "erudite" },
   { id: 35, text: "I enjoy stewarding and multiplying resources so I can be more generous.", gift: "host" },
-  { id: 36, text: 'My motto could be, "Good leaders create a vision, articulate the vision, passionately own the vision, and relentlessly drive it to completion." - Jack Welch.', gift: "strategist" },
+  { id: 36, text: 'My motto could be, "Good leaders create a vision, articulate the vision, passionately own the vision, and relentlessly drive it to completion." - Jack Welch', gift: "strategist" },
   { id: 37, text: "I have a strong inner sense of what is right and wrong.", gift: "catalyst" },
   { id: 38, text: "I often notice and move to meet the practical needs in a room before anyone else does.", gift: "servant" },
   { id: 39, text: "I have a strong intuition about interpersonal dynamics and work to build bridges between people.", gift: "enthusiast" },
@@ -397,7 +397,7 @@ export default function AssessmentSection({ params }: SectionProps) {
 
   const renderLikertQuestion = (question: LikertQuestion) => {
     const currentResponse = responses[question.id]
-    const adjustedText = isForSelf ? question.text : question.text.replace(/I /g, 'They ').replace(/my /g, 'their ').replace(/me /g, 'them ')
+    const adjustedText = isForSelf ? question.text : question.text.replace(/I am /g, 'They are ').replace(/I /g, 'They ').replace(/my /g, 'their ').replace(/me /g, 'them ')
 
     return (
       <div className="space-y-6">
@@ -436,14 +436,14 @@ export default function AssessmentSection({ params }: SectionProps) {
 
   const renderChoiceQuestion = (question: ChoiceQuestion) => {
     const currentResponse = responses[question.id]
-    const adjustedText = isForSelf ? question.text : question.text.replace(/I /g, 'They ').replace(/my /g, 'their ').replace(/me /g, 'them ')
+    const adjustedText = isForSelf ? question.text : question.text.replace(/I am /g, 'They are ').replace(/I /g, 'They ').replace(/my /g, 'their ').replace(/me /g, 'them ')
     
     return (
       <div className="space-y-6">
         <p className="text-lg text-gray-800 leading-relaxed font-medium">{adjustedText}</p>
         <div className="space-y-4">
           {Object.entries(question.options).map(([key, option]) => {
-            const adjustedOptionText = isForSelf ? option.text : option.text.replace(/I /g, 'They ').replace(/my /g, 'their ').replace(/me /g, 'them ')
+            const adjustedOptionText = isForSelf ? option.text : option.text.replace(/I am /g, 'They are ').replace(/I /g, 'They ').replace(/my /g, 'their ').replace(/me /g, 'them ')
             
             return (
               <button

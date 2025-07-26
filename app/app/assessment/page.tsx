@@ -95,7 +95,7 @@ export default function AssessmentPage() {
                 Estimated time: 30-45 minutes
               </p>
               <p className="text-xs text-gray-500 mb-6">
-                Please answer all questions thoughtfully and honestly to receive the most accurate reflection of the unique design.
+                Please answer all questions thoughtfully and honestly to receive the most accurate reflection of your unique design.
               </p>
             </div>
           </div>
