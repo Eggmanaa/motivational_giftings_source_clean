@@ -1,8 +1,17 @@
- ⚠ Port 3000 is in use, trying 3001 instead.
   ▲ Next.js 14.2.28
-  - Local:        http://localhost:3001
+  - Local:        http://localhost:3000
   - Experiments (use with caution):
     · outputFileTracingRoot
 
  ✓ Starting...
+ ✓ Ready in 1509ms
+ ○ Compiling / ...
+ ✓ Compiled / in 1992ms (1198 modules)
+ GET / 200 in 2269ms
+ ✓ Compiled /catalyst in 917ms (1232 modules)
+ GET /catalyst 200 in 594ms
+ ✓ Compiled /erudite in 357ms (1242 modules)
+ GET /erudite 200 in 442ms
+ ✓ Compiled /assessment in 318ms (1252 modules)
+ GET /assessment 200 in 396ms
 [?25h
