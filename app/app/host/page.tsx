@@ -92,30 +92,66 @@ const giftData = {
     'Don\'t pressure them for immediate decisions; they need time to consider strategic implications.',
     'Appreciate their commitment to wise stewardship and empowerment of others.'
   ],
-  combinations: [
+  archetypes: [
     {
-      title: 'Host-Catalyst (The Resource-Backed Reformer)',
-      description: 'This combination creates reformers who not only identify what needs to change but have the resources and wisdom to fund transformation. They multiply their prophetic impact through strategic investment in breakthrough solutions.'
+      name: 'The Scholarly Investor',
+      description: 'This archetype combines wise resource management with transformational vision and intellectual depth, making strategic investments based on both prophetic insight and thorough research for maximum transformational impact.'
     },
     {
-      title: 'Host-Servant (The Generous Worker)',
-      description: 'This blend produces individuals who combine faithful work with strategic generosity. They not only serve with their hands but also use resources wisely to multiply their impact and empower others to give as well.'
+      name: 'The Resourced Revolutionary',
+      description: 'Blending generous resource deployment with prophetic vision and strategic planning, this archetype funds revolutionary change through both transformational insight and systematic resource stewardship.'
     },
     {
-      title: 'Host-Erudite (The Resourceful Researcher)',
-      description: 'This person combines deep learning with practical wisdom about resource management. They excel at research and educational projects that require both intellectual rigor and strategic stewardship of resources.'
+      name: 'The Prudent Architect',
+      description: 'This archetype merges wise resource management with scholarly depth and strategic vision, designing and funding comprehensive systems based on both intellectual understanding and careful stewardship.'
     },
     {
-      title: 'Host-Enthusiast (The Generous Connector)',
-      description: 'This blend combines strategic giving with relational gifts. They excel at using resources to create experiences that build relationships and inspire people, making their generosity both strategic and personally meaningful.'
+      name: 'The Practical Revolutionary',
+      description: 'Combining generous resource sharing with practical service and transformational vision, this archetype supports revolutionary change through both faithful work and wise stewardship of resources.'
     },
     {
-      title: 'Host-Lover (The Compassionate Provider)',
-      description: 'This combination creates givers who combine strategic wisdom with deep empathy. They provide resources not just efficiently but with genuine care for the emotional well-being of those they serve.'
+      name: 'The Faithful Steward',
+      description: 'This archetype blends wise resource management with practical service and intellectual depth, serving others through both faithful work and scholarly understanding of stewardship principles.'
     },
     {
-      title: 'Host-Strategist (The Visionary Investor)',
-      description: 'This blend produces leaders who can both envision long-term impact and deploy resources strategically to achieve it. They excel at creating sustainable systems that multiply both vision and resources over time.'
+      name: 'The Joyful Benefactor',
+      description: 'Merging generous resource sharing with practical service and inspirational encouragement, this archetype serves others through both faithful provision and joyful, encouraging support.'
+    },
+    {
+      name: 'The Master Provider',
+      description: 'This archetype combines wise resource management with practical service and strategic planning, systematically providing for others through both careful stewardship and organized service.'
+    },
+    {
+      name: 'The Tender Provider',
+      description: 'Blending generous resource sharing with practical service and merciful compassion, this archetype provides for others through both faithful work and loving, compassionate care.'
+    },
+    {
+      name: 'The Lavish Celebrant',
+      description: 'This archetype merges generous resource deployment with inspirational encouragement and merciful love, creating joyful celebrations and experiences that both encourage and provide loving support.'
+    },
+    {
+      name: 'The Generous Pioneer',
+      description: 'Combining wise resource management with transformational vision and inspirational encouragement, this archetype pioneers new paths through both prophetic insight and generous, encouraging investment.'
+    },
+    {
+      name: 'The Resourced Healer',
+      description: 'This archetype blends generous resource deployment with transformational vision and merciful compassion, bringing healing change through both prophetic insight and loving, generous provision.'
+    },
+    {
+      name: 'The Prudent Mentor',
+      description: 'Merging wise resource management with intellectual depth and inspirational encouragement, this archetype mentors others through both scholarly wisdom and generous, encouraging investment in their development.'
+    },
+    {
+      name: 'The Benevolent Counselor',
+      description: 'This archetype combines generous resource sharing with scholarly understanding and merciful love, counseling others through both intellectual wisdom and loving, generous support.'
+    },
+    {
+      name: 'The Kingdom Cultivator',
+      description: 'Blending wise resource management with strategic planning and inspirational encouragement, this archetype cultivates growth through both systematic stewardship and joyful, encouraging investment.'
+    },
+    {
+      name: 'The Benevolent Leader',
+      description: 'This archetype merges generous resource deployment with strategic vision and merciful compassion, leading others through both systematic planning and loving, generous provision for their needs.'
     }
   ],
   commission: 'Acts 4:34-35: "There were no needy persons among them. For from time to time those who owned land or houses sold them, brought the money from the sales and put it at the apostles\' feet, and it was distributed to anyone who had need."'

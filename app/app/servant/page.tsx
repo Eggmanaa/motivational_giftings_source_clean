@@ -92,30 +92,66 @@ const giftData = {
     'Don\'t take advantage of their willingness to help; respect their time and energy.',
     'Include them in planning so they understand how their work fits into the bigger picture.'
   ],
-  combinations: [
+  archetypes: [
     {
-      title: 'Servant-Catalyst (The Practical Pioneer)',
-      description: 'This combination creates someone who not only sees what needs to change but is willing to roll up their sleeves and do the practical work required to make it happen. They lead transformation through consistent, excellent action.'
+      name: 'The Principled Reformer',
+      description: 'This archetype blends practical service with prophetic insight and scholarly depth, creating reformers who implement change through both diligent work and intellectual rigor, serving the cause of transformation with excellence.'
     },
     {
-      title: 'Servant-Erudite (The Teaching Practitioner)',
-      description: 'This blend produces individuals who not only research and understand concepts deeply but also know how to apply them practically. They make excellent trainers who can both teach and demonstrate skills effectively.'
+      name: 'The Visionary Implementer',
+      description: 'Combining practical service with transformational vision and strategic planning, this archetype turns prophetic insights into systematic reality through dedicated, organized implementation and faithful execution.'
     },
     {
-      title: 'Servant-Enthusiast (The Inspiring Helper)',
-      description: 'This person combines the Servant\'s practical helpfulness with the Enthusiast\'s relational warmth. They serve others with genuine joy and create positive, encouraging environments through their actions and attitude.'
+      name: 'The Master Craftsman',
+      description: 'This archetype merges practical service with intellectual depth and strategic thinking, creating skilled practitioners who serve through both understanding and systematic, excellent implementation of their craft.'
     },
     {
-      title: 'Servant-Lover (The Healing Helper)',
-      description: 'This blend creates someone who provides both practical and emotional support. They meet tangible needs while also being sensitive to people\'s emotional states, offering comprehensive care that addresses both body and heart.'
+      name: 'The Practical Revolutionary',
+      description: 'Blending practical service with transformational vision and generous resource sharing, this archetype serves revolutionary change through both faithful work and wise stewardship of resources for transformation.'
     },
     {
-      title: 'Servant-Strategist (The Systems Builder)',
-      description: 'This combination produces leaders who can both envision efficient systems and implement them. They excel at creating sustainable processes that serve others effectively over the long term.'
+      name: 'The Faithful Steward',
+      description: 'This archetype combines practical service with intellectual depth and generous resource management, serving others through both understanding and wise stewardship of time, talents, and resources.'
     },
     {
-      title: 'Servant-Host (The Generous Worker)',
-      description: 'This blend combines faithful work with strategic generosity. They not only serve with their hands but also use resources wisely to multiply their impact, creating systems of service that empower others to give as well.'
+      name: 'The Joyful Benefactor',
+      description: 'Merging practical service with generous resource sharing and inspirational encouragement, this archetype serves others through both faithful work and joyful, generous provision of resources and support.'
+    },
+    {
+      name: 'The Master Provider',
+      description: 'This archetype blends practical service with strategic planning and wise resource management, systematically providing for others through both diligent work and careful stewardship of resources.'
+    },
+    {
+      name: 'The Tender Provider',
+      description: 'Combining practical service with generous resource sharing and merciful compassion, this archetype provides for others through both faithful work and loving, generous care for their needs.'
+    },
+    {
+      name: 'The Devoted Caretaker',
+      description: 'This archetype merges practical service with inspirational encouragement and merciful love, caring for others through both dedicated work and compassionate, encouraging support.'
+    },
+    {
+      name: 'The Practical Pioneer',
+      description: 'Blending practical service with transformational vision and inspirational encouragement, this archetype pioneers new paths through both faithful work and enthusiastic, encouraging action.'
+    },
+    {
+      name: 'The Compassionate Builder',
+      description: 'This archetype combines practical service with transformational vision and merciful compassion, building new realities through both diligent work and loving care for those affected by change.'
+    },
+    {
+      name: 'The Meticulous Motivator',
+      description: 'Merging practical service with intellectual depth and inspirational encouragement, this archetype motivates others through both excellent, detailed work and encouraging, knowledgeable guidance.'
+    },
+    {
+      name: 'The Wise Caretaker',
+      description: 'This archetype blends practical service with scholarly understanding and merciful compassion, caring for others through both faithful work and wise, loving support based on deep understanding.'
+    },
+    {
+      name: 'The Inspirational Implementer',
+      description: 'Combining practical service with strategic planning and enthusiastic encouragement, this archetype implements systematic change through both organized work and inspiring, motivational action.'
+    },
+    {
+      name: 'The Protective Architect',
+      description: 'This archetype merges practical service with strategic vision and merciful compassion, building protective systems through both faithful work and careful, loving consideration for those being served.'
     }
   ],
   commission: 'Matthew 23:11: "The greatest among you will be your servant."'

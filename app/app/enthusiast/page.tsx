@@ -92,30 +92,66 @@ const giftData = {
     'Support them in having difficult conversations when necessary.',
     'Value their ability to see potential in others and build strong teams.'
   ],
-  combinations: [
+  archetypes: [
     {
-      title: 'Enthusiast-Catalyst (The Rallying Reformer)',
-      description: 'This combination creates leaders who can challenge systems while simultaneously inspiring people to embrace change. They bring both prophetic insight and motivational ability to transformation efforts.'
+      name: 'The Insightful Inspirer',
+      description: 'This archetype combines inspirational encouragement with transformational vision and intellectual depth, creating leaders who can both understand complex truths and motivate others to embrace necessary change with enthusiasm and wisdom.'
     },
     {
-      title: 'Enthusiast-Servant (The Inspiring Helper)',
-      description: 'This blend produces individuals who serve others with genuine joy and create positive, encouraging environments through both their actions and their attitude. They make service feel celebratory.'
+      name: 'The Galvanizing Leader',
+      description: 'Blending inspirational motivation with prophetic vision and strategic direction, this archetype rallies teams toward transformational goals through both passionate encouragement and systematic planning.'
     },
     {
-      title: 'Enthusiast-Erudite (The Inspiring Educator)',
-      description: 'This person combines the ability to make learning exciting with deep knowledge. They excel at teaching and training, making complex subjects accessible and engaging through their enthusiasm and relational approach.'
+      name: 'The Engaging Mentor',
+      description: 'This archetype merges inspirational encouragement with intellectual depth and strategic thinking, creating mentors who guide others through both scholarly wisdom and motivational leadership.'
     },
     {
-      title: 'Enthusiast-Lover (The Healing Encourager)',
-      description: 'This blend creates individuals who provide both emotional healing and inspirational motivation. They help people process pain while also helping them envision a hopeful future, combining empathy with optimism.'
+      name: 'The Joyful Benefactor',
+      description: 'Combining inspirational encouragement with practical service and generous resource sharing, this archetype serves others through both faithful work and joyful, generous provision of support and resources.'
     },
     {
-      title: 'Enthusiast-Strategist (The Visionary Motivator)',
-      description: 'This combination produces leaders who can both create compelling long-term visions and rally people to pursue them. They excel at strategic planning that inspires and motivates teams toward ambitious goals.'
+      name: 'The Compassionate Agitator',
+      description: 'This archetype blends inspirational encouragement with merciful love and transformational vision, bringing change through passionate advocacy tempered by deep compassion and prophetic insight.'
     },
     {
-      title: 'Enthusiast-Host (The Generous Connector)',
-      description: 'This blend combines relational gifts with strategic generosity. They excel at using resources to create experiences that build relationships and inspire people, making their giving both strategic and personally meaningful.'
+      name: 'The Devoted Caretaker',
+      description: 'Merging inspirational encouragement with merciful love and practical service, this archetype cares for others through both dedicated work and compassionate, encouraging support.'
+    },
+    {
+      name: 'The Affectionate Counselor',
+      description: 'This archetype combines inspirational encouragement with merciful love and intellectual depth, counseling others through both scholarly wisdom and deep emotional care and encouragement.'
+    },
+    {
+      name: 'The Lavish Celebrant',
+      description: 'Blending inspirational encouragement with merciful love and generous resource deployment, this archetype creates joyful celebrations and experiences that both encourage and provide loving, generous support.'
+    },
+    {
+      name: 'The Encouraging Shepherd',
+      description: 'This archetype merges inspirational encouragement with merciful love and strategic leadership, guiding others through both systematic planning and compassionate, motivational care.'
+    },
+    {
+      name: 'The Practical Pioneer',
+      description: 'Combining inspirational encouragement with transformational vision and practical service, this archetype pioneers new paths through both prophetic insight and encouraging, faithful action.'
+    },
+    {
+      name: 'The Generous Pioneer',
+      description: 'This archetype blends inspirational encouragement with transformational vision and wise resource management, pioneering change through both prophetic insight and joyful, generous investment.'
+    },
+    {
+      name: 'The Meticulous Motivator',
+      description: 'Merging inspirational encouragement with intellectual depth and practical service, this archetype motivates others through both scholarly precision and encouraging, excellent work.'
+    },
+    {
+      name: 'The Prudent Mentor',
+      description: 'This archetype combines inspirational encouragement with intellectual depth and wise resource management, mentoring others through both scholarly wisdom and generous, encouraging investment in their development.'
+    },
+    {
+      name: 'The Inspirational Implementer',
+      description: 'Blending inspirational encouragement with strategic planning and practical service, this archetype implements systematic change through both organized work and inspiring, motivational action.'
+    },
+    {
+      name: 'The Kingdom Cultivator',
+      description: 'This archetype merges inspirational encouragement with strategic leadership and wise resource management, cultivating growth through both systematic stewardship and joyful, encouraging investment.'
     }
   ],
   commission: 'Acts 4:36: "Joseph, a Levite from Cyprus, whom the apostles called Barnabas (which means \"son of encouragement\")."'

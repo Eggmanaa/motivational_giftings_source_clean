@@ -92,30 +92,66 @@ const giftData = {
     'Help them communicate their vision in ways that others can understand and embrace.',
     'Appreciate their commitment to systematic development and sustainable growth.'
   ],
-  combinations: [
+  archetypes: [
     {
-      title: 'Strategist-Catalyst (The Systematic Transformer)',
-      description: 'This combination produces visionaries who can both see what needs to change and architect the long-term systems to make it happen. They bring both prophetic insight and strategic planning to create sustainable, revolutionary change.'
+      name: 'The Apex Visionary',
+      description: 'Combining the Strategist\'s systematic planning with the Catalyst\'s transformational vision and the Erudite\'s intellectual depth, this archetype represents the ultimate visionary leader. They create comprehensive, research-based strategies for revolutionary transformation.'
     },
     {
-      title: 'Strategist-Servant (The Systems Builder)',
-      description: 'This blend creates leaders who can both envision efficient systems and implement them through diligent work. They excel at creating sustainable processes that serve others effectively over the long term.'
+      name: 'The Visionary Implementer',
+      description: 'This archetype blends strategic planning with prophetic insight and practical service, creating leaders who can both envision transformation and systematically implement it through diligent, organized action.'
     },
     {
-      title: 'Strategist-Erudite (The Visionary Scholar)',
-      description: 'This person combines long-term strategic thinking with rigorous research and analysis. They create visions that are both ambitious and intellectually sound, backed by thorough understanding and careful planning.'
+      name: 'The Resourced Revolutionary',
+      description: 'Merging strategic leadership with transformational vision and wise resource management, this archetype leads revolutionary change through carefully planned resource deployment and systematic transformation.'
     },
     {
-      title: 'Strategist-Enthusiast (The Visionary Motivator)',
-      description: 'This combination produces leaders who can both create compelling long-term visions and rally people to pursue them. They excel at strategic planning that inspires and motivates teams toward ambitious goals.'
+      name: 'The Galvanizing Leader',
+      description: 'This archetype combines strategic direction with prophetic vision and inspirational motivation, creating leaders who can both plan systematically and rally teams toward transformational goals with passion.'
     },
     {
-      title: 'Strategist-Lover (The Caring Leader)',
-      description: 'This blend creates leaders who combine strategic vision with deep care for people. They design systems and pursue goals that prioritize human dignity and emotional well-being alongside organizational success.'
+      name: 'The Protective Visionary',
+      description: 'Blending strategic thinking with transformational insight and merciful compassion, this archetype leads change while carefully protecting and caring for the people affected by systematic transformation.'
     },
     {
-      title: 'Strategist-Host (The Visionary Investor)',
-      description: 'This combination produces leaders who can both envision long-term impact and deploy resources strategically to achieve it. They excel at creating sustainable systems that multiply both vision and resources over time.'
+      name: 'The Master Craftsman',
+      description: 'This archetype combines strategic planning with deep learning and practical service, creating skilled leaders who develop systematic approaches based on both intellectual understanding and practical implementation.'
+    },
+    {
+      name: 'The Prudent Architect',
+      description: 'Merging strategic vision with scholarly depth and wise resource management, this archetype designs and builds comprehensive systems based on thorough research and careful stewardship.'
+    },
+    {
+      name: 'The Engaging Mentor',
+      description: 'This archetype blends strategic thinking with intellectual depth and inspirational communication, creating mentors who guide others through both systematic planning and motivational leadership.'
+    },
+    {
+      name: 'The Wise Shepherd',
+      description: 'Combining strategic leadership with scholarly understanding and merciful compassion, this archetype guides others with both systematic planning and caring, protective oversight.'
+    },
+    {
+      name: 'The Master Provider',
+      description: 'This archetype merges strategic vision with practical service and wise resource management, creating providers who systematically serve others through careful planning and generous stewardship.'
+    },
+    {
+      name: 'The Encouraging Shepherd',
+      description: 'Blending strategic leadership with inspirational encouragement and merciful love, this archetype guides others through both systematic planning and compassionate, motivational care.'
+    },
+    {
+      name: 'The Inspirational Implementer',
+      description: 'This archetype combines strategic planning with practical service and enthusiastic encouragement, implementing systematic change through both organized action and inspiring motivation.'
+    },
+    {
+      name: 'The Protective Architect',
+      description: 'Merging strategic vision with practical service and merciful compassion, this archetype builds systematic solutions that protect and serve others with both careful planning and loving care.'
+    },
+    {
+      name: 'The Kingdom Cultivator',
+      description: 'This archetype blends strategic leadership with generous resource sharing and inspirational encouragement, cultivating systematic growth through both careful planning and joyful investment.'
+    },
+    {
+      name: 'The Benevolent Leader',
+      description: 'Combining strategic vision with wise resource management and merciful love, this archetype leads systematically while ensuring that plans and resources serve others with generous compassion.'
     }
   ],
   commission: 'Nehemiah 2:17-18: "Then I said to them, \'You see the trouble we are in: Jerusalem lies in ruins, and its gates have been burned with fire. Come, let us rebuild the wall of Jerusalem, and we will no longer be in disgrace.\' I also told them about the gracious hand of my God on me and what the king had said to me. They replied, \'Let us start rebuilding.\' So they began this good work."'

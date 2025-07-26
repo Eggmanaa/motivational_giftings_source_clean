@@ -2,10 +2,12 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { ArrowLeft, ArrowRight, BookOpen, Users, Target, Lightbulb, AlertTriangle, Crown, MessageSquare, Puzzle } from 'lucide-react'
+import { ArrowLeft, ArrowRight, BookOpen, Users, Target, Lightbulb, AlertTriangle, Crown, MessageSquare, Puzzle, ChevronDown, ChevronRight } from 'lucide-react'
 import Link from 'next/link'
 import { Button } from '@/components/ui/button'
+import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible'
 import Image from 'next/image'
+import { useState } from 'react'
 
 interface GiftData {
   name: string
@@ -46,12 +48,36 @@ interface GiftData {
     characteristics: string[]
   }
   interactions: string[]
-  combinations: Array<{ title: string; description: string }>
+  archetypes: Array<{ name: string; description: string }>
   commission: string
 }
 
 interface GiftLayoutProps {
   gift: GiftData
+}
+
+function ArchetypeItem({ archetype, colors }: { archetype: { name: string; description: string }, colors: any }) {
+  const [isOpen, setIsOpen] = useState(false)
+
+  return (
+    <Collapsible open={isOpen} onOpenChange={setIsOpen}>
+      <CollapsibleTrigger className="w-full">
+        <div className={`${colors.accent} rounded-lg p-4 flex items-center justify-between hover:opacity-90 transition-opacity`}>
+          <h4 className="text-lg font-bold text-white text-left">{archetype.name}</h4>
+          {isOpen ? (
+            <ChevronDown className="w-5 h-5 text-white" />
+          ) : (
+            <ChevronRight className="w-5 h-5 text-white" />
+          )}
+        </div>
+      </CollapsibleTrigger>
+      <CollapsibleContent>
+        <div className="bg-gray-50 rounded-b-lg p-4 border-l-4 border-r-4 border-b-4 border-gray-200">
+          <p className="text-gray-700 leading-relaxed">{archetype.description}</p>
+        </div>
+      </CollapsibleContent>
+    </Collapsible>
+  )
 }
 
 export function GiftLayout({ gift }: GiftLayoutProps) {
@@ -307,7 +333,7 @@ export function GiftLayout({ gift }: GiftLayoutProps) {
           </motion.div>
         </div>
 
-        {/* Gift Combinations */}
+        {/* Personality Archetypes */}
         <motion.section
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -316,13 +342,18 @@ export function GiftLayout({ gift }: GiftLayoutProps) {
           className="mb-16"
         >
           <div className="bg-white rounded-xl p-8 shadow-lg">
-            <h3 className="text-2xl font-bold text-gray-900 mb-6">Gift Combinations</h3>
-            <div className="space-y-6">
-              {gift.combinations.map((combo, index) => (
-                <div key={index} className={`${gift.colors.accent} rounded-lg p-6`}>
-                  <h4 className="text-lg font-bold text-white mb-3">{combo.title}</h4>
-                  <p className="text-white/90">{combo.description}</p>
-                </div>
+            <h3 className="text-2xl font-bold text-gray-900 mb-6">Personality Archetypes</h3>
+            <p className="text-gray-600 mb-8">
+              These are the 15 possible personality archetypes that include the {gift.name} gift. 
+              Click on each archetype to see its full description.
+            </p>
+            <div className="space-y-4">
+              {gift.archetypes.map((archetype, index) => (
+                <ArchetypeItem 
+                  key={index} 
+                  archetype={archetype} 
+                  colors={gift.colors}
+                />
               ))}
             </div>
           </div>

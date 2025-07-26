@@ -92,30 +92,66 @@ const giftData = {
     'Don\'t rush them into quick decisions; they need time to analyze properly.',
     'Appreciate their commitment to accuracy and thoroughness.'
   ],
-  combinations: [
+  archetypes: [
     {
-      title: 'Erudite-Catalyst (The Principled Reformer)',
-      description: 'This combination creates reformers who challenge systems not just with passion but with well-researched facts and logical arguments. They bring both intellectual credibility and prophetic insight to transformation efforts.'
+      name: 'The Apex Visionary',
+      description: 'Combining the Erudite\'s intellectual depth with the Catalyst\'s transformational vision and the Strategist\'s systematic approach, this archetype represents scholarly leadership at its finest. They research deeply, see clearly what needs to change, and create comprehensive plans for transformation.'
     },
     {
-      title: 'Erudite-Servant (The Teaching Practitioner)',
-      description: 'This blend produces individuals who not only understand concepts deeply but can also demonstrate their practical application. They make excellent trainers and mentors who combine theoretical knowledge with hands-on experience.'
+      name: 'The Principled Reformer',
+      description: 'This archetype blends deep learning with prophetic insight and practical service, creating reformers who challenge systems with both intellectual rigor and committed action. They research the truth and implement change through diligent work.'
     },
     {
-      title: 'Erudite-Enthusiast (The Inspiring Educator)',
-      description: 'This person combines deep knowledge with the ability to make learning exciting and accessible. They excel at teaching complex subjects in ways that engage and motivate their students.'
+      name: 'The Scholarly Investor',
+      description: 'Merging intellectual depth with prophetic vision and wise resource management, this archetype makes strategic investments based on thorough research and transformational insight.'
     },
     {
-      title: 'Erudite-Lover (The Compassionate Scholar)',
-      description: 'This blend creates teachers who combine intellectual rigor with emotional sensitivity. They understand not just what to teach but how to teach with care for their students\' emotional well-being and learning needs.'
+      name: 'The Insightful Inspirer',
+      description: 'This archetype combines scholarly depth with transformational vision and inspirational communication, creating educators who can both understand complex truths and motivate others to embrace necessary change.'
     },
     {
-      title: 'Erudite-Strategist (The Visionary Scholar)',
-      description: 'This combination produces leaders who base their long-term planning on solid research and analysis. They create strategic visions that are both ambitious and intellectually sound, backed by thorough understanding.'
+      name: 'The Compassionate Sage',
+      description: 'Blending intellectual wisdom with prophetic insight and merciful understanding, this archetype teaches truth with both scholarly depth and deep compassion for students and learners.'
     },
     {
-      title: 'Erudite-Host (The Resourceful Researcher)',
-      description: 'This blend combines deep learning with practical wisdom about resource management. They excel at research projects that require both intellectual rigor and strategic stewardship of time and resources.'
+      name: 'The Master Craftsman',
+      description: 'This archetype combines deep learning with strategic planning and practical service, creating skilled practitioners who master their craft through both intellectual understanding and systematic implementation.'
+    },
+    {
+      name: 'The Prudent Architect',
+      description: 'Merging scholarly depth with strategic vision and wise resource management, this archetype designs and builds systems based on thorough research and careful stewardship of resources.'
+    },
+    {
+      name: 'The Engaging Mentor',
+      description: 'This archetype blends intellectual depth with strategic thinking and inspirational communication, creating mentors who guide others through both wisdom and motivational leadership.'
+    },
+    {
+      name: 'The Wise Shepherd',
+      description: 'Combining scholarly understanding with strategic leadership and merciful compassion, this archetype guides others with both intellectual wisdom and caring protection.'
+    },
+    {
+      name: 'The Faithful Steward',
+      description: 'This archetype merges deep learning with practical service and wise resource management, creating stewards who serve faithfully through both intellectual understanding and generous provision.'
+    },
+    {
+      name: 'The Affectionate Counselor',
+      description: 'Blending scholarly depth with inspirational encouragement and merciful love, this archetype counsels others with both intellectual wisdom and deep emotional care.'
+    },
+    {
+      name: 'The Meticulous Motivator',
+      description: 'This archetype combines intellectual rigor with practical service and enthusiastic encouragement, motivating others through both scholarly precision and inspiring action.'
+    },
+    {
+      name: 'The Wise Caretaker',
+      description: 'Merging deep learning with practical service and merciful compassion, this archetype cares for others through both intellectual understanding and loving, practical support.'
+    },
+    {
+      name: 'The Prudent Mentor',
+      description: 'This archetype blends scholarly wisdom with generous resource sharing and inspirational guidance, mentoring others through both intellectual depth and encouraging investment.'
+    },
+    {
+      name: 'The Benevolent Counselor',
+      description: 'Combining intellectual depth with wise resource management and merciful love, this archetype counsels others with both scholarly insight and generous, compassionate support.'
     }
   ],
   commission: 'Ezra 7:10: "For Ezra had devoted himself to the study and observance of the Law of the Lord, and to teaching its decrees and laws in Israel."'

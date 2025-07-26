@@ -36,55 +36,67 @@ export default function AssessmentPage() {
           <div className="bg-white rounded-xl p-8 shadow-lg mb-8">
             <h2 className="text-2xl font-bold text-gray-900 mb-6">Discover Your Divine Design</h2>
             <p className="text-lg text-gray-700 mb-6 leading-relaxed">
-              This assessment will help you understand your personality-based motivational drives, 
-              as described in Romans 12:6-8. Through 14 carefully crafted questions, you'll discover 
-              how God the Father has uniquely wired you to serve in His kingdom.
+              This comprehensive assessment provides a nuanced picture of your unique motivational design, 
+              a grace-gift from the Father (Romans 12:6-8). By answering questions about tendencies, priorities, 
+              and actions, you'll receive an accurate profile of your God-given motivational personality gifts.
             </p>
             
             <div className="bg-amber-50 border-l-4 border-amber-400 p-6 mb-8">
-              <h3 className="text-lg font-bold text-amber-900 mb-3">How It Works:</h3>
+              <h3 className="text-lg font-bold text-amber-900 mb-3">Assessment Structure:</h3>
               <div className="space-y-3 text-left">
                 <div className="flex items-start">
                   <CheckCircle className="h-5 w-5 text-amber-600 mr-3 mt-0.5 flex-shrink-0" />
                   <p className="text-amber-800">
-                    <strong>14 Questions:</strong> Each question presents seven options that correspond to the seven motivational gifts.
+                    <strong>Section 1:</strong> 49 Core Profile questions (rate on 1-5 scale)
                   </p>
                 </div>
                 <div className="flex items-start">
                   <CheckCircle className="h-5 w-5 text-amber-600 mr-3 mt-0.5 flex-shrink-0" />
                   <p className="text-amber-800">
-                    <strong>Ranking System:</strong> Rank each set of options from 1 (most like you) to 7 (least like you).
+                    <strong>Section 2:</strong> 21 Priority questions (choose A or B)
                   </p>
                 </div>
                 <div className="flex items-start">
                   <CheckCircle className="h-5 w-5 text-amber-600 mr-3 mt-0.5 flex-shrink-0" />
                   <p className="text-amber-800">
-                    <strong>Personalized Results:</strong> Receive your intensity levels for each of the seven gifts with detailed explanations.
+                    <strong>Section 3:</strong> 4 Scenario questions (select most/least likely actions)
                   </p>
                 </div>
               </div>
             </div>
 
             <div className="bg-blue-50 border-l-4 border-blue-400 p-6 mb-8">
-              <h3 className="text-lg font-bold text-blue-900 mb-3">Instructions:</h3>
-              <p className="text-blue-800 text-left">
-                For each question, you will rank seven options from 1 to 7. Use each number only once per question. 
-                Choose based on your <em>natural tendencies</em> and <em>instinctive responses</em>, not what you think 
-                you should do or what others expect. There are no right or wrong answers—only honest self-reflection.
+              <h3 className="text-lg font-bold text-blue-900 mb-3">Assessment Options:</h3>
+              <p className="text-blue-800 text-left mb-4">
+                Choose who you're taking this assessment for:
               </p>
+              <div className="grid md:grid-cols-2 gap-4 mb-6">
+                <Link href="/assessment/section/1?for=self" className="block">
+                  <div className="bg-white border-2 border-blue-200 rounded-lg p-6 hover:border-blue-400 hover:bg-blue-50 transition-colors cursor-pointer">
+                    <h4 className="font-bold text-blue-900 mb-2">For Yourself</h4>
+                    <p className="text-blue-700 text-sm">
+                      Take the assessment to discover your own motivational gifts and personality design.
+                    </p>
+                  </div>
+                </Link>
+                <Link href="/assessment/section/1?for=other" className="block">
+                  <div className="bg-white border-2 border-blue-200 rounded-lg p-6 hover:border-blue-400 hover:bg-blue-50 transition-colors cursor-pointer">
+                    <h4 className="font-bold text-blue-900 mb-2">For Another Person</h4>
+                    <p className="text-blue-700 text-sm">
+                      Take the assessment on behalf of someone else to understand their motivational gifts.
+                    </p>
+                  </div>
+                </Link>
+              </div>
             </div>
 
             <div className="text-center">
-              <p className="text-sm text-gray-600 mb-6">
-                Estimated time: 30 minutes
+              <p className="text-sm text-gray-600 mb-2">
+                Estimated time: 30-45 minutes
               </p>
-              
-              <Link href="/assessment/question/1">
-                <Button size="lg" className="bg-amber-600 hover:bg-amber-700 text-white px-8 py-4 text-lg">
-                  <ArrowRight className="mr-2 h-5 w-5" />
-                  Start Assessment
-                </Button>
-              </Link>
+              <p className="text-xs text-gray-500 mb-6">
+                Please answer all questions thoughtfully and honestly to receive the most accurate reflection of the unique design.
+              </p>
             </div>
           </div>
 

@@ -92,30 +92,66 @@ const giftData = {
     'Give them problems to solve and a safe place to fail without judgment.',
     'Don\'t be offended by their directness; understand it often comes from a desire to improve things.'
   ],
-  combinations: [
+  archetypes: [
     {
-      title: 'Catalyst-Servant (The Practical Pioneer)',
-      description: 'This blend grounds the Catalyst\'s revolutionary ideas in tangible action. They don\'t just talk about changing the world; they roll up their sleeves and start building, inspiring others through their own diligent work ethic.'
+      name: 'The Apex Visionary',
+      description: 'Combining the Catalyst\'s transformational vision with the Erudite\'s intellectual depth and the Strategist\'s systematic approach, this archetype represents the pinnacle of visionary leadership. They see what needs to change, understand it deeply, and architect comprehensive plans to achieve revolutionary transformation.'
     },
     {
-      title: 'Catalyst-Erudite (The Principled Reformer)',
-      description: 'A powerful combination of intuitive truth-telling and rigorous intellectual honesty. This person doesn\'t just challenge the status quo; they do it with well-researched facts and a clear, logical case that is difficult to refute.'
+      name: 'The Principled Reformer',
+      description: 'This archetype blends the Catalyst\'s passion for truth with the Erudite\'s scholarly approach and the Servant\'s commitment to practical action. They reform systems not just with prophetic insight, but with rigorous research and diligent implementation.'
     },
     {
-      title: 'Catalyst-Enthusiast (The Rallying Reformer)',
-      description: 'This individual blends the Catalyst\'s disruptive truth with the Enthusiast\'s infectious optimism. They have a unique ability to call out what\'s wrong while simultaneously painting a compelling, hopeful picture of the future that rallies people to the cause with passion.'
+      name: 'The Scholarly Investor',
+      description: 'Combining prophetic vision with intellectual rigor and strategic resource management, this archetype transforms systems through well-researched investments and thoughtful stewardship of resources for revolutionary change.'
     },
     {
-      title: 'Catalyst-Lover (The Compassionate Revolutionary)',
-      description: 'This blend creates someone who can challenge systems with deep empathy for the people within them. They fight for transformation not from anger but from love, ensuring that their revolutionary changes prioritize human dignity and emotional healing.'
+      name: 'The Insightful Inspirer',
+      description: 'This archetype merges the Catalyst\'s transformational vision with deep learning and inspirational communication, creating leaders who can both discern truth and motivate others to embrace necessary change with enthusiasm.'
     },
     {
-      title: 'Catalyst-Strategist (The Systematic Transformer)',
-      description: 'This combination produces visionaries who can both see what needs to change and architect the long-term systems to make it happen. They bring both prophetic insight and strategic planning to create sustainable, revolutionary change.'
+      name: 'The Compassionate Sage',
+      description: 'Blending prophetic insight with intellectual wisdom and merciful understanding, this archetype brings transformation through truth delivered with deep compassion and scholarly depth.'
     },
     {
-      title: 'Catalyst-Host (The Resource-Backed Reformer)',
-      description: 'This blend combines revolutionary vision with strategic resource deployment. They don\'t just identify what needs to change; they have the wisdom and means to fund the transformation, multiplying their impact through generous, strategic investment in breakthrough solutions.'
+      name: 'The Visionary Implementer',
+      description: 'This archetype combines revolutionary vision with strategic planning and practical execution, ensuring that transformational ideas become systematic realities through careful implementation.'
+    },
+    {
+      name: 'The Resourced Revolutionary',
+      description: 'Merging prophetic transformation with strategic leadership and generous resource deployment, this archetype funds and leads revolutionary change through wise stewardship and long-term planning.'
+    },
+    {
+      name: 'The Galvanizing Leader',
+      description: 'This archetype combines transformational vision with strategic direction and inspirational motivation, creating leaders who can rally teams toward revolutionary goals with both passion and planning.'
+    },
+    {
+      name: 'The Protective Visionary',
+      description: 'Blending prophetic insight with strategic thinking and merciful compassion, this archetype leads transformation while carefully protecting and caring for the people affected by change.'
+    },
+    {
+      name: 'The Practical Revolutionary',
+      description: 'This archetype combines prophetic vision with practical service and generous resource sharing, ensuring that revolutionary ideas are grounded in tangible action and supported by wise stewardship.'
+    },
+    {
+      name: 'The Compassionate Agitator',
+      description: 'Merging transformational truth-telling with inspirational encouragement and merciful love, this archetype brings change through passionate advocacy tempered by deep compassion for people.'
+    },
+    {
+      name: 'The Practical Pioneer',
+      description: 'This archetype blends prophetic vision with diligent service and enthusiastic motivation, pioneering new paths through both revolutionary insight and practical, encouraging action.'
+    },
+    {
+      name: 'The Compassionate Builder',
+      description: 'Combining transformational vision with practical service and merciful love, this archetype builds new systems with both prophetic insight and deep care for human dignity and emotional well-being.'
+    },
+    {
+      name: 'The Generous Pioneer',
+      description: 'This archetype merges revolutionary vision with generous resource sharing and enthusiastic encouragement, pioneering change through both prophetic insight and joyful, generous support.'
+    },
+    {
+      name: 'The Resourced Healer',
+      description: 'Blending transformational vision with generous stewardship and merciful compassion, this archetype brings healing change through wise resource deployment and deep empathy for those in need.'
     }
   ],
   commission: 'Jeremiah 1:10: "See, today I appoint you over nations and kingdoms to uproot and tear down, to destroy and overthrow, to build and to plant."'

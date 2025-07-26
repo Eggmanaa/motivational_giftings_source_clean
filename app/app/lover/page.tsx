@@ -92,30 +92,66 @@ const giftData = {
     'Help them maintain healthy boundaries and avoid emotional overwhelm.',
     'Support them in learning to balance mercy with necessary accountability.'
   ],
-  combinations: [
+  archetypes: [
     {
-      title: 'Lover-Catalyst (The Compassionate Revolutionary)',
-      description: 'This blend creates reformers who challenge systems with deep empathy for the people within them. They fight for transformation not from anger but from love, ensuring that revolutionary changes prioritize human dignity and emotional healing.'
+      name: 'The Compassionate Sage',
+      description: 'This archetype combines merciful love with transformational vision and intellectual depth, bringing wisdom and change through truth delivered with deep compassion and scholarly understanding.'
     },
     {
-      title: 'Lover-Servant (The Healing Helper)',
-      description: 'This combination produces individuals who provide both practical and emotional support. They meet tangible needs while being sensitive to people\'s emotional states, offering comprehensive care that addresses both body and heart.'
+      name: 'The Protective Visionary',
+      description: 'Blending merciful compassion with prophetic insight and strategic thinking, this archetype leads transformation while carefully protecting and caring for the people affected by systematic change.'
     },
     {
-      title: 'Lover-Erudite (The Compassionate Scholar)',
-      description: 'This person combines intellectual rigor with emotional sensitivity. They understand not just what to teach or research but how to do so with care for people\'s emotional well-being and learning needs.'
+      name: 'The Wise Shepherd',
+      description: 'This archetype merges merciful love with scholarly understanding and strategic leadership, guiding others with both intellectual wisdom and caring, protective oversight rooted in deep compassion.'
     },
     {
-      title: 'Lover-Enthusiast (The Healing Encourager)',
-      description: 'This blend creates individuals who provide both emotional healing and inspirational motivation. They help people process pain while also helping them envision a hopeful future, combining empathy with optimism.'
+      name: 'The Tender Provider',
+      description: 'Combining merciful compassion with practical service and generous resource sharing, this archetype provides for others through both faithful work and loving, generous care for their deepest needs.'
     },
     {
-      title: 'Lover-Host (The Compassionate Provider)',
-      description: 'This combination creates givers who combine strategic wisdom with deep empathy. They provide resources not just efficiently but with genuine care for the emotional well-being of those they serve.'
+      name: 'The Compassionate Agitator',
+      description: 'This archetype blends merciful love with inspirational encouragement and transformational vision, bringing change through passionate advocacy tempered by deep compassion for people.'
     },
     {
-      title: 'Lover-Strategist (The Caring Leader)',
-      description: 'This blend creates leaders who combine strategic vision with deep care for people. They design systems and pursue goals that prioritize human dignity and emotional well-being alongside organizational success.'
+      name: 'The Devoted Caretaker',
+      description: 'Merging merciful love with inspirational encouragement and practical service, this archetype cares for others through both dedicated work and compassionate, encouraging support.'
+    },
+    {
+      name: 'The Affectionate Counselor',
+      description: 'This archetype combines merciful love with inspirational encouragement and intellectual depth, counseling others through both scholarly wisdom and deep emotional care and affection.'
+    },
+    {
+      name: 'The Lavish Celebrant',
+      description: 'Blending merciful love with inspirational encouragement and generous resource deployment, this archetype creates joyful celebrations that both encourage and provide loving, generous support.'
+    },
+    {
+      name: 'The Encouraging Shepherd',
+      description: 'This archetype merges merciful love with inspirational encouragement and strategic leadership, guiding others through both systematic planning and compassionate, motivational care.'
+    },
+    {
+      name: 'The Compassionate Builder',
+      description: 'Combining merciful love with transformational vision and practical service, this archetype builds new realities through both prophetic insight and deep care for human dignity and emotional well-being.'
+    },
+    {
+      name: 'The Resourced Healer',
+      description: 'This archetype blends merciful compassion with transformational vision and generous resource deployment, bringing healing change through both prophetic insight and loving, generous provision.'
+    },
+    {
+      name: 'The Wise Caretaker',
+      description: 'Merging merciful love with intellectual depth and practical service, this archetype cares for others through both scholarly understanding and loving, practical support based on deep wisdom.'
+    },
+    {
+      name: 'The Benevolent Counselor',
+      description: 'This archetype combines merciful love with scholarly understanding and generous resource sharing, counseling others through both intellectual wisdom and loving, generous support.'
+    },
+    {
+      name: 'The Protective Architect',
+      description: 'Blending merciful compassion with strategic vision and practical service, this archetype builds protective systems through both systematic planning and loving care for those being served.'
+    },
+    {
+      name: 'The Benevolent Leader',
+      description: 'This archetype merges merciful love with strategic vision and generous resource deployment, leading others through both systematic planning and loving, generous provision for their needs.'
     }
   ],
   commission: 'Luke 10:33-34: "But a Samaritan, as he traveled, came where the man was; and when he saw him, he took pity on him. He went to him and bandaged his wounds, pouring on oil and wine. Then he put the man on his own donkey, brought him to an inn and took care of him."'
