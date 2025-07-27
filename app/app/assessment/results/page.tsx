@@ -162,7 +162,7 @@ interface ArchetypeItemProps {
 }
 
 function ArchetypeItem({ archetype, colors }: ArchetypeItemProps) {
-  const [isOpen, setIsOpen] = useState(false)
+  const [isOpen, setIsOpen] = useState(true)
 
   return (
     <Collapsible open={isOpen} onOpenChange={setIsOpen}>
@@ -293,11 +293,30 @@ function ResultsContent() {
       
       const archetypeDescription = archetypeDescriptions[archetypeKey]
       if (archetypeDescription) {
-        // Extract archetype name from description
-        const archetypeName = archetypeDescription.split(':')[0]
+        // Extract archetype name from description (format: "The Name is...")
+        const archetypeName = archetypeDescription.split(' is ')[0] || 'Unknown Archetype'
         setTopArchetype({
           name: archetypeName,
           description: archetypeDescription
+        })
+      } else {
+        // Create fallback archetype description for undefined combinations
+        const topThreeGiftNames = topThreeGifts.map(key => giftDetails[key as keyof typeof giftDetails]?.name || key)
+        const fallbackName = `The ${topThreeGiftNames.join(' - ')} Combination`
+        const fallbackDescription = `Your unique personality archetype combines the strengths of ${topThreeGiftNames.join(', ')}. This is a distinctive combination that reflects your individual motivational design.
+
+Your top three gifts are:
+• **${topThreeGiftNames[0]}** - Your primary motivational gift
+• **${topThreeGiftNames[1]}** - Your secondary strength  
+• **${topThreeGiftNames[2]}** - Your third core gift
+
+While we don't have a specific archetype description for this exact combination, your unique blend of these three gifts creates a powerful and distinctive personality profile. Each of these gifts brings specific strengths, perspectives, and approaches to life and relationships.
+
+We encourage you to explore each of your top three gifts individually to understand how they work together in your unique design.`
+        
+        setTopArchetype({
+          name: fallbackName,
+          description: fallbackDescription
         })
       }
 
