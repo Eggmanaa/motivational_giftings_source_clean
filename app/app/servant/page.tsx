@@ -74,12 +74,36 @@ const giftData = {
     }
   ],
   contentions: [
-    { gift: 'Catalyst', conflict: 'Process vs. Disruption' },
-    { gift: 'Enthusiast', conflict: 'Task Focus vs. Relationship Focus' },
-    { gift: 'Lover', conflict: 'Practical Help vs. Emotional Support' },
-    { gift: 'Strategist', conflict: 'Present Tasks vs. Future Vision' },
-    { gift: 'Erudite', conflict: 'Action vs. Analysis' },
-    { gift: 'Host', conflict: 'Direct Service vs. Resource Management' }
+    { 
+      gift: 'Catalyst', 
+      conflict: 'Orderly Process vs. Abrupt Disruption',
+      description: 'The Servant thrives on consistency and established procedures, which allow them to execute tasks with excellence. This puts them in direct conflict with the Catalyst, who is constantly trying to disrupt and revolutionize those very processes in the name of transformation. The Servant sees the Catalyst as a source of chaos, while the Catalyst sees the Servant as resistant to change.'
+    },
+    { 
+      gift: 'Erudite', 
+      conflict: 'Decisive Action vs. Prolonged Analysis',
+      description: 'The Servant sees a practical need and is internally compelled to address it immediately. They can become deeply frustrated by the Erudite, who needs to prolong the process to think, research, and analyze the situation from every angle before taking any action. The Servant thinks, "Let\'s just get it done," while the Erudite thinks, "Let\'s be sure we fully understand it first."'
+    },
+    { 
+      gift: 'Enthusiast', 
+      conflict: 'Practical Tasks vs. Relational Focus',
+      description: 'For the Servant, the primary goal is the successful completion of the task. This can clash with the Enthusiast, who often prioritizes building team morale and fostering relational connection over the work itself. The Servant may view the Enthusiast\'s focus on relationships as an inefficient distraction, while the Enthusiast may see the Servant as overly task-oriented and dismissive of the team\'s spirit.'
+    },
+    { 
+      gift: 'Host', 
+      conflict: 'Equitable Contribution vs. Lavish Provision',
+      description: 'The Servant\'s core question is, "Are you doing your share?" They believe deeply in fairness and shared effort. This can create tension with the Host, who is wired for lavish, abundant provision and may step in to provide resources in a way that, to the Servant, feels like it lets others off the hook from contributing their own effort.'
+    },
+    { 
+      gift: 'Strategist', 
+      conflict: 'Immediate Needs vs. The Grand Plan',
+      description: 'The Servant has an eagle eye for the immediate, practical needs required to keep an operation running smoothly. This conflicts with the Strategist, who is focused on the long-term, "big picture" vision and may view the Servant\'s focus on present details as a distraction from the ultimate goal.'
+    },
+    { 
+      gift: 'Lover', 
+      conflict: 'Tangible Help vs. Emotional Presence',
+      description: 'The Servant expresses love and care by doing—by providing tangible, practical help. This can be misunderstood by the Lover, who expresses and receives love through empathetic presence and emotional connection. The Servant may feel their acts of service are unappreciated, while the Lover may feel the Servant is avoiding true emotional connection by staying busy with tasks.'
+    }
   ],
   leadershipStyle: {
     title: 'Lead by Example',

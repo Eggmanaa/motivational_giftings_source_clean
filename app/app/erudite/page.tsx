@@ -74,12 +74,36 @@ const giftData = {
     }
   ],
   contentions: [
-    { gift: 'Catalyst', conflict: 'Swift Intuition vs. Thorough Analysis' },
-    { gift: 'Servant', conflict: 'Action vs. Analysis' },
-    { gift: 'Enthusiast', conflict: 'Relationship vs. Research' },
-    { gift: 'Lover', conflict: 'Logic vs. Emotion' },
-    { gift: 'Strategist', conflict: 'Present Understanding vs. Future Vision' },
-    { gift: 'Host', conflict: 'Knowledge vs. Practical Application' }
+    { 
+      gift: 'Catalyst', 
+      conflict: 'Thorough Analysis vs. Swift Intuition',
+      description: 'The Erudite\'s primary drive is to "correctly handle the word of truth" by researching it exhaustively. This puts them in direct opposition to the Catalyst, who operates on swift, intuitive discernment and wants to act immediately on that insight. The Erudite sees the Catalyst as reckless, while the Catalyst sees the Erudite as unnecessarily slow.'
+    },
+    { 
+      gift: 'Servant of All', 
+      conflict: 'Prolonged Analysis vs. Decisive Action',
+      description: 'The Erudite wants to ensure they have achieved a mastery-level understanding of a subject before acting. This creates friction with the Servant, who sees a practical job that needs to be done and is compelled to take decisive action. The Erudite\'s need to keep thinking feels like procrastination to the action-oriented Servant.'
+    },
+    { 
+      gift: 'Enthusiast', 
+      conflict: 'Quiet Contemplation vs. Enthusiastic Expression',
+      description: 'To process information and gain understanding, the Erudite requires time and space for quiet, internal contemplation. This is the opposite of the Enthusiast, who processes ideas externally, through expressive conversation and relational brainstorming. The Erudite can feel drained and overwhelmed by the Enthusiast\'s energy, while the Enthusiast can feel shut out by the Erudite\'s silence.'
+    },
+    { 
+      gift: 'Host', 
+      conflict: 'Theoretical Exploration vs. Practical Investment',
+      description: 'The Erudite finds deep joy in acquiring knowledge for its own sake, exploring theories and principles without a necessary real-world application. This can be a point of contention with the Host, who views time and energy as resources to be invested for a fruitful, practical outcome and may see theoretical exploration as a poor return on investment.'
+    },
+    { 
+      gift: 'Strategist', 
+      conflict: 'Comprehensive Analysis vs. Decisive Action',
+      description: 'The Erudite\'s goal is to understand all the variables before committing to a course of action. The Strategist, while valuing data, is comfortable making a decisive move with 80% of the information to maintain momentum toward the goal. The Erudite\'s need for more data can feel like a roadblock to the Strategist.'
+    },
+    { 
+      gift: 'Lover', 
+      conflict: 'Head-Level Logic vs. Heart-Level Feeling',
+      description: 'When faced with a problem, the Erudite\'s instinct is to deconstruct it with cool, dispassionate logic. This clashes with the Lover, who needs to approach the problem by first exploring and validating the heart-level feelings involved. The Erudite\'s logic can feel cold and dismissive to the Lover, while the Lover\'s feelings can seem like an irrelevant distraction to the Erudite.'
+    }
   ],
   leadershipStyle: {
     title: 'Thoughtful Authority',

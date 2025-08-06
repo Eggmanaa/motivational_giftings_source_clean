@@ -74,12 +74,36 @@ const giftData = {
     }
   ],
   contentions: [
-    { gift: 'Catalyst', conflict: 'Bold Risk vs. Wise Stewardship' },
-    { gift: 'Servant', conflict: 'Direct Service vs. Resource Management' },
-    { gift: 'Erudite', conflict: 'Knowledge vs. Practical Application' },
-    { gift: 'Enthusiast', conflict: 'Emotional Connection vs. Resource Management' },
-    { gift: 'Lover', conflict: 'Strategic Giving vs. Compassionate Response' },
-    { gift: 'Strategist', conflict: 'Resource Investment vs. Vision Investment' }
+    { 
+      gift: 'Catalyst', 
+      conflict: 'Wise Stewardship vs. Bold Risk',
+      description: 'The Host is a prudent investor, needing to see a thoughtful plan before committing resources. This puts them in direct conflict with the Catalyst, who is willing to take bold, intuitive risks and may ask for significant resources to fund a revolutionary vision that lacks a detailed financial projection.'
+    },
+    { 
+      gift: 'Servant of All', 
+      conflict: 'Lavish Provision vs. Equitable Contribution',
+      description: 'The Host finds joy in providing generously and creating abundance for the community. This can create friction with the Servant, who is wired to believe in fairness and equitable contribution, and may become resentful when the Host\'s generosity allows others to avoid doing their fair share of the work.'
+    },
+    { 
+      gift: 'Erudite', 
+      conflict: 'Practical Investment vs. Theoretical Exploration',
+      description: 'The Host views resources (including time and money) as investments that should produce a tangible, fruitful outcome. This can clash with the Erudite, who is capable of pursuing knowledge for its own sake, which can seem like an unproductive and unwise use of precious resources to the results-oriented Host.'
+    },
+    { 
+      gift: 'Enthusiast', 
+      conflict: 'Resource Realities vs. Inspirational Ideas',
+      description: 'The Host\'s mind immediately goes to the practical questions of budget and sustainability. This often tempers the grand, inspirational ideas of the Enthusiast, who is focused on the excitement of the vision rather than the financial realities of its implementation. The Host\'s practicality can feel like negativity to the Enthusiast.'
+    },
+    { 
+      gift: 'Strategist', 
+      conflict: 'Financial Prudence vs. Visionary Spending',
+      description: 'While both gifts are planners, the Host tends to be more conservative, focusing on prudent investments and sustainable growth. This can conflict with the Strategist, who may be willing to engage in significant "visionary spending" and take on debt to achieve a critical, long-range goal.'
+    },
+    { 
+      gift: 'Lover', 
+      conflict: 'Collective Stewardship vs. Individual Care',
+      description: 'The Host is wired to think about stewarding resources for the greatest good of the whole community. This can create tension with the Lover, who is often moved by the deep, acute pain of a single individual and may advocate for using resources in a way that, while compassionate, is not the most efficient or strategic for the collective.'
+    }
   ],
   leadershipStyle: {
     title: 'Empowering Steward',

@@ -74,12 +74,36 @@ const giftData = {
     }
   ],
   contentions: [
-    { gift: 'Catalyst', conflict: 'Impulsive Revolution vs. The Master Plan' },
-    { gift: 'Servant', conflict: 'Present Tasks vs. Future Vision' },
-    { gift: 'Erudite', conflict: 'Present Understanding vs. Future Vision' },
-    { gift: 'Enthusiast', conflict: 'Present Relationships vs. Future Goals' },
-    { gift: 'Lover', conflict: 'Strategic Efficiency vs. Individual Care' },
-    { gift: 'Host', conflict: 'Resource Investment vs. Vision Investment' }
+    { 
+      gift: 'Catalyst', 
+      conflict: 'The Master Plan vs. Impulsive Revolution',
+      description: 'The Strategist invests deeply in creating a comprehensive, long-term plan and demands diligence in its execution. This puts them in direct conflict with the Catalyst, who is wired to act on impulsive, revolutionary insights that can completely upend the Strategist\'s carefully laid plans.'
+    },
+    { 
+      gift: 'Servant of All', 
+      conflict: 'The Grand Plan vs. Immediate Needs',
+      description: 'The Strategist\'s eyes are fixed on the five-year vision. This can clash with the Servant, whose focus is on the immediate, practical needs of the day-to-day operation. The Strategist may see the Servant\'s concerns as minor distractions, while the Servant may see the Strategist as disconnected from the real work that keeps the organization functioning.'
+    },
+    { 
+      gift: 'Erudite', 
+      conflict: 'Decisive Action vs. Comprehensive Analysis',
+      description: 'To maintain momentum, the Strategist is gifted at making timely, decisive judgments, often with incomplete information. This creates friction with the Erudite, who needs to achieve a comprehensive analysis before feeling comfortable with a decision, a process that can feel like a critical delay to the goal-oriented Strategist.'
+    },
+    { 
+      gift: 'Enthusiast', 
+      conflict: 'The Fixed Agenda vs. Spontaneous Connection',
+      description: 'The Strategist views a meeting as a tool to achieve a specific set of objectives within a given timeframe. This frequently conflicts with the Enthusiast, who sees the meeting as an opportunity for spontaneous connection and team-building, which the Strategist can view as being off-topic and inefficient.'
+    },
+    { 
+      gift: 'Host', 
+      conflict: 'Visionary Spending vs. Financial Prudence',
+      description: 'The Strategist is often willing to make significant financial investments or even take on debt to achieve a critical part of their long-range vision. This can be a point of contention with the more prudent Host, who is focused on managing resources wisely and ensuring long-term financial stability.'
+    },
+    { 
+      gift: 'Lover', 
+      conflict: 'The Plan\'s Progress vs. People\'s Feelings',
+      description: 'The Strategist\'s primary metric for success is measurable progress toward the goal. This can clash with the Lover, whose primary concern is the emotional well-being of the team. The Strategist can become impatient when the need to process people\'s feelings is seen as delaying the plan\'s progress.'
+    }
   ],
   leadershipStyle: {
     title: 'Visionary Architect',

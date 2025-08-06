@@ -41,7 +41,7 @@ interface GiftData {
   }
   strengths: Array<{ title: string; description: string }>
   challenges: Array<{ title: string; description: string }>
-  contentions: Array<{ gift: string; conflict: string }>
+  contentions: Array<{ gift: string; conflict: string; description?: string }>
   leadershipStyle: {
     title: string
     description: string
@@ -76,6 +76,37 @@ function ArchetypeItem({ archetype, colors }: { archetype: { name: string; descr
           <p className="text-gray-700 leading-relaxed">{archetype.description}</p>
         </div>
       </CollapsibleContent>
+    </Collapsible>
+  )
+}
+
+function ContentionItem({ contention, colors }: { contention: { gift: string; conflict: string; description?: string }, colors: any }) {
+  const [isOpen, setIsOpen] = useState(false)
+
+  return (
+    <Collapsible open={isOpen} onOpenChange={setIsOpen}>
+      <CollapsibleTrigger className="w-full">
+        <div className={`${colors.accent} rounded-lg p-4 flex items-center justify-between hover:opacity-90 transition-opacity`}>
+          <div className="text-left">
+            <h4 className="font-bold text-white mb-1">{contention.gift}</h4>
+            <p className="text-white/90 text-sm">{contention.conflict}</p>
+          </div>
+          {contention.description && (
+            isOpen ? (
+              <ChevronDown className="w-5 h-5 text-white flex-shrink-0 ml-2" />
+            ) : (
+              <ChevronRight className="w-5 h-5 text-white flex-shrink-0 ml-2" />
+            )
+          )}
+        </div>
+      </CollapsibleTrigger>
+      {contention.description && (
+        <CollapsibleContent>
+          <div className="bg-gray-50 rounded-b-lg p-4 border-l-4 border-r-4 border-b-4 border-gray-200">
+            <p className="text-gray-700 leading-relaxed">{contention.description}</p>
+          </div>
+        </CollapsibleContent>
+      )}
     </Collapsible>
   )
 }
@@ -275,12 +306,17 @@ export function GiftLayout({ gift }: GiftLayoutProps) {
               <Puzzle className={`h-6 w-6 ${gift.colors.text} mr-3`} />
               <h3 className="text-2xl font-bold text-gray-900">Points of Contention with Other Gifts</h3>
             </div>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+            <p className="text-gray-600 mb-8">
+              These are the core areas where this gift naturally comes into tension with other motivational gifts. 
+              Click on each contention to see a detailed explanation of the underlying dynamics.
+            </p>
+            <div className="space-y-4">
               {gift.contentions.map((contention, index) => (
-                <div key={index} className={`${gift.colors.accent} rounded-lg p-4`}>
-                  <h4 className="font-bold text-white mb-2">{contention.gift}</h4>
-                  <p className="text-white/90 text-sm">{contention.conflict}</p>
-                </div>
+                <ContentionItem 
+                  key={index} 
+                  contention={contention} 
+                  colors={gift.colors}
+                />
               ))}
             </div>
           </div>

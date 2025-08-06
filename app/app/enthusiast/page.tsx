@@ -74,12 +74,36 @@ const giftData = {
     }
   ],
   contentions: [
-    { gift: 'Catalyst', conflict: 'Raw Truth vs. Positive Harmony' },
-    { gift: 'Servant', conflict: 'Task Focus vs. Relationship Focus' },
-    { gift: 'Erudite', conflict: 'Relationship vs. Research' },
-    { gift: 'Lover', conflict: 'Optimism vs. Realistic Empathy' },
-    { gift: 'Strategist', conflict: 'Present Relationships vs. Future Goals' },
-    { gift: 'Host', conflict: 'Emotional Connection vs. Resource Management' }
+    { 
+      gift: 'Catalyst', 
+      conflict: 'Positive Harmony vs. Raw Truth',
+      description: 'The Enthusiast\'s primary drive is to "encourage one another and build each other up." They strive to create a positive, hopeful atmosphere. This is in direct conflict with the Catalyst, who is compelled to speak raw, often disruptive, truths to spark transformation, regardless of how it impacts the harmony of the group.'
+    },
+    { 
+      gift: 'Servant of All', 
+      conflict: 'Relational Focus vs. Practical Tasks',
+      description: 'For the Enthusiast, the quality of connection and team morale is paramount. They believe a happy team is a productive team. This can create friction with the Servant, who is laser-focused on completing the practical tasks at hand and can view the Enthusiast\'s efforts at team-building as a time-wasting distraction from the actual work.'
+    },
+    { 
+      gift: 'Erudite', 
+      conflict: 'Enthusiastic Expression vs. Quiet Contemplation',
+      description: 'Enthusiasts are verbal processors who gain energy from interaction and expressive brainstorming. This can overwhelm the Erudite, who needs quiet solitude to think deeply and can find the Enthusiast\'s high energy to be a significant disruption to their intellectual process.'
+    },
+    { 
+      gift: 'Host', 
+      conflict: 'Inspirational Ideas vs. Resource Realities',
+      description: 'The Enthusiast is a wellspring of inspirational, optimistic ideas, often focused on creating joyful experiences. This can clash with the Host, whose first question is about the budget, the plan, and the wise stewardship of resources. The Enthusiast\'s excitement can feel untethered from reality to the pragmatic Host.'
+    },
+    { 
+      gift: 'Strategist', 
+      conflict: 'Spontaneous Connection vs. The Fixed Agenda',
+      description: 'An Enthusiast in a meeting may see an opportunity for spontaneous connection or celebration and want to pursue it. This directly conflicts with the Strategist, who is focused on diligently moving through the fixed agenda in a timely and efficient manner to achieve the meeting\'s goals.'
+    },
+    { 
+      gift: 'Lover', 
+      conflict: 'Uplifting Cheer vs. Deep Empathy',
+      description: 'When encountering someone in pain, the Enthusiast\'s instinct is to cheer them up, offer encouragement, and paint a picture of a hopeful future. This can be jarring for the Lover, whose primary need is to have their painful feelings seen, validated, and sat with—not to be cheered out of them. The Enthusiast\'s good intentions can feel like a dismissal of the Lover\'s actual emotional state.'
+    }
   ],
   leadershipStyle: {
     title: 'Inspirational Connector',

@@ -74,12 +74,36 @@ const giftData = {
     }
   ],
   contentions: [
-    { gift: 'Catalyst', conflict: 'Brutal Honesty vs. Emotional Safety' },
-    { gift: 'Servant', conflict: 'Practical Help vs. Emotional Support' },
-    { gift: 'Erudite', conflict: 'Logic vs. Emotion' },
-    { gift: 'Enthusiast', conflict: 'Optimism vs. Realistic Empathy' },
-    { gift: 'Host', conflict: 'Strategic Giving vs. Compassionate Response' },
-    { gift: 'Strategist', conflict: 'Strategic Efficiency vs. Individual Care' }
+    { 
+      gift: 'Catalyst', 
+      conflict: 'Emotional Safety vs. Brutal Honesty',
+      description: 'The Lover\'s core drive is to create a safe harbor for the heart. This is in profound conflict with the Catalyst, who is driven to speak what they see as transformative truth, even if it is brutally honest and emotionally disruptive. The Lover experiences the Catalyst\'s communication as a painful attack, while the Catalyst sees the Lover\'s need for safety as an obstacle to truth.'
+    },
+    { 
+      gift: 'Servant of All', 
+      conflict: 'Emotional Presence vs. Tangible Help',
+      description: 'The Lover shows care by offering a quiet, empathetic, and validating emotional presence. This can be misunderstood by the Servant, whose instinct is to show care by getting busy and providing tangible help. The Lover can feel that the Servant is avoiding true intimacy by focusing on tasks, while the Servant can feel that simply "being present" is unproductive.'
+    },
+    { 
+      gift: 'Erudite', 
+      conflict: 'Heart-Level Feeling vs. Head-Level Logic',
+      description: 'When faced with a problem, the Lover needs to explore and validate the emotions involved first. This is the opposite of the Erudite, who wants to bypass the "messy" emotions to logically analyze the root cause of the problem. The Lover feels unheard and dismissed by the Erudite\'s logic, while the Erudite can be frustrated by what seems like the Lover\'s irrationality.'
+    },
+    { 
+      gift: 'Enthusiast', 
+      conflict: 'Deep Empathy vs. Uplifting Cheer',
+      description: 'The Lover\'s gift is to enter into another\'s pain and offer a comforting presence that validates the depth of that emotion. This can clash with the Enthusiast, whose instinct is to immediately try to cheer the person up and move them toward a positive outlook. The Enthusiast\'s well-intentioned cheerfulness can feel like a deep dismissal of the Lover\'s real feelings.'
+    },
+    { 
+      gift: 'Host', 
+      conflict: 'Individual Care vs. Collective Stewardship',
+      description: 'The Lover\'s heart is moved by the acute pain of a single individual, compelling them to direct care and resources toward that specific need. This can conflict with the Host, who is wired to think strategically about stewarding resources for the greatest good of the entire group, not just one person.'
+    },
+    { 
+      gift: 'Strategist', 
+      conflict: 'People\'s Feelings vs. The Plan\'s Progress',
+      description: 'For the Lover, the emotional state of the team is a primary concern. They will want to pause progress to address hurt feelings or relational strife. This can be a major source of friction with the Strategist, who is focused on goal achievement and may view the Lover\'s need to process feelings as an unnecessary and frustrating delay to the plan.'
+    }
   ],
   leadershipStyle: {
     title: 'Compassionate Shepherd',

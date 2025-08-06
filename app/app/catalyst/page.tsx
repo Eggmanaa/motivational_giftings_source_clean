@@ -74,12 +74,36 @@ const giftData = {
     }
   ],
   contentions: [
-    { gift: 'Servant of All', conflict: 'Process vs. Disruption' },
-    { gift: 'Enthusiast', conflict: 'Raw Truth vs. Positive Harmony' },
-    { gift: 'Lover', conflict: 'Brutal Honesty vs. Emotional Safety' },
-    { gift: 'Strategist', conflict: 'Impulsive Revolution vs. The Master Plan' },
-    { gift: 'Erudite', conflict: 'Swift Intuition vs. Thorough Analysis' },
-    { gift: 'Host', conflict: 'Bold Risk vs. Wise Stewardship' }
+    { 
+      gift: 'Servant of All', 
+      conflict: 'Process vs. Disruption',
+      description: 'The Catalyst feels a divine urgency to uproot broken systems now. This directly conflicts with the Servant\'s need for a stable, predictable, and orderly process to get work done effectively. The Catalyst sees the Servant\'s process as a barrier to necessary change, while the Servant sees the Catalyst\'s disruption as a chaotic threat to faithful work.'
+    },
+    { 
+      gift: 'Erudite', 
+      conflict: 'Swift Intuition vs. Thorough Analysis',
+      description: 'The Catalyst operates on powerful, intuitive discernment, trusting their gut-level perception of truth as sufficient grounds for immediate action. This clashes with the Erudite\'s core need to perform rigorous, comprehensive research to validate every fact before moving forward. The Catalyst gets frustrated by the Erudite\'s "analysis paralysis," while the Erudite is alarmed by the Catalyst\'s lack of due diligence.'
+    },
+    { 
+      gift: 'Enthusiast', 
+      conflict: 'Raw Truth vs. Positive Harmony',
+      description: 'Compelled to speak the unvarnished truth, the Catalyst sees this as the highest form of communication. This conflicts with the Enthusiast\'s primary goal of building relational bonds and maintaining a positive, uplifting atmosphere. The Catalyst views the Enthusiast\'s focus on harmony as a potential compromise of truth, while the Enthusiast experiences the Catalyst\'s raw honesty as relationally damaging.'
+    },
+    { 
+      gift: 'Host', 
+      conflict: 'Bold Risk vs. Wise Stewardship',
+      description: 'The Catalyst is a pioneer, willing to risk significant resources on a revolutionary idea they believe to be true. This creates friction with the Host, who is wired to steward resources prudently and requires a well-researched strategy that promises a fruitful return on investment.'
+    },
+    { 
+      gift: 'Strategist', 
+      conflict: 'Impulsive Revolution vs. The Master Plan',
+      description: 'When a new truth is revealed, the Catalyst wants to pivot and act on it immediately, disrupting the current trajectory. This is a direct challenge to the Strategist, who is deeply invested in executing a pre-approved, long-term master plan and sees the Catalyst\'s impulsiveness as a threat to the mission\'s success.'
+    },
+    { 
+      gift: 'Lover', 
+      conflict: 'Brutal Honesty vs. Emotional Safety',
+      description: 'The Catalyst believes that speaking the truth, however painful, is the ultimate act of love and the only path to genuine healing. This is an intense clash with the Lover, whose primary drive is to create an environment of emotional safety where the heart feels protected and accepted unconditionally. The Catalyst\'s truth can feel like an assault to the Lover, while the Lover\'s focus on safety can feel like an avoidance of reality to the Catalyst.'
+    }
   ],
   leadershipStyle: {
     title: 'Catalytic Innovator',
