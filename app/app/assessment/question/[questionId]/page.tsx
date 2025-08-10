@@ -254,10 +254,94 @@ export default function QuestionPage({ params }: { params: { questionId: string 
     initializeData()
   }, [questionId, loadFromLocalStorage])
 
+  // Handle browser back/forward navigation properly
+  useEffect(() => {
+    // Save current state whenever we navigate to a new question
+    const handleBeforeUnload = (event: BeforeUnloadEvent) => {
+      // Save current progress before page unload
+      const currentRankings = currentRankingsRef.current
+      const updatedResponses = {
+        ...allResponses,
+        [questionId]: currentRankings
+      }
+      saveToLocalStorage(updatedResponses)
+    }
+
+    // Save progress on browser navigation
+    const handleVisibilityChange = () => {
+      if (document.visibilityState === 'hidden') {
+        const currentRankings = currentRankingsRef.current
+        const updatedResponses = {
+          ...allResponses,
+          [questionId]: currentRankings
+        }
+        saveToLocalStorage(updatedResponses)
+      }
+    }
+
+    // Handle browser back/forward buttons
+    const handlePopState = (event: PopStateEvent) => {
+      // Save current progress immediately
+      const currentRankings = currentRankingsRef.current
+      const updatedResponses = {
+        ...allResponses,
+        [questionId]: currentRankings
+      }
+      saveToLocalStorage(updatedResponses)
+      
+      // The browser will handle the navigation, we just ensure data is saved
+    }
+
+    // Add event listeners
+    window.addEventListener('beforeunload', handleBeforeUnload)
+    document.addEventListener('visibilitychange', handleVisibilityChange)
+    window.addEventListener('popstate', handlePopState)
+
+    // Store current question state for browser navigation
+    sessionStorage.setItem('currentAssessmentQuestion', questionId.toString())
+    
+    // Update browser history state with current question info
+    const stateData = { 
+      questionId, 
+      path: `/assessment/question/${questionId}`,
+      timestamp: Date.now()
+    }
+    window.history.replaceState(stateData, '', window.location.pathname)
+
+    return () => {
+      window.removeEventListener('beforeunload', handleBeforeUnload)
+      document.removeEventListener('visibilitychange', handleVisibilityChange)
+      window.removeEventListener('popstate', handlePopState)
+    }
+  }, [questionId, allResponses, saveToLocalStorage])
+
   // Update ref whenever rankings change
   useEffect(() => {
     currentRankingsRef.current = rankings
   }, [rankings])
+
+  // Handle page load/refresh - restore state if user navigates directly to a question
+  useEffect(() => {
+    const handlePageLoad = () => {
+      // Check if we have saved progress for this specific question
+      const savedResponses = loadFromLocalStorage()
+      const currentQuestionData = savedResponses[questionId]
+      
+      // If we have saved data for this question, restore it
+      if (currentQuestionData && Object.keys(currentQuestionData).length > 0) {
+        setRankings(currentQuestionData)
+        currentRankingsRef.current = currentQuestionData
+      }
+      
+      // Store the question visit to help with navigation tracking
+      sessionStorage.setItem(`question_${questionId}_visited`, 'true')
+    }
+
+    // Run on mount if we haven't loaded data yet
+    if (!isLoading) {
+      handlePageLoad()
+    }
+  }, [questionId, loadFromLocalStorage, isLoading])
 
   const handleRankingChange = useCallback((optionId: string, rank: number) => {
     if (isSaving || savingRef.current) return // Prevent changes during save
@@ -346,6 +430,7 @@ export default function QuestionPage({ params }: { params: { questionId: string 
     saveToLocalStorage(updatedResponses)
     setAllResponses(updatedResponses)
 
+    // Navigate to previous question or assessment start
     if (questionId > 1) {
       router.push(`/assessment/question/${questionId - 1}`)
     } else {

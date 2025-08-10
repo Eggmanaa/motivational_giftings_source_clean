@@ -71,9 +71,9 @@ export function Navigation() {
             
             {/* Gifts Dropdown */}
             <div className="relative group">
-              <Button variant="ghost" className="text-gray-700 hover:text-amber-900">
+              <Link href="/#gifts" className="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-amber-900 hover:bg-gray-100">
                 The 7 Gifts
-              </Button>
+              </Link>
               <div className="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
                 <div className="py-1">
                   {gifts.map((gift) => (
